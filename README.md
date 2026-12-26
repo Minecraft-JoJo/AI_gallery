@@ -5,7 +5,7 @@
 一个「AI 自动生成 + 自动管理」的本地图片项目，源码与图库都在 `AI_gallery` 下：
 
 ```
-D:\main\AI\AI_gallery\
+AI_gallery\
 ├─ app/ components/ lib/ scripts/ ...   ← Next.js 16 + React 19 + TS 源码
 ├─ pics\                                ← 图库（图片 + sidecar JSON）
 │   └─ 2026-12-26\ *.png + *.json
@@ -39,7 +39,7 @@ AI (你/脚本) ── npm run generate -- --prompt "..." --title "..."
                  │    ├─ POST /prompt → 轮询 /history → 下载 PNG
                  │    └─ 写入 pics/<日期>/<slug>.png + <slug>.json
                  ▼
-D:\main\AI\AI_gallery\pics\<YYYY-MM-DD>\  *.png + *.json
+AI_gallery\pics\<YYYY-MM-DD>\  *.png + *.json
                  │  chokidar 监听 → SSE 推送 changed
                  ▼
 Next.js 图库服务 (localhost:3100)
