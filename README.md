@@ -72,6 +72,8 @@ npm run build && npm start   # 生产模式  http://localhost:3100
 
 可选环境变量：`GALLERY_ROOT=D:/其他图库目录`（默认是项目内的 `pics` 文件夹）。
 
+> `pics/` 已写入 `.gitignore`：图片与 sidecar JSON 属于生成数据，不会提交到 git / GitHub，仓库里只有源码。
+
 ### 让 AI 生成一张图
 
 ```bash

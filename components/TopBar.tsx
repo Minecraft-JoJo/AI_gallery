@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { Heart, HelpCircle, Moon, RefreshCw, Search, Shuffle, Sparkles, Sun, WandSparkles } from "lucide-react";
+import { Heart, HelpCircle, Info, Moon, RefreshCw, Search, Shuffle, Sparkles, StarOff, Sun, WandSparkles } from "lucide-react";
 import { useGallery } from "./GalleryProvider";
 
 const HELP_ROWS: Array<[string, string]> = [
@@ -19,7 +19,7 @@ const HELP_ROWS: Array<[string, string]> = [
 ];
 
 export function TopBar() {
-  const { data, favs, theme, toggleTheme, openModal, modal, paletteOpen, setPaletteOpen, refreshNow, toast } = useGallery();
+  const { data, favs, theme, toggleTheme, openModal, modal, paletteOpen, setPaletteOpen, refreshNow, toast, particlesOn, toggleParticles, setInfoOpen } = useGallery();
   const [help, setHelp] = useState(false);
   const [organizing, setOrganizing] = useState(false);
 
@@ -91,6 +91,9 @@ export function TopBar() {
             <span className="palette-trigger-text">搜索 / 指令</span>
             <kbd>⌘K</kbd>
           </button>
+          <button className="pill-btn info-pill" onClick={() => setInfoOpen(true)} title="这是什么？AI 生成图片的管理系统">
+            <Info size={13} /> 说明
+          </button>
           <Link className="pill-btn" href="/favs" title="查看收藏夹">
             <Heart size={13} /> 收藏夹 ({favs.size})
           </Link>
@@ -107,6 +110,14 @@ export function TopBar() {
           </button>
           <button className="icon-btn" onClick={refreshNow} title="重新扫描图库目录">
             <RefreshCw size={14} />
+          </button>
+          <button
+            className={"icon-btn" + (particlesOn ? " on" : "")}
+            onClick={toggleParticles}
+            title={particlesOn ? "关闭星星特效" : "开启星星特效"}
+            aria-pressed={particlesOn}
+          >
+            {particlesOn ? <Sparkles size={15} /> : <StarOff size={15} />}
           </button>
           <button className="icon-btn" onClick={toggleTheme} title="切换深浅主题">
             {theme === "dark" ? <Sun size={15} /> : <Moon size={15} />}

@@ -4,12 +4,15 @@ import { useMemo } from "react";
 import Particles, { ParticlesProvider } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import type { ISourceOptions } from "@tsparticles/engine";
+import { useGallery } from "./GalleryProvider";
 
 /**
  * 背景星空粒子（tsParticles）：满屏星点 + 细线连接；鼠标靠近时星点会向指针连线（grab 模式）。
- * 纯装饰，pointer-events: none，不阻挡页面交互。
+ * 可在顶栏按钮开关（状态保存在 localStorage）。
  */
 export function ParticlesBackground() {
+  const { particlesOn } = useGallery();
+
   const options = useMemo<ISourceOptions>(
     () => ({
       fullScreen: { enable: true, zIndex: -4 },
@@ -49,6 +52,8 @@ export function ParticlesBackground() {
     }),
     []
   );
+
+  if (!particlesOn) return null;
 
   return (
     <ParticlesProvider init={loadSlim}>

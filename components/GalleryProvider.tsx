@@ -39,6 +39,10 @@ interface GalleryCtx {
   toggleTheme: () => void;
   paletteOpen: boolean;
   setPaletteOpen: (v: boolean) => void;
+  particlesOn: boolean;
+  toggleParticles: () => void;
+  infoOpen: boolean;
+  setInfoOpen: (v: boolean) => void;
 }
 
 const Ctx = createContext<GalleryCtx | null>(null);
@@ -84,6 +88,8 @@ export function GalleryProvider({
 
   const [theme, setTheme] = useState<"dark" | "light">("dark");
   const [paletteOpen, setPaletteOpen] = useState(false);
+  const [particlesOn, setParticlesOn] = useState(true);
+  const [infoOpen, setInfoOpen] = useState(false);
 
   const [toasts, setToasts] = useState<ToastItem[]>([]);
   const toastSeq = useRef(0);
@@ -100,6 +106,12 @@ export function GalleryProvider({
   useEffect(() => {
     const t = document.documentElement.getAttribute("data-theme");
     setTheme(t === "light" ? "light" : "dark");
+    try {
+      const pv = localStorage.getItem("gallery:particles");
+      if (pv === "0") setParticlesOn(false);
+    } catch {
+      /* ignore */
+    }
     try {
       const raw = localStorage.getItem("gallery:favs");
       if (raw) {
@@ -166,7 +178,6 @@ export function GalleryProvider({
     return on;
   }, []);
 
-  /* ---------- 主题（View Transitions 圆形扩散） ---------- */
   const toggleTheme = useCallback(() => {
     const cur = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
     const next = cur === "dark" ? "light" : "dark";
@@ -188,6 +199,19 @@ export function GalleryProvider({
       apply();
     }
     toast(next === "dark" ? "已切换到深色主题" : "已切换到浅色主题");
+  }, [toast]);
+
+  const toggleParticles = useCallback(() => {
+    setParticlesOn((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem("gallery:particles", next ? "1" : "0");
+      } catch {
+        /* ignore */
+      }
+      toast(next ? "✦ 已开启星星特效" : "已关闭星星特效");
+      return next;
+    });
   }, [toast]);
 
   /* ---------- 弹层 ---------- */
@@ -314,8 +338,12 @@ export function GalleryProvider({
       toggleTheme,
       paletteOpen,
       setPaletteOpen,
+      particlesOn,
+      toggleParticles,
+      infoOpen,
+      setInfoOpen,
     }),
-    [data, favs, setFav, modal, openModal, closeModal, stepModal, setSlideshow, toast, refreshNow, theme, toggleTheme, paletteOpen]
+    [data, favs, setFav, modal, openModal, closeModal, stepModal, setSlideshow, toast, refreshNow, theme, toggleTheme, paletteOpen, particlesOn, toggleParticles, infoOpen]
   );
 
   return (

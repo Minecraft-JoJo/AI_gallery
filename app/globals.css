@@ -763,6 +763,9 @@ body.modal-open { overflow: hidden; }
 .rselect-indicator { display: grid; place-items: center; color: var(--accent); }
 
 /* ---------- 图标按钮补充 ---------- */
+.icon-btn.on { color: var(--accent); border-color: rgba(233, 201, 140, .55); background: rgba(233, 201, 140, .12); box-shadow: 0 0 18px rgba(233, 201, 140, .18); }
+.info-pill { color: var(--accent); border-color: rgba(233, 201, 140, .45); background: rgba(233, 201, 140, .1); }
+.info-pill:hover { background: rgba(233, 201, 140, .2); border-color: rgba(233, 201, 140, .65); }
 .icon-btn svg { display: block; }
 .icon-btn:disabled { opacity: .6; cursor: wait; }
 .icon-btn.spinning svg { animation: spin360 1s linear infinite; }

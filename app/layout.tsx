@@ -6,6 +6,7 @@ import { TopBar } from "@/components/TopBar";
 import { DetailModal } from "@/components/DetailModal";
 import { CommandPalette } from "@/components/CommandPalette";
 import { ParticlesBackground } from "@/components/ParticlesBackground";
+import { InfoModal } from "@/components/InfoModal";
 import { BackToTop } from "@/components/BackToTop";
 
 export const dynamic = "force-dynamic";
@@ -25,14 +26,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>
-        <ParticlesBackground />
         <div className="bg-aurora" />
         <div className="bg-noise" />
         <GalleryProvider initial={initial}>
+          <ParticlesBackground />
           <TopBar />
           <main className="app">{children}</main>
           <DetailModal />
           <CommandPalette />
+          <InfoModal />
           <BackToTop />
         </GalleryProvider>
       </body>
