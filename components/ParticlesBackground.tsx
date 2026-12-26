@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Particles, { ParticlesProvider } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import type { ISourceOptions } from "@tsparticles/engine";
@@ -12,31 +12,39 @@ import { useGallery } from "./GalleryProvider";
  */
 export function ParticlesBackground() {
   const { particlesOn } = useGallery();
+  const [reduced, setReduced] = useState(false);
+
+  useEffect(() => {
+    try {
+      setReduced(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    } catch {
+      /* ignore */
+    }
+  }, []);
 
   const options = useMemo<ISourceOptions>(
     () => ({
       fullScreen: { enable: true, zIndex: -4 },
-      detectRetina: true,
-      fpsLimit: 60,
+      detectRetina: false,
+      fpsLimit: 24,
+      pauseOnBlur: true,
+      pauseOnOutsideViewport: true,
       background: { color: { value: "transparent" } },
       particles: {
-        number: { value: 110, density: { enable: true, width: 1600, height: 1000 } },
+        number: { value: 36, density: { enable: true, width: 1600, height: 1000 } },
         color: { value: ["#e9c98c", "#8ddccb", "#f0a3c2", "#dfe6f5"] },
         shape: { type: ["circle", "star"] },
-        opacity: {
-          value: { min: 0.25, max: 0.75 },
-          animation: { enable: true, speed: 0.5, sync: false },
-        },
-        size: { value: { min: 1, max: 2.8 } },
+        opacity: { value: { min: 0.25, max: 0.7 } },
+        size: { value: { min: 1, max: 2.6 } },
         move: {
           enable: true,
-          speed: 0.4,
+          speed: 0.32,
           direction: "none",
           outModes: { default: "out" },
           random: true,
           straight: false,
         },
-        links: { enable: true, distance: 130, color: "#9fb4d8", opacity: 0.16, width: 1 },
+        links: { enable: true, distance: 120, color: "#9fb4d8", opacity: 0.16, width: 1 },
       },
       interactivity: {
         detectsOn: "window",
@@ -53,6 +61,9 @@ export function ParticlesBackground() {
     }),
     [particlesOn]
   );
+
+  // 系统开了「减弱动态效果」时不渲染粒子背景
+  if (reduced) return null;
 
   return (
     <ParticlesProvider init={loadSlim}>

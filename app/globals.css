@@ -26,7 +26,7 @@ img { -webkit-user-drag: none; }
   --bg: #06080e; --bg-2: #0c1019;
   --panel: rgba(255, 255, 255, .048);
   --panel-2: rgba(255, 255, 255, .09);
-  --glass: rgba(10, 14, 22, .66);
+  --glass: rgba(10, 14, 22, .9);
   --glass-strong: rgba(9, 12, 19, .94);
   --text: #eef1f7; --muted: #8f9bb2;
   --line: rgba(255, 255, 255, .09);
@@ -41,7 +41,7 @@ img { -webkit-user-drag: none; }
   --bg: #f4f0e8; --bg-2: #ebe5d9;
   --panel: rgba(255, 255, 255, .68);
   --panel-2: rgba(255, 255, 255, .95);
-  --glass: rgba(249, 246, 240, .78);
+  --glass: rgba(249, 246, 240, .94);
   --glass-strong: rgba(252, 250, 245, .96);
   --text: #1c1f29; --muted: #677084;
   --line: rgba(25, 28, 38, .11);
@@ -72,8 +72,6 @@ img { -webkit-user-drag: none; }
     radial-gradient(32% 32% at 84% 16%, rgba(233, 201, 140, .16), transparent 70%),
     radial-gradient(38% 38% at 72% 80%, rgba(240, 163, 194, .13), transparent 70%),
     radial-gradient(34% 34% at 18% 84%, rgba(112, 138, 255, .15), transparent 70%);
-  filter: blur(50px) saturate(1.1);
-  animation: aurora-drift 28s ease-in-out infinite alternate;
 }
 [data-theme="light"] .bg-aurora { opacity: .6; }
 @keyframes aurora-drift {
@@ -81,9 +79,8 @@ img { -webkit-user-drag: none; }
   to   { transform: translate3d(2%, 2%, 0) scale(1.09); }
 }
 .bg-noise {
-  position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: .26;
+  position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: .16;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
-  mix-blend-mode: overlay;
 }
 
 /* ---------- 顶栏 ---------- */
@@ -92,7 +89,6 @@ img { -webkit-user-drag: none; }
   display: flex; align-items: center; justify-content: space-between; gap: 14px;
   padding: 11px clamp(14px, 3.4vw, 44px);
   background: var(--glass);
-  backdrop-filter: blur(22px) saturate(1.6); -webkit-backdrop-filter: blur(22px) saturate(1.6);
   border-bottom: 1px solid var(--line);
 }
 .topbar::after {
@@ -110,9 +106,10 @@ img { -webkit-user-drag: none; }
 .live-note { font-size: 11px; letter-spacing: .16em; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .live-dot {
   width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); display: inline-block;
-  animation: live-pulse 2.4s ease-out infinite;
+  box-shadow: 0 0 8px rgba(141, 220, 203, .7);
+  animation: live-pulse 2.4s ease-in-out infinite;
 }
-@keyframes live-pulse { 0% { box-shadow: 0 0 0 0 rgba(141, 220, 203, .55); } 70% { box-shadow: 0 0 0 8px rgba(141, 220, 203, 0); } 100% { box-shadow: 0 0 0 0 rgba(141, 220, 203, 0); } }
+@keyframes live-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
 
 .palette-trigger {
   display: inline-flex; align-items: center; gap: 8px; padding: 7px 10px 7px 13px;
@@ -180,7 +177,6 @@ img { -webkit-user-drag: none; }
   font-style: normal;
   background: linear-gradient(100deg, var(--accent), var(--accent-3), var(--accent-2), var(--accent));
   background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
-  animation: gradShift 7s linear infinite;
 }
 @keyframes heroUp { from { opacity: 0; transform: translateY(26px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
 @keyframes gradShift { to { background-position: 300% 0; } }
@@ -239,6 +235,7 @@ img { -webkit-user-drag: none; }
 .hv-ring-2 { width: 68%; border-color: rgba(141, 220, 203, .26); animation-duration: 40s; animation-direction: reverse; }
 @keyframes spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
 .hv-card {
+  will-change: transform; transform: translateZ(0);
   position: absolute; width: 37%; aspect-ratio: 2 / 3; padding: 0; border-radius: 20px; overflow: hidden;
   border: 1px solid var(--line-strong); background: var(--img-bg); cursor: zoom-in; box-shadow: var(--shadow);
   opacity: .68; filter: saturate(.82) brightness(.86);
@@ -273,7 +270,7 @@ img { -webkit-user-drag: none; }
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
 }
-.marquee { display: flex; gap: 14px; width: max-content; animation: marquee 70s linear infinite; will-change: transform; }
+.marquee { display: flex; gap: 14px; width: max-content; animation: marquee 70s linear infinite; will-change: transform; transform: translateZ(0); }
 .marquee-wrap:hover .marquee { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .marquee-item {
@@ -374,7 +371,6 @@ img { -webkit-user-drag: none; }
   position: sticky; top: 61px; z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: 9px;
   padding: 11px 13px; margin: 8px 0 24px; border-radius: 18px;
   background: var(--glass); border: 1px solid var(--line);
-  backdrop-filter: blur(20px) saturate(1.5); -webkit-backdrop-filter: blur(20px) saturate(1.5);
   box-shadow: 0 14px 40px rgba(0, 0, 0, .22);
 }
 .toolbar .search-wrap { flex: 1 1 190px; }
@@ -506,7 +502,7 @@ img { -webkit-user-drag: none; }
 .modal {
   position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center;
   padding: clamp(8px, 2.2vw, 32px); background: rgba(4, 6, 10, .74);
-  backdrop-filter: blur(18px) saturate(1.15); -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
   animation: fadeIn .28s ease both;
 }
 @keyframes fadeIn { from { opacity: 0; } }
@@ -665,7 +661,7 @@ kbd {
 .palette {
   width: min(680px, 100%); border-radius: 22px; overflow: hidden; background: var(--glass-strong);
   border: 1px solid var(--line-strong); box-shadow: var(--shadow), 0 0 90px rgba(0, 0, 0, .45);
-  backdrop-filter: blur(26px); animation: paletteIn .32s var(--ease) both;
+  animation: paletteIn .32s var(--ease) both;
 }
 @keyframes paletteIn { from { opacity: 0; transform: translateY(-14px) scale(.97); } }
 .palette-input-row { display: flex; align-items: center; gap: 10px; padding: 15px 16px; border-bottom: 1px solid var(--line); }
@@ -720,6 +716,9 @@ kbd {
 .fab-ring circle { fill: none; stroke: transparent; stroke-width: 2; }
 .fab-ring-progress { stroke: var(--accent); }
 .fab-arrow { position: relative; z-index: 1; }
+
+/* 滚出视口的动画容器：暂停内部所有 CSS 动画 */
+.anim-paused, .anim-paused * { animation-play-state: paused !important; }
 
 body.modal-open { overflow: hidden; }
 

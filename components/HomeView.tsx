@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Heart, Info, Search, Sparkles } from "lucide-react";
 import { useGallery } from "./GalleryProvider";
 import { DateCard } from "./DateCard";
@@ -30,8 +30,24 @@ export function HomeView() {
 
   const featured = useMemo<GalleryItem[]>(() => {
     const map = new Map(data.images.map((i) => [i.id, i]));
-    return data.featuredIds.map((id) => map.get(id)).filter(Boolean) as GalleryItem[];
+    return (data.featuredIds.map((id) => map.get(id)).filter(Boolean) as GalleryItem[]).slice(0, 12);
   }, [data]);
+
+  // 滚出视口后暂停 hero / 跑马灯里的 CSS 动画，省 CPU / GPU
+  const heroRef = useRef<HTMLDivElement>(null);
+  const marqueeRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const targets = [heroRef.current, marqueeRef.current].filter(Boolean) as HTMLElement[];
+    if (!targets.length || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const en of entries) en.target.classList.toggle("anim-paused", !en.isIntersecting);
+      },
+      { threshold: 0.02 }
+    );
+    targets.forEach((t) => io.observe(t));
+    return () => io.disconnect();
+  }, []);
 
   const openById = (it: GalleryItem) => {
     const idx = data.images.findIndex((x) => x.id === it.id);
@@ -122,7 +138,9 @@ export function HomeView() {
           </div>
         </div>
 
-        <HeroVisual items={heroItems} onOpen={openById} />
+        <div ref={heroRef}>
+          <HeroVisual items={heroItems} onOpen={openById} />
+        </div>
       </section>
 
       {featured.length > 1 && (
@@ -134,7 +152,7 @@ export function HomeView() {
             </h2>
             <span>由 sidecar JSON 的 featured 标记决定 · 悬停暂停 · 点击放大</span>
           </div>
-          <div className="marquee-wrap">
+          <div className="marquee-wrap" ref={marqueeRef}>
             <div className="marquee">
               {[...featured, ...featured].map((it, i) => (
                 <button
