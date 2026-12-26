@@ -17,29 +17,105 @@
 
 ## 快速开始
 
-### 桌面启动器（推荐）
+### 1. 把这段话发给 AI
+
+```text
+查看这个项目：https://github.com/Minecraft-JoJo/AI_gallery
+
+请按 README 里的「具体执行教程」把项目安装到用户指定的目录（用户没指定就选一个可写目录并告知用户），
+安装完成后做一次冒烟测试，保证软件能正常启动、Web 服务能访问、画廊首页能打开；
+测试通过后创建桌面快捷方式，并把启动方式告诉用户。
+同时阅读项目里的 skill/SKILL.md，之后所有生成图片、整理图库的操作都按它执行。
+```
+
+### 2. 具体执行教程（给 AI 看，点击展开）
+
+<details>
+<summary><b>🔧 展开：完整命令（检查环境 → 克隆 → 安装 → 构建 → 冒烟测试）</b></summary>
+
+> 普通用户不需要看这一节；把上面那段话发给 AI 即可。
+
+**0. 检查环境**
+
+```bash
+node -v        # 需要 Node.js 20+（推荐 22 / 24）
+npm -v
+git --version
+```
+
+缺少时先安装（Windows）：`winget install OpenJS.NodeJS.LTS`、`winget install Git.Git`；macOS / Linux 用对应包管理器。
+
+**1. 克隆仓库到用户指定目录**
+
+```bash
+cd <用户指定目录>
+git clone https://github.com/Minecraft-JoJo/AI_gallery.git
+cd AI_gallery
+```
+
+**2. 安装依赖**
 
 ```bash
 npm install
-npm run shortcut   # 可选：在桌面和项目根目录创建「AI 画廊 Launcher」快捷方式
-npm run launcher   # 或直接双击桌面快捷方式
+# 如果 npm 跳过了 Electron 的下载脚本（部分 npm 策略），补一次：
+node node_modules/electron/install.js
 ```
 
-启动器窗口会：
-
-- 自动启动本地 Web 服务（首次没有构建会自动 `next build`）
-- 点「打开画廊（浏览器）↗」用默认浏览器打开 `http://127.0.0.1:3100`（画廊还是在浏览器里看）
-- 打开 `pics` 文件夹、一键自动整理、查看服务日志与统计
-- 单实例；关闭窗口 / 退出即自动停止它启动的服务（生命周期与启动器绑定）
-
-> 如果 `npm install` 跳过了 Electron 的下载脚本，手动执行一次 `node node_modules/electron/install.js`。
-
-### 命令行
+**3. 构建并创建快捷方式**
 
 ```bash
-npm run dev                  # 开发模式  http://localhost:3100
-npm run build && npm start   # 生产模式  http://localhost:3100
+npm run build
+npm run shortcut        # 在桌面和项目根目录创建「AI 画廊 Launcher」快捷方式
 ```
+
+**4. 冒烟测试（必须通过）**
+
+```bash
+# 方式 A：直接启动启动器窗口（Windows）
+npm run launcher
+# 另开终端验证服务：
+curl http://127.0.0.1:3100/api/gallery
+# 期望：返回 JSON，包含 "stats": { "images": ..., "dates": ... }
+
+# 方式 B：无窗口自动冒烟（PowerShell，跑完自动退出）
+$env:LAUNCHER_SMOKE="1"; node_modules\electron\dist\electron.exe launcher/main.js
+# 期望最后一行：SMOKE_STATE {"state":"running","message":"Web 服务运行中","stats":{...}}
+```
+
+检查项：
+
+- [ ] 启动器窗口能打开，状态球变绿「Web 服务运行中」
+- [ ] `http://127.0.0.1:3100/` 能打开画廊首页
+- [ ] 关闭启动器窗口后 3100 端口被释放（`netstat -ano | findstr :3100` 无输出）
+- [ ] 桌面出现「AI 画廊 Launcher」快捷方式
+
+**5. 配置（可选）**
+
+编辑 `gallery.config.json`：
+
+- `comfyUrl`：ComfyUI 地址（默认 `http://127.0.0.1:8188`）
+- `workflow`：默认工作流（默认 `workflows/krea_anime.json`，可换成自己的）
+- `galleryRoot`：图库目录（默认 `pics`，图片与同名 sidecar JSON 放 `pics/<YYYY-MM-DD>/`）
+
+**6. 把 SKILL 交给 AI**
+
+让 AI 阅读 `skill/SKILL.md`（或复制到 AI 的技能目录）。之后所有出图 / 整理请求按 SKILL 执行：
+
+```bash
+npm run generate -- --prompt "<完整提示词>" --title "标题" --character "角色" --tags "标签1,标签2"
+npm run organize
+```
+
+</details>
+
+### 3. 普通用户使用说明（不需要敲任何命令）
+
+1. 双击桌面上的 **「AI 画廊 Launcher」** 快捷方式（或项目文件夹里的同名快捷方式，本质是 `electron.exe` 启动器）。
+2. 等小窗口里的状态球变绿、显示 **「Web 服务运行中」** —— 软件会自动拉起本地 Web 服务，不用自己敲命令。
+3. 点金色按钮 **「打开画廊（浏览器）↗」**，浏览器会打开 `http://127.0.0.1:3100` —— 画廊在浏览器里看。
+4. 窗口里的其他按钮：`停止 / 启动服务`、`打开 pics 文件夹`、`一键自动整理`。
+5. 关闭窗口（退出软件）会自动停止服务；下次双击快捷方式即可再次启动。
+6. 想要新图片：不要自己生图，把需求告诉 AI，让 AI 按 `skill/SKILL.md` 生成并自动整理。
 
 ---
 
