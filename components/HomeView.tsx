@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { Heart, Search, Sparkles } from "lucide-react";
+import { Heart, Info, Search, Sparkles, X } from "lucide-react";
 import { useGallery } from "./GalleryProvider";
 import { DateCard } from "./DateCard";
 import { CountUp } from "./CountUp";
@@ -16,6 +16,7 @@ export function HomeView() {
   const { data, favs, openModal } = useGallery();
   const router = useRouter();
   const [q, setQ] = useState("");
+  const [infoOpen, setInfoOpen] = useState(false);
   const s = data.stats;
 
   const submit = () => {
@@ -108,6 +109,9 @@ export function HomeView() {
             <Link className="pill-btn" href="/favs">
               <Heart size={14} /> 收藏夹 ({favs.size})
             </Link>
+            <button className="pill-btn" onClick={() => setInfoOpen(true)} title="这是什么？">
+              <Info size={14} /> 这是什么？
+            </button>
           </div>
           <div className="hero-suggest">
             <span className="suggest-label">试试</span>
@@ -176,6 +180,59 @@ export function HomeView() {
         <span className="foot-dot">·</span>
         <span suppressHydrationWarning>数据更新于 {fmtDateTime(data.generated)}</span>
       </footer>
+
+      {infoOpen && (
+        <div
+          className="modal"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setInfoOpen(false);
+          }}
+        >
+          <div className="info-sheet" role="dialog" aria-modal="true" aria-label="关于本图库">
+            <div className="info-sheet-top">
+              <span className="info-sheet-badge">✦ AI GENERATED · AI MANAGED</span>
+              <button className="close-btn" onClick={() => setInfoOpen(false)} title="关闭">
+                <X size={16} />
+              </button>
+            </div>
+            <h3>这是「AI 生成图片」的管理系统</h3>
+            <p className="info-sheet-lead">
+              图库里的每一张图都由 AI 调用 ComfyUI API 生成，并由 AI 自动写入结构化信息、自动整理、自动策展。
+            </p>
+            <div className="info-steps">
+              <div className="info-step">
+                <b>01</b>
+                <strong>AI 出图</strong>
+                <span>你告诉 AI 想要什么，它调用 ComfyUI 工作流生成图片。</span>
+              </div>
+              <div className="info-step">
+                <b>02</b>
+                <strong>自动写 JSON</strong>
+                <span>每张图旁边自动生成 sidecar JSON：提示词、参数、角色、标签。</span>
+              </div>
+              <div className="info-step">
+                <b>03</b>
+                <strong>自动整理</strong>
+                <span>按日期归档，自动挑选首页 Hero 与「精选展映」。</span>
+              </div>
+              <div className="info-step">
+                <b>04</b>
+                <strong>在这里浏览</strong>
+                <span>搜索、筛选、排序、收藏、幻灯片、查看完整提示词与生成参数。</span>
+              </div>
+            </div>
+            <div className="info-callout">
+              <strong>请不要自己手动生图</strong>
+              <p>只有让 AI 来生成，图片才会带上完整信息并被自动整理。如果你已经自己生成了图片，把它发给 AI，让 AI 整理入库。</p>
+            </div>
+            <div className="info-sheet-foot">
+              <button className="pill-btn" onClick={() => setInfoOpen(false)}>
+                知道了
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }

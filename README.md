@@ -20,6 +20,15 @@ AI 通过 `scripts/generate.mjs` 调用 **ComfyUI HTTP API** 出图，为每张�
 
 ---
 
+## ⚠️ 重要：图片请让 AI 来生成，不要自己手动生图
+
+- 这个图库是「AI 生成 + 自动整理」系统：只有走 `npm run generate`（或让 AI 调 ComfyUI）生成，才会同时写出完整的 sidecar JSON（提示词 / 参数 / 角色 / 标签 / hero / featured），自动整理和策展才能生效。
+- **用户不要自己手动生成图片**，否则无法自动整理（缺 JSON、缺参数、无法自动策展）。
+- 如果你（用户）已经用其它工具生成了图片：**把图片发给 AI，让 AI 放进 `pics/<日期>/` 并补写 sidecar JSON、再整理一遍**（AI 会执行 `npm run organize` 并按约定补全 title / character / tags / prompt）。
+- 首页右上角「这是什么？」按钮也写明了这一点。
+
+---
+
 ## 一、工作流总览
 
 ```
@@ -206,7 +215,7 @@ AI_gallery/                     ← 本项目（git 仓库，项目根目录）
 │  └─ 2026-12-26/               ← 日期 / 合集文件夹
 │     ├─ krea2_xxx.png
 │     └─ krea2_xxx.json
-├─ skill/SKILL.md               给 AI 使用的 skill（同 D:/main/data/Data/Skills/ai-gallery）
+├─ skill/SKILL.md               给 AI 使用的 skill（含整理内容与技巧，同 D:/main/data/Data/Skills/ai-gallery）
 ├─ gallery.config.json          ComfyUI 地址 / 默认工作流 / 图库根目录 ("pics")
 └─ README.md
 ```
