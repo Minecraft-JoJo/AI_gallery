@@ -63,14 +63,30 @@ Next.js 图库服务 (localhost:3100)
 ## 二、快速开始
 
 ```bash
-cd D:/main/AI/AI_gallery
+cd AI_gallery          # 进入项目目录（源码所在文件夹）
 npm install
 npm run dev                  # 开发模式  http://localhost:3100
 # 或
 npm run build && npm start   # 生产模式  http://localhost:3100
 ```
 
-可选环境变量：`GALLERY_ROOT=D:/其他图库目录`（默认是项目内的 `pics` 文件夹）。
+### 桌面启动器（推荐普通用户）
+
+```bash
+npm run launcher
+```
+
+打开一个 Electron 小窗口（AI 画廊 Launcher）：
+- 自动启动 / 停止本地 Web 服务（首次没有 `.next` 构建会自动 `next build`）
+- 「打开画廊（浏览器）↗」用系统默认浏览器打开 `http://127.0.0.1:3100`（画廊本身还是在浏览器里看的）
+- 打开 `pics` 文件夹、一键自动整理（调用 `/api/organize`）、查看服务日志、实时显示图片 / 日期 / 提示词统计
+- 关闭窗口会自动停止 Web 服务
+
+> 如果 `npm install` 时 Electron 的下载脚本被跳过（部分 npm 策略），手动执行一次 `node node_modules/electron/install.js`。
+> 也可以直接把 `npm run launcher` 做成桌面快捷方式。
+
+
+可选环境变量：`GALLERY_ROOT=/path/to/pics`（默认是项目内的 `pics` 文件夹）。
 
 > `pics/` 已写入 `.gitignore`：图片与 sidecar JSON 属于生成数据，不会提交到 git / GitHub，仓库里只有源码。
 
@@ -178,6 +194,7 @@ npm run organize     # 需要图库服务正在运行（POST /api/organize）
 | 包 | 用途 |
 | --- | --- |
 | `next` / `react` / `react-dom` | App Router、React 19 |
+| `electron`（devDependency） | 桌面启动器窗口（`launcher/`） |
 | `lucide-react` | 全站图标 |
 | `framer-motion` | Toast 弹簧动画 |
 | `@tsparticles/react` + `@tsparticles/slim` | 星空粒子背景（星点 + 连线 + 鼠标 grab） |
@@ -217,7 +234,9 @@ AI_gallery/                     ← 本项目（git 仓库，项目根目录）
 │  └─ 2026-12-26/               ← 日期 / 合集文件夹
 │     ├─ krea2_xxx.png
 │     └─ krea2_xxx.json
-├─ skill/SKILL.md               给 AI 使用的 skill（含整理内容与技巧，同 D:/main/data/Data/Skills/ai-gallery）
+├─ skill/SKILL.md               给 AI 使用的 skill（含整理内容与技巧，同时安装到 Skills 目录供 AI 自动发现）
+├─ workflows/krea_anime.json    内置默认工作流（只读副本，可在 gallery.config.json 换成自己的）
+├─ launcher/                    Electron 启动器（启动 Web 服务 + 打开浏览器）
 ├─ gallery.config.json          ComfyUI 地址 / 默认工作流 / 图库根目录 ("pics")
 └─ README.md
 ```

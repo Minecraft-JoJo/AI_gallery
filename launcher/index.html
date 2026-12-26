@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 画廊 Launcher</title>
+<style>
+  :root {
+    --bg: #06080e;
+    --text: #eef1f7;
+    --muted: #8f9bb2;
+    --line: rgba(255, 255, 255, .09);
+    --line-strong: rgba(255, 255, 255, .2);
+    --panel: rgba(255, 255, 255, .05);
+    --panel-2: rgba(255, 255, 255, .09);
+    --accent: #e9c98c;
+    --accent-2: #8ddccb;
+    --accent-3: #f0a3c2;
+    --ok: #6fe3b0;
+    --err: #ff7b8f;
+    --serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, "Times New Roman", serif;
+    --sans: "Inter", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    --ease: cubic-bezier(.22, .61, .36, 1);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: var(--sans); color: var(--text); background: var(--bg); overflow: hidden;
+    display: flex; flex-direction: column; user-select: none; -webkit-font-smoothing: antialiased;
+  }
+  /* 背景 */
+  .bg {
+    position: fixed; inset: -20%; z-index: 0; pointer-events: none; filter: blur(60px) saturate(1.15);
+    background:
+      radial-gradient(30% 30% at 18% 22%, rgba(141, 220, 203, .2), transparent 70%),
+      radial-gradient(28% 28% at 82% 16%, rgba(233, 201, 140, .18), transparent 70%),
+      radial-gradient(34% 34% at 72% 82%, rgba(240, 163, 194, .14), transparent 70%),
+      radial-gradient(30% 30% at 16% 84%, rgba(112, 138, 255, .16), transparent 70%);
+    animation: drift 24s ease-in-out infinite alternate;
+  }
+  @keyframes drift { from { transform: translate3d(-2%, -1%, 0) scale(1); } to { transform: translate3d(2%, 2%, 0) scale(1.08); } }
+  .noise {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .25; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  }
+
+  /* 顶栏（可拖动） */
+  .bar {
+    position: relative; z-index: 2; height: 52px; flex: none;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14px 0 20px; -webkit-app-region: drag;
+    border-bottom: 1px solid var(--line);
+    background: rgba(10, 14, 22, .55); backdrop-filter: blur(18px);
+  }
+  .brand { display: flex; align-items: baseline; gap: 10px; }
+  .brand .mark { color: var(--accent); font-size: 17px; text-shadow: 0 0 18px rgba(233, 201, 140, .7); }
+  .brand .name { font-family: var(--serif); font-size: 18px; letter-spacing: .08em; font-weight: 600; }
+  .brand .sub { font-size: 10px; letter-spacing: .28em; color: var(--muted); text-transform: uppercase; }
+  .win-btns { display: flex; gap: 6px; -webkit-app-region: no-drag; }
+  .win-btns button {
+    width: 34px; height: 30px; border-radius: 9px; border: 1px solid transparent; background: transparent;
+    color: var(--muted); font-size: 13px; cursor: pointer; transition: .2s;
+  }
+  .win-btns button:hover { background: var(--panel-2); color: var(--text); border-color: var(--line); }
+  .win-btns #closeBtn:hover { background: rgba(255, 90, 110, .22); color: #ffb3bf; border-color: rgba(255, 90, 110, .4); }
+
+  main {
+    position: relative; z-index: 2; flex: 1; min-height: 0; overflow-y: auto;
+    padding: 22px 30px 16px; display: flex; flex-direction: column; gap: 18px;
+  }
+
+  /* 状态区 */
+  .hero { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; padding-top: 6px; }
+  .orb { position: relative; width: 86px; height: 86px; margin-bottom: 6px; }
+  .orb-core {
+    position: absolute; inset: 18px; border-radius: 50%; background: #4b5568; transition: .5s var(--ease);
+    box-shadow: 0 0 0 0 rgba(141, 220, 203, .5);
+  }
+  .orb-ring {
+    position: absolute; inset: 4px; border-radius: 50%; border: 1px solid var(--line-strong);
+    animation: spin 9s linear infinite; border-top-color: var(--accent); transition: border-color .4s;
+  }
+  .orb-ring::after {
+    content: ""; position: absolute; inset: 9px; border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .18);
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .orb[data-state="running"] .orb-core { background: radial-gradient(circle at 35% 30%, #c8fff0, #5ed6c0 45%, #1e8d78); box-shadow: 0 0 44px rgba(111, 227, 176, .65); animation: pulse 2.4s ease-in-out infinite; }
+  .orb[data-state="running"] .orb-ring { border-top-color: var(--ok); border-color: rgba(111, 227, 176, .25); border-top-color: var(--ok); }
+  .orb[data-state="starting"] .orb-core, .orb[data-state="building"] .orb-core { background: radial-gradient(circle at 35% 30%, #ffe8bd, #e9c98c 45%, #a56f1e); box-shadow: 0 0 40px rgba(233, 201, 140, .55); animation: pulse 1.2s ease-in-out infinite; }
+  .orb[data-state="stopping"] .orb-core { background: radial-gradient(circle at 35% 30%, #ffd0d9, #f0a3c2 45%, #a34567); box-shadow: 0 0 36px rgba(240, 163, 194, .5); }
+  .orb[data-state="error"] .orb-core { background: radial-gradient(circle at 35% 30%, #ffc4cc, #ff7b8f 45%, #8c2636); box-shadow: 0 0 36px rgba(255, 123, 143, .55); }
+  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+
+  h1 { margin: 0; font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: .05em; }
+  .sub { margin: 0; color: var(--muted); font-size: 13px; letter-spacing: .04em; min-height: 20px; }
+  .url-pill {
+    margin-top: 6px; padding: 8px 18px; border-radius: 999px; cursor: pointer; user-select: text;
+    font-family: var(--mono); font-size: 13px; letter-spacing: .04em; color: var(--accent);
+    background: rgba(233, 201, 140, .1); border: 1px solid rgba(233, 201, 140, .4); transition: .25s var(--ease);
+  }
+  .url-pill:hover { background: rgba(233, 201, 140, .2); transform: translateY(-1px); }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 6px; min-height: 34px; }
+  .stats span {
+    font-size: 12px; color: var(--muted); padding: 6px 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--panel);
+  }
+  .stats b { color: var(--text); font-weight: 600; margin-right: 3px; }
+
+  .actions { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; justify-content: center; }
+  .btn {
+    position: relative; overflow: hidden; border: 1px solid var(--line-strong); background: var(--panel);
+    color: var(--text); padding: 12px 22px; border-radius: 999px; font-size: 14px; cursor: pointer;
+    transition: .25s var(--ease); font-family: inherit; letter-spacing: .03em;
+  }
+  .btn:hover:not(:disabled) { background: var(--panel-2); transform: translateY(-2px); }
+  .btn:active:not(:disabled) { transform: translateY(0) scale(.98); }
+  .btn:disabled { opacity: .4; cursor: not-allowed; }
+  .btn.primary {
+    border-color: transparent; font-weight: 600; padding: 13px 30px; font-size: 15px;
+    background: linear-gradient(135deg, #e9c98c, #d5a04b); color: #1b1407;
+    box-shadow: 0 14px 40px rgba(233, 201, 140, .25);
+  }
+  .btn.primary:hover:not(:disabled) { filter: brightness(1.08); box-shadow: 0 18px 50px rgba(233, 201, 140, .35); }
+  .mini-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
+  .chip {
+    border: 1px solid var(--line); background: var(--panel); color: var(--muted); padding: 7px 13px;
+    border-radius: 999px; font-size: 12px; cursor: pointer; transition: .25s var(--ease); font-family: inherit;
+  }
+  .chip:hover { color: var(--text); border-color: var(--line-strong); background: var(--panel-2); transform: translateY(-1px); }
+
+  /* 日志 */
+  .log-wrap {
+    flex: 1; min-height: 110px; display: flex; flex-direction: column; border-radius: 16px;
+    border: 1px solid var(--line); background: rgba(8, 11, 18, .55); overflow: hidden;
+  }
+  .log-head {
+    display: flex; justify-content: space-between; align-items: center; padding: 9px 14px;
+    font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
+    border-bottom: 1px solid var(--line); flex: none;
+  }
+  .log-head button { border: 0; background: transparent; color: var(--muted); font-size: 11px; cursor: pointer; letter-spacing: .04em; }
+  .log-head button:hover { color: var(--accent); }
+  #log {
+    margin: 0; padding: 10px 14px; overflow: auto; flex: 1; font-family: var(--mono); font-size: 11px;
+    line-height: 1.6; color: var(--muted); white-space: pre-wrap; word-break: break-all; user-select: text;
+  }
+
+  footer {
+    position: relative; z-index: 2; flex: none; text-align: center; padding: 9px 12px 12px;
+    font-size: 11px; letter-spacing: .14em; color: var(--muted); border-top: 1px solid var(--line);
+    background: rgba(10, 14, 22, .4);
+  }
+
+  /* Toast */
+  #toast {
+    position: fixed; left: 50%; bottom: 46px; transform: translate(-50%, 16px); opacity: 0; z-index: 10;
+    padding: 10px 20px; border-radius: 999px; background: rgba(9, 12, 19, .95); border: 1px solid var(--line-strong);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .5); font-size: 13px; pointer-events: none; transition: .35s var(--ease); white-space: nowrap;
+  }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, .14); border-radius: 8px; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="noise"></div>
+
+  <header class="bar">
+    <div class="brand">
+      <span class="mark">✦</span>
+      <span class="name">AI 画廊</span>
+      <span class="sub">Launcher</span>
+    </div>
+    <div class="win-btns">
+      <button id="minBtn" title="最小化">—</button>
+      <button id="closeBtn" title="退出（同时停止服务）">✕</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="orb" id="orb" data-state="idle">
+        <div class="orb-ring"></div>
+        <div class="orb-core"></div>
+      </div>
+      <h1 id="statusTitle">准备中…</h1>
+      <p class="sub" id="statusMsg">本地 Web 服务</p>
+      <div class="url-pill" id="urlPill" title="点击复制地址">http://127.0.0.1:3100</div>
+      <div class="stats" id="stats"></div>
+
+      <div class="actions">
+        <button class="btn primary" id="openBtn" disabled>打开画廊（浏览器）↗</button>
+        <button class="btn" id="toggleBtn" disabled>请稍候…</button>
+      </div>
+      <div class="mini-actions">
+        <button class="chip" id="picsBtn">📁 打开 pics 文件夹</button>
+        <button class="chip" id="orgBtn">✨ 一键自动整理</button>
+        <button class="chip" id="refreshBtn">↻ 刷新状态</button>
+      </div>
+    </section>
+
+    <section class="log-wrap">
+      <div class="log-head"><span>服务日志</span><button id="clearLog">清空</button></div>
+      <pre id="log"></pre>
+    </section>
+  </main>
+
+  <footer>AI 生成图片管理系统 · 服务只在本机运行 · 关闭窗口即停止服务</footer>
+
+  <div id="toast"></div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var state = null;
+  var toastTimer = null;
+
+  function toast(msg) {
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2200);
+  }
+
+  function render(s) {
+    if (!s) return;
+    state = s;
+    var st = s.state || "idle";
+    var running = st === "running";
+    var busy = st === "building" || st === "starting" || st === "stopping";
+    var titles = {
+      idle: "服务未启动",
+      building: "首次构建中…",
+      starting: "正在启动服务…",
+      running: "Web 服务运行中",
+      stopping: "正在停止…",
+      error: "出错了"
+    };
+    $("orb").setAttribute("data-state", st);
+    $("statusTitle").textContent = titles[st] || st;
+    $("statusMsg").textContent = s.message || (running ? "点击下方按钮在浏览器中打开画廊" : "");
+    $("urlPill").textContent = s.url || "http://127.0.0.1:3100";
+    $("openBtn").disabled = !running;
+    var tb = $("toggleBtn");
+    tb.textContent = running ? "停止服务" : busy ? "处理中…" : "启动服务";
+    tb.disabled = busy || (running && s.external);
+
+    var el = $("stats");
+    if (s.stats) {
+      el.innerHTML =
+        "<span><b>" + s.stats.images + "</b>图片</span>" +
+        "<span><b>" + s.stats.dates + "</b>日期 / 合集</span>" +
+        "<span><b>" + s.stats.chars + "</b>角色 / 主题</span>" +
+        "<span><b>" + s.stats.prompts + "</b>提示词</span>";
+    } else {
+      el.innerHTML = "";
+    }
+  }
+
+  window.launcher.getState().then(render);
+  window.launcher.onState(render);
+  window.launcher.onLog(function (line) {
+    var el = $("log");
+    el.textContent += line;
+    if (el.textContent.length > 24000) el.textContent = el.textContent.slice(-16000);
+    el.scrollTop = el.scrollHeight;
+  });
+
+  $("openBtn").onclick = function () { window.launcher.open(); };
+  $("toggleBtn").onclick = function () {
+    if (!state) return;
+    if (state.state === "running") window.launcher.stop();
+    else window.launcher.start();
+  };
+  $("picsBtn").onclick = function () { window.launcher.openPics(); };
+  $("orgBtn").onclick = async function () {
+    if (!state || state.state !== "running") { toast("服务尚未运行，请先启动服务"); return; }
+    toast("正在整理图库…");
+    var j = await window.launcher.organize();
+    if (j && j.ok) toast("整理完成：新建 " + j.created + " · 更新 " + j.updated + " · Hero " + j.hero + " · 精选 " + j.featured);
+    else toast("整理失败：" + ((j && j.error) || "服务未运行"));
+  };
+  $("refreshBtn").onclick = function () { window.launcher.start(); };
+  $("clearLog").onclick = function () { $("log").textContent = ""; };
+  $("urlPill").onclick = function () {
+    try { navigator.clipboard.writeText((state && state.url) || ""); toast("地址已复制"); } catch (e) { /* ignore */ }
+  };
+  $("minBtn").onclick = function () { window.launcher.minimize(); };
+  $("closeBtn").onclick = function () { window.launcher.close(); };
+})();
+</script>
+</body>
+</html>

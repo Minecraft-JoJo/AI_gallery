@@ -6,10 +6,10 @@ version: 1.1.0
 
 # AI_gallery · AI 生成 + 自动整理的图库项目
 
-- 项目根目录：`D:/main/AI/AI_gallery`（源码、`scripts/`、`gallery.config.json` 都在这里）
-- 图库目录：`D:/main/AI/AI_gallery/pics/<YYYY-MM-DD>/`（图片 + 同名 `<stem>.json` sidecar）
+- 项目根目录：名为 `AI_gallery` 的文件夹（源码、`scripts/`、`gallery.config.json`、`pics/` 都在里面；先 `cd` 到该目录）
+- 图库目录：`<项目根目录>/pics/<YYYY-MM-DD>/`（图片 + 同名 `<stem>.json` sidecar）
 - 前端服务：`http://127.0.0.1:3100`（`npm run dev`，或 `npm run build && npm start`）
-- 出图后端：ComfyUI `http://127.0.0.1:8188`（必须已启动；默认工作流见 `gallery.config.json`）
+- 出图后端：ComfyUI `http://127.0.0.1:8188`（必须已启动；默认工作流 `workflows/krea_anime.json`，可在 `gallery.config.json` 或 `--workflow` / `COMFY_WORKFLOW` 覆盖）
 
 ## 什么时候用这个 skill
 
@@ -20,7 +20,7 @@ version: 1.1.0
 ## 生成图片（唯一推荐入口）
 
 ```bash
-cd D:/main/AI/AI_gallery
+cd <AI_gallery 项目根目录>
 npm run generate -- --prompt "<完整提示词>" --title "标题" --character "角色" \
   --tags "标签1,标签2" [--featured] [--hero] [--collections "精选,风格实验"] \
   [--seed N] [--count N] [--width 1024 --height 1536] [--name slug] [--negative "..."] [--workflow krea_anime]
@@ -112,7 +112,8 @@ npm run generate -- --prompt "<完整提示词>" --title "标题" --character "�
 - 快捷键：`Ctrl/⌘+K` 命令面板 · `/` 搜索 · `←/→` 切换 · `F` 收藏 · `C` 复制提示词 · `空格` 幻灯片 · `R` 随机 · `Esc` 关闭 · `?` 帮助
 - API：`GET /api/gallery` · `GET /api/events`（SSE）· `GET /api/thumb/<date>/<file>?w=520` · `GET /api/file/<date>/<file>` · `POST /api/organize`
 - 常用命令：`npm run dev`（3100）· `npm run build` · `npm start` · `npm run typecheck` · `npm run organize` · `npm run generate`
-- 环境变量：`GALLERY_ROOT` 覆盖图库根目录（默认 `pics`）；`COMFY_URL` 覆盖 ComfyUI 地址
+- 环境变量：`GALLERY_ROOT` 覆盖图库根目录（默认 `pics`）；`COMFY_URL` 覆盖 ComfyUI 地址；`COMFY_WORKFLOW` 覆盖默认工作流路径
+- 桌面启动器：`npm run launcher`（Electron 窗口：自动启动/停止 Web 服务、打开浏览器、打开 pics 文件夹、一键自动整理）
 
 ## 使用注意（重要）
 

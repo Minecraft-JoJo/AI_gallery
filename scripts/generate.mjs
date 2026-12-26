@@ -38,10 +38,10 @@ const args = parseArgs(process.argv.slice(2));
 const COMFY = String(args.comfy || process.env.COMFY_URL || CONFIG.comfyUrl || "http://127.0.0.1:8188").replace(/\/$/, "");
 const OUT_ROOT = path.resolve(PROJECT, String(args.outdir || CONFIG.galleryRoot || "pics"));
 const WORKFLOW_PATH = (() => {
-  const w = args.workflow ? String(args.workflow) : CONFIG.workflow;
+  const w = args.workflow || process.env.COMFY_WORKFLOW || CONFIG.workflow;
   if (path.isAbsolute(w)) return w;
   if (w.endsWith(".json")) return path.resolve(PROJECT, w);
-  return path.join(path.dirname(CONFIG.workflow), w + ".json");
+  return path.resolve(PROJECT, "workflows", w + ".json");
 })();
 const TIMEOUT_MS = Number(args.timeout || 900) * 1000;
 const COUNT = Math.max(1, Number(args.count || 1));
