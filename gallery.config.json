@@ -1,0 +1,9 @@
+{
+  "galleryRoot": "..",
+  "comfyUrl": "http://127.0.0.1:8188",
+  "workflow": "D:/main/ComfyUI/ComfyUI_windows_portable/ComfyUI/user/default/workflows/krea_anime.json",
+  "workflowName": "krea_anime",
+  "filenamePrefix": "krea2_anime",
+  "defaultWidth": 1024,
+  "defaultHeight": 1536
+}

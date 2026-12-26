@@ -1,0 +1,208 @@
+# AI 画廊 · Universal AI Gallery
+
+> **AI 调 API 生成图片 → 写结构化 JSON → 自动整理 → 自动策展 → 精美前端浏览**
+
+一个「AI 自动生成 + 自动管理」的本地图片项目：
+AI 通过 `scripts/generate.mjs` 调用 **ComfyUI HTTP API** 出图，为每张图写一份结构化 sidecar JSON（提示词 / 角色 / 标签 / 参数 / 是否上首页），
+图库服务实时监听目录、自动解析、自动策展（Hero 漂浮卡、精选展映），并在 Next.js 前端里以画廊的形式展示。
+
+不绑定某个模型或某个 UI：任何工具（ComfyUI / Stable Diffusion WebUI / Forge / NovelAI / 手动放入）产出的图片都可以放进来。
+
+---
+
+## 一、工作流总览
+
+```
+                ┌────────────────────────────────────────────────────────┐
+   AI (你/脚本)  │  1. npm run generate -- --prompt "..." --title "..."    │
+                │     scripts/generate.mjs                               │
+                │       ├─ 读取 gallery.config.json（ComfyUI 地址 / 工作流）│
+                │       ├─ 把 UI 工作流转成 API prompt（Set/Get、UE、LoRA）│
+                │       ├─ POST /prompt → 轮询 /history → 下载 PNG         │
+                │       └─ 写入 <日期>/<slug>.png + <slug>.json (sidecar) │
+                └──────────────────────────┬─────────────────────────────┘
+                                           ▼
+   D:\main\AI\pics\<YYYY-MM-DD>\          图片 + 同名 JSON
+                                           │  chokidar 监听 → SSE 推送 changed
+                                           ▼
+   Next.js 图库服务 (localhost:3100)
+     ├─ lib/gallery.ts   扫描目录 · zod 校验 sidecar · 解析 PNG 元数据 · 缓存
+     ├─ 自动策展         sidecar.hero / featured 决定首页；缺省时自动均匀挑选
+     ├─ /api/organize    自动补齐缺失 JSON、自动挑选 hero/featured
+     └─ 前端             Hero · 精选展映 · 日期卡 · 瀑布流 · Lightbox · 命令面板
+```
+
+### 自动整理 / 自动策展
+
+- **每次生成**：`generate.mjs` 自动写好 `<slug>.json`（标题、角色、标签、合集、`featured`、`hero`、seed、尺寸、完整提示词…）。
+- **放入任意图片**：只要丢进文件夹，前端自动出现（没有 JSON 也能展示，会解析 PNG 元数据；没有提示词就显示文件信息）。
+- **一键整理**（顶栏魔杖按钮 或 `npm run organize` → `POST /api/organize`）：
+  1. 给缺 sidecar 的图片生成 `<stem>.json`（从同名 `.txt` / 文件名 / 角色规则推导）；
+  2. 给已有 JSON 补齐 `createdAt / prompt / tags / collections / featured / hero / order`；
+  3. 如果没有任何 `hero` / `featured` 标记，按时间均匀挑选 3 张 Hero、14 张精选并写回 JSON；
+  4. 之后扫描器自动读取这些标记 → 首页 Hero 漂浮图卡与「精选展映」自动更新。
+
+---
+
+## 二、快速开始
+
+```bash
+npm install
+npm run dev          # 开发模式  http://localhost:3100
+# 或
+npm run build && npm start   # 生产模式  http://localhost:3100
+```
+
+可选环境变量：`GALLERY_ROOT=D:/其他图库目录`（默认是项目上一级 `D:/main/AI/pics`）。
+
+### 让 AI 生成一张图
+
+```bash
+# 基础：提示词 + 自动写入 PNG 与结构化 JSON
+npm run generate -- --prompt "1girl, silver hair, moonlight, ..." \
+  --title "月下银发" --character "原创" --tags "月夜,银发" --featured
+
+# 从文件读提示词，连出 2 张（seed 递增）
+npm run generate -- --prompt-file prompt.txt --count 2 --hero
+
+# 指定 seed / 尺寸 / 文件名 / 工作流
+npm run generate -- --prompt "..." --seed 12345 --width 1024 --height 1536 --name my_pic --workflow krea_anime
+```
+
+生成完成后文件会出现在 `../<今天日期>/<slug>.png` 与 `<slug>.json`，图库页面会在 1 秒内自动刷新并弹出「自动发现 1 张新图片」。
+
+### 自动整理
+
+```bash
+npm run organize     # 需要图库服务正在运行（POST /api/organize）
+```
+
+---
+
+## 三、Sidecar JSON（每张图一份 `<stem>.json`）
+
+```json
+{
+  "version": 1,
+  "title": "雨夜霓虹街头",
+  "character": "原创角色",
+  "tags": ["雨夜", "霓虹", "透明伞", "低角度"],
+  "collections": ["场景插画", "精选"],
+  "featured": true,
+  "hero": true,
+  "order": 1,
+  "createdAt": "2026-12-26T13:16:00+08:00",
+  "prompt": "buildtree,masterpiece, ... Subject: ... Art style: ...",
+  "negative": "",
+  "tool": "ComfyUI",
+  "model": "krea2TurboOfficialComfy_krea2TurboInt8",
+  "seed": 650087267235899,
+  "steps": 8,
+  "cfg": 1,
+  "sampler": "euler_ancestral",
+  "scheduler": "simple",
+  "width": 1024,
+  "height": 1536,
+  "loras": ["krea2-masterpieces-v51", "..."]
+}
+```
+
+| 字段 | 说明 |
+| --- | --- |
+| `title` / `character` / `tags` | 展示用信息（缺省回退到内置覆盖表 → 文件名 / 提示词识别） |
+| `collections` | 合集名数组（如 `精选`、`风格实验`） |
+| `featured` | 是否进入首页「精选展映」跑马灯 |
+| `hero` | 是否作为首页 Hero 右侧漂浮图卡（最多取 4 张） |
+| `hidden` | `true` 时完全隐藏 |
+| `order` | 同日期内的手动排序权重（小在前） |
+| `createdAt` | 创建时间；缺省取文件 mtime |
+| `prompt` / `negative` | 提示词（也可以放同名 `.txt`，优先级：`.txt` → JSON） |
+| `tool / model / seed / steps / cfg / sampler / scheduler / denoise / width / height / loras / extra` | 生成参数；缺省从图片元数据解析，JSON 里的值优先 |
+
+> 任何未知字段都会原样保留并展示在详情「生成信息」里。
+
+---
+
+## 四、自动元数据解析（不写 JSON 也能看）
+
+- **ComfyUI**：PNG `tEXt prompt`（API JSON）→ 模型 / 文本编码器 / VAE / LoRA（含 Power Lora Loader）/ 采样器 / 步数 / CFG / 种子 / 降噪 / 画幅 / 提示词
+- **Stable Diffusion WebUI / Forge (A1111)**：PNG `parameters` 文本 → 正向 / 反向提示词、Steps、Sampler、Schedule type、CFG、Seed、Size、Model、Denoising strength、`<lora:...>` 等
+- **NovelAI**：PNG `Comment` / `Description` JSON
+- PNG `tEXt / zTXt / iTXt` 全部支持；JPEG / WebP 会用 `exifr` 读 EXIF 文本字段并做二进制启发式解析
+- 提示词按 `Subject / Outfit / Action / Composition / Background / Color palette / Lighting / Art style` 分节解析，其余行作为质量标签
+
+---
+
+## 五、前端功能
+
+- **首页**：渐变 Hero + 漂浮图卡轮播（来自 `hero`）+ 数字滚动统计 + 搜索 / 建议词 + 精选展映跑马灯（来自 `featured`）+ 日期拼贴卡（3D 倾斜 / 高光 / 描边流光）
+- **日期页**：瀑布流 / 网格、模糊搜索、角色筛选、**排序（默认按时间最新优先，另有最早、标题、大小、收藏优先、随机打乱）**、只看收藏、清除筛选、幻灯片
+- **详情 Lightbox**：大图点击定点 2× 放大、底部胶片缩略图条、← → 切换、收藏、复制 / 下载提示词、下载图片、复制路径、查看原图、幻灯片（6s/张 + 进度条）、提示词分节 + 质量标签 + 反向提示词 + 通用参数格 + 原文折叠
+- **命令面板** `Ctrl/⌘ + K`：Fuse.js 模糊搜索图片 / 日期 + 指令（随机、收藏夹、主题…）
+- **缩略图**：`sharp` 按需生成 WebP 缩略图并缓存（卡片 / 跑马灯 / 胶片条 / 命令面板），原图只在详情加载
+- **全局**：星尘 canvas 背景、极光、噪点、跟随鼠标柔光、顶部滚动进度、右下悬浮按钮、Toast（framer-motion 弹簧动画）、深浅主题（View Transitions）、实时同步指示
+- **快捷键**：`Ctrl/⌘+K` 命令面板 · `/` 搜索 · `←/→` 切换 · `F` 收藏 · `C` 复制提示词 · `空格` 幻灯片 · `R` 随机 · `Esc` 关闭 · `?` 帮助
+- `?img=<stem>` 深链直接打开某张图；收藏、主题保存在 localStorage；支持 `prefers-reduced-motion`
+
+---
+
+## 六、API
+
+| 路由 | 说明 |
+| --- | --- |
+| `GET /api/gallery` | 全量扫描结果（sidecar JSON + 元数据，mtime 缓存） |
+| `GET /api/events` | SSE（chokidar 监听）：目录变化推送 `changed` |
+| `GET /api/thumb/<folder>/<file>?w=520` | sharp 按需生成并缓存的 WebP 缩略图 |
+| `POST /api/organize` | 自动整理：补 JSON、自动策展 hero / featured |
+| `GET /api/file/<folder>/<file>` | 读取原图 / `.txt` / `.json`（带路径穿越校验） |
+
+---
+
+## 七、依赖包一览
+
+| 包 | 用途 |
+| --- | --- |
+| `next` / `react` / `react-dom` | App Router、React 19 |
+| `lucide-react` | 全站图标 |
+| `framer-motion` | Toast 弹簧动画 |
+| `@radix-ui/react-select` | 自定义排序下拉（修复原生 option 白底白字问题） |
+| `@radix-ui/react-tooltip` / `@radix-ui/react-dialog` | 已安装，供后续交互组件使用 |
+| `fuse.js` | 命令面板 / 搜索页模糊搜索 |
+| `date-fns` | 中文星期与时间格式化 |
+| `zod` | sidecar JSON 结构校验 |
+| `sharp` | WebP 缩略图生成 |
+| `chokidar` | 图库目录监听（SSE） |
+| `exifr` | JPEG / WebP EXIF 文本读取 |
+| `pretty-bytes` | 文件大小格式化 |
+| `nanoid` | 生成脚本里的随机 id |
+| `clsx` / `swr` / `zustand` | 已安装的通用工具（按需使用） |
+
+---
+
+## 八、目录结构
+
+```
+gallery/                        ← 本项目（git 仓库）
+├─ app/                         Next.js App Router 页面与 API
+│  ├─ api/gallery|events|file|thumb|organize
+│  ├─ day/[date]/page.tsx  favs/  search/  page.tsx  layout.tsx  globals.css
+├─ components/                  GalleryProvider · TopBar · HomeView · DayView · DetailModal ·
+│                               CommandPalette · SortSelect · Card · DateCard · CountUp ·
+│                               StarField · CursorGlow · ScrollProgress · BackToTop …
+├─ lib/
+│  ├─ gallery.ts                扫描 + zod 校验 sidecar + 通用元数据解析 + 缓存 + 策展
+│  ├─ organize.ts               自动整理（补 JSON / 自动策展）
+│  ├─ overrides.ts              已知作品的中文标题 / 角色 / 标签兜底表 + 角色识别规则
+│  ├─ types.ts  ui.ts
+├─ scripts/
+│  ├─ generate.mjs              AI 出图：ComfyUI API → PNG + sidecar JSON
+│  └─ organize.mjs              调用 /api/organize
+├─ gallery.config.json          ComfyUI 地址 / 默认工作流 / 输出根目录
+└─ README.md
+
+D:\main\AI\pics\
+├─ 2026-12-26\                  ← 日期 / 合集文件夹
+│  ├─ krea2_xxx.png            图片
+│  └─ krea2_xxx.json           结构化 sidecar（提示词 / 标签 / 参数 / hero / featured …）
+└─ gallery\                     ← 本项目
+```
