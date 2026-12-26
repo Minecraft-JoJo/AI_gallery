@@ -1,5 +1,5 @@
 {
-  "galleryRoot": "..",
+  "galleryRoot": "pics",
   "comfyUrl": "http://127.0.0.1:8188",
   "workflow": "D:/main/ComfyUI/ComfyUI_windows_portable/ComfyUI/user/default/workflows/krea_anime.json",
   "workflowName": "krea_anime",

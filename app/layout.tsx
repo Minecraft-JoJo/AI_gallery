@@ -5,9 +5,7 @@ import { GalleryProvider } from "@/components/GalleryProvider";
 import { TopBar } from "@/components/TopBar";
 import { DetailModal } from "@/components/DetailModal";
 import { CommandPalette } from "@/components/CommandPalette";
-import { StarField } from "@/components/StarField";
-import { CursorGlow } from "@/components/CursorGlow";
-import { ScrollProgress } from "@/components/ScrollProgress";
+import { ParticlesBackground } from "@/components/ParticlesBackground";
 import { BackToTop } from "@/components/BackToTop";
 
 export const dynamic = "force-dynamic";
@@ -27,11 +25,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>
-        <StarField />
+        <ParticlesBackground />
         <div className="bg-aurora" />
         <div className="bg-noise" />
-        <CursorGlow />
-        <ScrollProgress />
         <GalleryProvider initial={initial}>
           <TopBar />
           <main className="app">{children}</main>

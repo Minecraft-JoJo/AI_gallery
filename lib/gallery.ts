@@ -54,9 +54,9 @@ export const SidecarSchema = z
 
 export type Sidecar = z.infer<typeof SidecarSchema>;
 
-/** 图库根目录：默认是项目上一级（D:/main/AI/pics），可用 GALLERY_ROOT 环境变量覆盖。 */
+/** 图库根目录：默认是项目内的 pics 文件夹（AI_gallery/pics），可用 GALLERY_ROOT 环境变量覆盖。 */
 export function galleryRoot(): string {
-  return process.env.GALLERY_ROOT || path.resolve(process.cwd(), "..");
+  return process.env.GALLERY_ROOT || path.resolve(process.cwd(), "pics");
 }
 
 function hashString(s: string): string {

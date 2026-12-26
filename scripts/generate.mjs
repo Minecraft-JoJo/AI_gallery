@@ -7,7 +7,7 @@
  *   npm run generate -- --prompt-file prompt.txt --count 2
  *   npm run generate -- --prompt "..." --seed 12345 --width 1024 --height 1536 --hero --name my_pic
  *
- * 生成完成后：<galleryRoot>/<YYYY-MM-DD>/<slug>.png + <slug>.json
+ * 生成完成后：<galleryRoot>/<YYYY-MM-DD>/<slug>.png + <slug>.json（默认 AI_gallery/pics/<日期>/）
  * 图库服务监听到目录变化会自动刷新（SSE）。
  */
 import fs from "node:fs";
@@ -36,7 +36,7 @@ function parseArgs(argv) {
 const args = parseArgs(process.argv.slice(2));
 
 const COMFY = String(args.comfy || process.env.COMFY_URL || CONFIG.comfyUrl || "http://127.0.0.1:8188").replace(/\/$/, "");
-const OUT_ROOT = path.resolve(PROJECT, String(args.outdir || CONFIG.galleryRoot || ".."));
+const OUT_ROOT = path.resolve(PROJECT, String(args.outdir || CONFIG.galleryRoot || "pics"));
 const WORKFLOW_PATH = (() => {
   const w = args.workflow ? String(args.workflow) : CONFIG.workflow;
   if (path.isAbsolute(w)) return w;
@@ -250,7 +250,7 @@ async function main() {
   const title = args.title ? String(args.title) : "";
 
   for (let i = 0; i < COUNT; i++) {
-    const seed = args.seed != null && args.seed !== true ? Number(args.seed) + i : randomInt(0, 2 ** 50);
+    const seed = args.seed != null && args.seed !== true ? Number(args.seed) + i : randomInt(0, 281474976710655);
     const prompt = buildPrompt(wf, objectInfo, {
       prompt: promptText,
       negative: args.negative ? String(args.negative) : "",
