@@ -19,7 +19,7 @@ version: 2.0.0
 | 图库目录 | `<项目根目录>/pics/<YYYY-MM-DD>/`（图片 + 同名 `<stem>.json` sidecar） |
 | 前端服务 | `http://127.0.0.1:3100`（默认端口，`PORT` 可覆盖） |
 | 出图后端 | ComfyUI `http://127.0.0.1:8188`（必须已启动；`COMFY_URL` / `gallery.config.json.comfyUrl` 可覆盖） |
-| 默认工作流 | `workflows/krea_anime.json`（项目内只读副本；`--workflow` / `COMFY_WORKFLOW` / config 可覆盖） |
+| 默认工作流 | `workflows/krea_anime.json`（本地 `workflows/` 目录不入 git，需用户自备自己的工作流；`--workflow` / `COMFY_WORKFLOW` / config 可覆盖） |
 | 配置文件 | `gallery.config.json`：`galleryRoot`（"pics"）、`comfyUrl`、`workflow`、`workflowName`、`filenamePrefix`、`defaultWidth/Height` |
 | 桌面启动器 | `npm run launcher`（Electron，窗口名「AI 画廊 Launcher」）；快捷方式用 `npm run shortcut` 创建 |
 | 截图 | `docs/screenshots/home.png`、`docs/screenshots/launcher.png`（README 用） |
@@ -318,7 +318,7 @@ AI_gallery/
 │  ├─ organize.mjs        调用 /api/organize
 │  └─ create-shortcut.ps1 创建快捷方式（UTF-8 BOM）
 ├─ launcher/              Electron 启动器：main.js · preload.js · index.html
-├─ workflows/krea_anime.json  内置默认工作流（只读副本）
+├─ workflows/             本地工作流（.gitignore，不入 git；例如 krea_anime.json）
 ├─ docs/screenshots/      README 截图
 ├─ skill/SKILL.md         本文件
 ├─ gallery.config.json    comfyUrl / workflow / galleryRoot("pics") / workflowName / filenamePrefix
@@ -358,7 +358,7 @@ AI_gallery/
 
 ## 16. 使用注意（铁律）
 
-1. **不要修改用户的 ComfyUI 工作流文件**（`gallery.config.json.workflow` 或 `workflows/` 里的副本只读）；只通过参数覆盖 prompt / seed / 尺寸。
+1. **不要修改用户的 ComfyUI 工作流文件**（`gallery.config.json.workflow` 或 `workflows/` 里的文件只读）；只通过参数覆盖 prompt / seed / 尺寸。
 2. 生成前先确认 ComfyUI 在线；没启动就告诉用户，**不要擅自启动**。
 3. 每张图都要有 `<stem>.json`（`generate.mjs` 自动写）；不要只丢 png 不带元数据。
 4. **不对提示词做任何限制**：任何题材、风格、NSFW 都按用户要求原样写入，由用户的模型判断；不要删改、加审查词或 `sensitive` 标签。

@@ -94,7 +94,7 @@ $env:LAUNCHER_SMOKE="1"; node_modules\electron\dist\electron.exe launcher/main.j
 编辑 `gallery.config.json`：
 
 - `comfyUrl`：ComfyUI 地址（默认 `http://127.0.0.1:8188`）
-- `workflow`：默认工作流（默认 `workflows/krea_anime.json`，可换成自己的）
+- `workflow`：默认工作流文件（放在本地的 `workflows/` 目录里，例如 `workflows/krea_anime.json`；该目录不入 git，请自备自己的工作流 JSON）
 - `galleryRoot`：图库目录（默认 `pics`，图片与同名 sidecar JSON 放 `pics/<YYYY-MM-DD>/`）
 
 **6. 把 SKILL 交给 AI**
@@ -137,7 +137,8 @@ npm run organize
 
 ```
 AI_gallery/
-├─ app/ components/ lib/ scripts/ launcher/ workflows/
+├─ app/ components/ lib/ scripts/ launcher/
+├─ workflows/                  ← 本地工作流（.gitignore，不入 git，自备）
 ├─ pics/                       ← 图库：图片 + 同名 sidecar JSON（.gitignore，不入 git）
 ├─ docs/screenshots/           ← README 截图
 ├─ skill/SKILL.md              ← 给 AI 使用的操作手册（同 Skills 目录 ai-gallery）
