@@ -114,7 +114,7 @@ export function TopBar() {
           <button
             className={"icon-btn" + (particlesOn ? " on" : "")}
             onClick={toggleParticles}
-            title={particlesOn ? "关闭星星特效" : "开启星星特效"}
+            title={particlesOn ? "关闭鼠标与星星的连线" : "开启鼠标与星星的连线"}
             aria-pressed={particlesOn}
           >
             {particlesOn ? <Sparkles size={15} /> : <StarOff size={15} />}

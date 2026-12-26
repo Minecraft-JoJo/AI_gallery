@@ -113,6 +113,12 @@ export function GalleryProvider({
       /* ignore */
     }
     try {
+      // 第一次打开（从未看过说明）→ 自动弹出说明面板
+      if (!localStorage.getItem("gallery:infoSeen")) setInfoOpen(true);
+    } catch {
+      /* ignore */
+    }
+    try {
       const raw = localStorage.getItem("gallery:favs");
       if (raw) {
         const arr = JSON.parse(raw);
@@ -209,10 +215,19 @@ export function GalleryProvider({
       } catch {
         /* ignore */
       }
-      toast(next ? "✦ 已开启星星特效" : "已关闭星星特效");
+      toast(next ? "✦ 已开启鼠标与星星的连线" : "已关闭鼠标与星星的连线（背景星星保留）");
       return next;
     });
   }, [toast]);
+
+  useEffect(() => {
+    if (!infoOpen) return;
+    try {
+      localStorage.setItem("gallery:infoSeen", "1");
+    } catch {
+      /* ignore */
+    }
+  }, [infoOpen]);
 
   /* ---------- 弹层 ---------- */
   const openModal = useCallback((list: GalleryItem[], index: number, opts?: { slideshow?: boolean }) => {

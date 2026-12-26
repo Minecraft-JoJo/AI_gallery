@@ -253,39 +253,68 @@ ipcMain.on("window:close", () => {
   app.quit();
 });
 
-/* ---------------- 生命周期 ---------------- */
-app.whenReady().then(() => {
-  createWindow();
+/* ---------------- 生命周期（单实例 + 与启动器绑定） ---------------- */
+const gotLock = app.requestSingleInstanceLock();
 
-  win.webContents.once("did-finish-load", async () => {
-    setState({});
-    startServer();
-
-    // 冒烟测试模式：自动截图后退出（用于开发验证，不影响正常使用）
-    if (process.env.LAUNCHER_SMOKE === "1") {
-      const t0 = Date.now();
-      while (Date.now() - t0 < 90000) {
-        if (state.state === "running" || state.state === "error") break;
-        await new Promise((r) => setTimeout(r, 500));
-      }
-      await new Promise((r) => setTimeout(r, 1800));
-      try {
-        const img = await win.webContents.capturePage();
-        const out = process.env.LAUNCHER_SHOT || path.join(PROJECT_ROOT, ".cache", "launcher-smoke.png");
-        fs.mkdirSync(path.dirname(out), { recursive: true });
-        fs.writeFileSync(out, img.toPNG());
-        console.log("SMOKE_SHOT " + out);
-      } catch (e) {
-        console.log("SMOKE_SHOT_ERR " + (e && e.message ? e.message : e));
-      }
-      console.log("SMOKE_STATE " + JSON.stringify({ state: state.state, message: state.message, stats: state.stats }));
-      app.quit();
+if (!gotLock) {
+  // 已经有一个启动器在跑 → 直接把那个窗口唤到前台，不重复启动服务
+  app.quit();
+} else {
+  app.on("second-instance", () => {
+    if (win) {
+      if (win.isMinimized()) win.restore();
+      win.show();
+      win.focus();
     }
   });
-});
 
-app.on("before-quit", killChildren);
-app.on("window-all-closed", () => {
-  killChildren();
-  app.quit();
-});
+  app.whenReady().then(() => {
+    createWindow();
+
+    win.webContents.once("did-finish-load", async () => {
+      setState({});
+      startServer();
+
+      // 冒烟测试模式：自动截图后退出（用于开发验证，不影响正常使用）
+      if (process.env.LAUNCHER_SMOKE === "1") {
+        const t0 = Date.now();
+        while (Date.now() - t0 < 90000) {
+          if (state.state === "running" || state.state === "error") break;
+          await new Promise((r) => setTimeout(r, 500));
+        }
+        await new Promise((r) => setTimeout(r, 1800));
+        try {
+          const img = await win.webContents.capturePage();
+          const out = process.env.LAUNCHER_SHOT || path.join(PROJECT_ROOT, ".cache", "launcher-smoke.png");
+          fs.mkdirSync(path.dirname(out), { recursive: true });
+          fs.writeFileSync(out, img.toPNG());
+          console.log("SMOKE_SHOT " + out);
+        } catch (e) {
+          console.log("SMOKE_SHOT_ERR " + (e && e.message ? e.message : e));
+        }
+        console.log("SMOKE_STATE " + JSON.stringify({ state: state.state, message: state.message, stats: state.stats }));
+        app.quit();
+      }
+    });
+  });
+
+  // 启动器退出 → 它拉起的 Next 服务（以及构建进程）一起结束
+  app.on("before-quit", killChildren);
+  app.on("will-quit", killChildren);
+  app.on("window-all-closed", () => {
+    killChildren();
+    app.quit();
+  });
+
+  // 终端里 Ctrl+C / 被结束时也清理子进程
+  process.on("SIGINT", () => {
+    killChildren();
+    app.quit();
+  });
+  process.on("SIGTERM", () => {
+    killChildren();
+    app.quit();
+  });
+  process.on("exit", killChildren);
+}
+

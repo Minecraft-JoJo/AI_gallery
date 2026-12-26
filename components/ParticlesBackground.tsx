@@ -7,8 +7,8 @@ import type { ISourceOptions } from "@tsparticles/engine";
 import { useGallery } from "./GalleryProvider";
 
 /**
- * 背景星空粒子（tsParticles）：满屏星点 + 细线连接；鼠标靠近时星点会向指针连线（grab 模式）。
- * 可在顶栏按钮开关（状态保存在 localStorage）。
+ * 背景星空粒子（tsParticles）：满屏星点 + 星点之间细线相连，始终显示。
+ * 开关只控制「鼠标靠近时星点向指针连线（grab）」是否启用（状态保存在 localStorage）。
  */
 export function ParticlesBackground() {
   const { particlesOn } = useGallery();
@@ -41,7 +41,8 @@ export function ParticlesBackground() {
       interactivity: {
         detectsOn: "window",
         events: {
-          onHover: { enable: true, mode: "grab" },
+          // 只开关「鼠标与星星连线」，背景星星与星点连线一直保留
+          onHover: { enable: particlesOn, mode: "grab" },
           onClick: { enable: false },
           resize: { enable: true },
         },
@@ -50,10 +51,8 @@ export function ParticlesBackground() {
         },
       },
     }),
-    []
+    [particlesOn]
   );
-
-  if (!particlesOn) return null;
 
   return (
     <ParticlesProvider init={loadSlim}>

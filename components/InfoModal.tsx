@@ -29,8 +29,8 @@ export function InfoModal() {
         <div className="info-steps">
           <div className="info-step">
             <b>01</b>
-            <strong>AI 出图</strong>
-            <span>你告诉 AI 想要什么，它调用 ComfyUI 工作流生成图片。</span>
+            <strong>让 AI 读 README 和 SKILL</strong>
+            <span>先把项目的 README 与 SKILL 交给 AI 阅读，然后让 AI 生成图片。</span>
           </div>
           <div className="info-step">
             <b>02</b>
