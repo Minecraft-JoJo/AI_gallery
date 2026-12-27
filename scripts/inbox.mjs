@@ -40,7 +40,8 @@ function summarize(file) {
     let prompt = ""; let params = {};
     if (p.chunks.prompt) {
       try {
-        const j = JSON.parse(p.chunks.prompt);
+        let j;
+        try { j = JSON.parse(p.chunks.prompt); } catch { j = JSON.parse(p.chunks.prompt.replace(/([:\[,]\s*)(-?Infinity|NaN)(\s*[,}\]])/g, "$1null$3")); }
         const texts = []; const loras = [];
         for (const n of Object.values(j)) {
           const ct = n.class_type || ""; const inp = n.inputs || {};

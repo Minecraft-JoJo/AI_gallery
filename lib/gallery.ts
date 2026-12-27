@@ -141,6 +141,17 @@ export function mergeMeta(base: GenMeta, patch: GenMeta): GenMeta {
   return out;
 }
 
+
+/** ComfyUI 的 prompt JSON 里偶尔带 JS 的 NaN / Infinity（非法 JSON），解析前先宽松替换为 null */
+export function parseJsonLoose(text: string): unknown {
+  try {
+    return JSON.parse(text);
+  } catch {
+    const fixed = text.replace(/([:\[,]\s*)(-?Infinity|NaN)(\s*[,}\]])/g, "$1null$3");
+    return JSON.parse(fixed);
+  }
+}
+
 /** ComfyUI：PNG tEXt 里的 prompt JSON（API 格式）。 */
 export function parseComfy(json: unknown): { meta: GenMeta; prompt: string } {
   const meta: GenMeta = { tool: "ComfyUI" };
@@ -314,7 +325,7 @@ export function metaFromChunks(chunks: Record<string, string>, sidecar?: Record<
 
   if (chunks.prompt) {
     try {
-      const r = parseComfy(JSON.parse(chunks.prompt));
+      const r = parseComfy(parseJsonLoose(chunks.prompt));
       meta = mergeMeta(meta, r.meta);
       prompt = r.prompt || prompt;
     } catch { /* not comfy json */ }
