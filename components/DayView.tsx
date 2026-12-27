@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Heart, Play, Search, X } from "lucide-react";
 import { useGallery } from "./GalleryProvider";
 import { Card } from "./Card";
+import { Masonry } from "./Masonry";
 import { SortSelect } from "./SortSelect";
 import { isIsoDate, weekday } from "@/lib/ui";
 
@@ -176,11 +177,19 @@ export function DayView({ date }: { date: string }) {
           </div>
         </div>
       ) : (
-        <div className={layout === "grid" ? "grid-view" : "masonry"}>
-          {list.map((it, i) => (
-            <Card key={it.id} item={it} index={i} onOpen={() => openModal(list, i)} />
-          ))}
-        </div>
+        layout === "grid" ? (
+          <div className="grid-view">
+            {list.map((it, i) => (
+              <Card key={it.id} item={it} index={i} onOpen={() => openModal(list, i)} />
+            ))}
+          </div>
+        ) : (
+          <Masonry>
+            {list.map((it, i) => (
+              <Card key={it.id} item={it} index={i} onOpen={() => openModal(list, i)} />
+            ))}
+          </Masonry>
+        )
       )}
     </>
   );

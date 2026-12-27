@@ -7,6 +7,7 @@ import Fuse from "fuse.js";
 import { Search } from "lucide-react";
 import { useGallery } from "./GalleryProvider";
 import { Card } from "./Card";
+import { Masonry } from "./Masonry";
 
 const SUGGESTIONS = ["雷电影", "青花瓷", "俯拍", "夜景", "水彩", "波普"];
 
@@ -119,11 +120,11 @@ export function SearchView() {
       ) : null}
 
       {list.length > 0 && (
-        <div className="masonry">
+        <Masonry>
           {list.map((it, i) => (
             <Card key={it.id} item={it} index={i} onOpen={() => openModal(list, i)} />
           ))}
-        </div>
+        </Masonry>
       )}
     </>
   );

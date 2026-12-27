@@ -247,6 +247,12 @@ npm run characters -- show raiden_shogun --subject            # 查看单个角�
 
 ## 8. 整理内容与技巧
 
+**整理原则（用户要求）**
+
+- **不要看图片本身**：整理 / 生成时不靠读图去理解画面内容，只看提示词 + 工作流（元数据）即可。
+- **AI 自己生成的图**：sidecar JSON 可以写得比较简单（`title / character / tags / prompt` 等最小字段即可），模型 / seed / steps 等参数由 PNG 元数据自动解析。
+- **整理用户给的图**：ComfyUI 生成的 PNG 本身就带工作流信息（`tEXt` 里的 `prompt` / `workflow` JSON），`npm run organize` / 扫描器会从中提取提示词、模型、seed、steps、CFG、LoRA 等，无需读图；A1111 / NovelAI 的 PNG 同理。
+
 **sidecar 约定**
 
 - `title`：中文 4–10 字，场景 + 亮点（「雨夜霓虹街头」「紫藤庭院缘侧」），同系列可编号

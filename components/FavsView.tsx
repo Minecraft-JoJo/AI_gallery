@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useGallery } from "./GalleryProvider";
 import { Card } from "./Card";
+import { Masonry } from "./Masonry";
 
 export function FavsView() {
   const { data, favs, openModal } = useGallery();
@@ -24,11 +25,11 @@ export function FavsView() {
       </div>
 
       {list.length ? (
-        <div className="masonry">
+        <Masonry>
           {list.map((it, i) => (
             <Card key={it.id} item={it} index={i} onOpen={() => openModal(list, i)} />
           ))}
-        </div>
+        </Masonry>
       ) : (
         <div className="empty">
           <b>还没有收藏</b>
