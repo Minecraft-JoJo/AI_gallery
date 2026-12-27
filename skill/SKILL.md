@@ -130,7 +130,7 @@ npm run generate -- --prompt "test" --dry-run
 
 ### 5.1 角色库：AnimaDex 人物标签大全（`data/characters/`）
 
-项目内置了 [AnimaDex](https://animadex.net/?mode=characters&sort=liked) 的 200 个人物条目（41 个系列，按人气排序），出图时可直接按分类挑角色：
+项目内置了 **2195 个角色 / 276 个系列** 的人物标签库（按人气排序）：来自 AnimaDex 公开人物页（Top 200，带示例图）+ 其同源 Danbooru 人物标签 CSV（Laxhar/noob-wiki，取 count ≥ 1000 的角色，含可莉 / 心海 / 妮露 等）。出图时可直接按分类挑角色：
 
 | 文件 | 内容 |
 | --- | --- |
@@ -155,9 +155,10 @@ npm run characters -- show raiden_shogun --subject            # 查看单个角�
 - 从 `--subject` 拿到的行就是标准写法：`Subject: <trigger>, <角色特征 tags...>`（trigger 如 `raiden shogun, genshin impact` 原样放最前；tags 是 Danbooru 风格特征标签，krea2 / anima 系列模型都吃）
 - 可按 facet 换口味：`--hair "pink hair" --eye "red eyes"`、`--hair-length "long hair"`、`--tag "twintails"` 等；再按 `count`（人气/参考图数）排序挑
 - 用户自己给了角色标签串时**以用户的为准**，数据集只作补充参考；可对 tags 增删（是否保留/去掉某些标签按用户要求）
-- 数据集只是 AnimaDex 的 200 个热门角色，不是全量 Danbooru；没收录的角色直接按用户给的标签写
+- 数据集覆盖 2195 个热门角色（count ≥ 1000）+ AnimaDex Top 200；更冷门的角色没收录就直接按用户给的标签写
 
-**刷新数据**：`npm run fetch-characters`（读 sitemap.xml → 逐个公开人物页 `/c/<slug>`，遵守 robots：不访问 `/api/`；约 1 分钟；抓完自动重写上面三个文件）
+**刷新数据**：`npm run fetch-characters`（AnimaDex sitemap → 公开人物页 `/c/<slug>`（遵守 robots：不访问 `/api/`）+ 下载同源 Danbooru CSV（hf-mirror 缓存到 `.cache/`）→ 按 `count ≥ 1000` 筛选合并；约 1 分钟；抓完自动重写上面三个文件。`-- --min-count 500` 可放宽到更多冷门角色，`-- --refresh-csv` 重新下载 CSV）
+**写提示词提示**：trigger 里带括号的角色（如 `klee (genshin impact)`）在提示词中可写成转义形式 `klee \(genshin impact\)`（与用户之前用的写法一致）；`--subject` 输出的是未转义形式，写入 prompt 时按需加反斜杠。
 **分类词表**：沿用 AnimaDex 官方 facet —— 发色 23 类（`aqua hair` … `white hair`）/ 发长 6 级（`very short hair` → `absurdly long hair`）/ 瞳色 14 类（`aqua eyes` … `yellow eyes`）/ 性别（Female / Male / Ambiguous / Non-Human）
 
 
