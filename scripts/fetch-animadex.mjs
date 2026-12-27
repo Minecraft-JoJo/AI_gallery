@@ -32,7 +32,7 @@ const DELAY_MS = 60;
 
 const argv = process.argv.slice(2);
 const argVal = (name, def) => { const i = argv.indexOf(name); return i >= 0 && argv[i + 1] ? argv[i + 1] : def; };
-const MIN_COUNT = Number(argVal("--min-count", 1000));
+const MIN_COUNT = Number(argVal("--min-count", 200));
 const REFRESH_CSV = argv.includes("--refresh-csv");
 
 // ---- AnimaDex 官方 facet 词表（来自 zetaneko/AnimaDex animadex/db.py） ----
@@ -213,7 +213,7 @@ async function main() {
       for (const k of getKeys(c)) {
         if (!k) continue;
         if (!map.has(k)) map.set(k, []);
-        map.get(k).push({ slug: c.slug, name: c.name, series: c.series, count: c.count, trigger: c.trigger });
+        map.get(k).push({ slug: c.slug, name: c.name, count: c.count });
       }
     }
     return Array.from(map.entries())
@@ -238,10 +238,10 @@ async function main() {
       fetchedAt,
       total: characters.length,
       characters,
-    }, null, 2) + "\n",
+    }) + "\n",
     "utf8"
   );
-  fs.writeFileSync(path.join(OUT_DIR, "categories.json"), JSON.stringify(categories, null, 2) + "\n", "utf8");
+  fs.writeFileSync(path.join(OUT_DIR, "categories.json"), JSON.stringify(categories) + "\n", "utf8");
 
   // ---- characters.md ----
   const md = [];
