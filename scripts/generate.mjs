@@ -235,6 +235,53 @@ async function downloadImage(img) {
   return Buffer.from(await res.arrayBuffer());
 }
 
+
+/* ---------------- 从本次提交的 API prompt + PNG 中提取完整生成参数（写进 sidecar JSON） ---------------- */
+function extractParams(prompt, buf) {
+  const meta = {};
+  const loras = [];
+  let width = 0, height = 0;
+  try {
+    if (buf && buf.length > 24 && buf.toString("latin1", 1, 4) === "PNG") {
+      width = buf.readUInt32BE(16);
+      height = buf.readUInt32BE(20);
+    }
+  } catch { /* ignore */ }
+  for (const node of Object.values(prompt || {})) {
+    const ct = node.class_type || "";
+    const inp = node.inputs || {};
+    if (meta.steps == null && typeof inp.steps === "number") {
+      meta.steps = inp.steps;
+      if (typeof inp.cfg === "number") meta.cfg = inp.cfg;
+      if (typeof inp.sampler_name === "string") meta.sampler = inp.sampler_name;
+      if (typeof inp.scheduler === "string") meta.scheduler = inp.scheduler;
+      if (typeof inp.denoise === "number") meta.denoise = inp.denoise;
+      const sd = inp.seed ?? inp.noise_seed;
+      if (typeof sd === "number" || typeof sd === "string") meta.seed = sd;
+    }
+    if (/UNETLoader|CheckpointLoader/i.test(ct)) {
+      const name = inp.unet_name || inp.ckpt_name;
+      if (name) meta.model = String(name).replace(/\.(safetensors|ckpt|gguf|pt)$/i, "");
+    }
+    if (ct === "CLIPLoader" && inp.clip_name) meta.text_encoder = String(inp.clip_name).replace(/\.(safetensors|ckpt)$/i, "");
+    if (ct === "VAELoader" && inp.vae_name) meta.vae = String(inp.vae_name).replace(/\.(safetensors|ckpt)$/i, "");
+    if (ct === "ResolutionSelector" && inp.aspect_ratio) meta.aspect = inp.aspect_ratio;
+    if (/LoraLoader|Power Lora/i.test(ct)) {
+      if (typeof inp.lora_name === "string" && inp.lora_name) {
+        loras.push(String(inp.lora_name).replace(/\.(safetensors|ckpt)$/i, "").split(/[\/]/).pop());
+      }
+      for (const [k, v] of Object.entries(inp)) {
+        if (/^lora_\d+$/i.test(k) && v && typeof v === "object" && v.on && v.lora) {
+          loras.push(String(v.lora).replace(/\.safetensors$/i, "").split(/[\/]/).pop());
+        }
+      }
+    }
+  }
+  if (loras.length) meta.loras = Array.from(new Set(loras));
+  if (width) { meta.width = width; meta.height = height; }
+  return meta;
+}
+
 /* ---------------- 主流程 ---------------- */
 async function main() {
   const wf = JSON.parse(fs.readFileSync(WORKFLOW_PATH, "utf8"));
@@ -283,6 +330,7 @@ async function main() {
     fs.writeFileSync(path.join(outDir, file), buf);
 
     const now = new Date().toISOString();
+    const params = extractParams(prompt, buf);
     const sidecar = {
       version: 1,
       title: title || stem,
@@ -297,9 +345,19 @@ async function main() {
       negative: args.negative ? String(args.negative) : "",
       tool: "ComfyUI",
       workflow: CONFIG.workflowName || path.basename(WORKFLOW_PATH, ".json"),
-      seed,
-      width: args.width ? Number(args.width) : undefined,
-      height: args.height ? Number(args.height) : undefined,
+      model: params.model,
+      text_encoder: params.text_encoder,
+      vae: params.vae,
+      aspect: params.aspect,
+      seed: params.seed ?? seed,
+      steps: params.steps,
+      cfg: params.cfg,
+      sampler: params.sampler,
+      scheduler: params.scheduler,
+      denoise: params.denoise,
+      width: params.width || (args.width ? Number(args.width) : undefined),
+      height: params.height || (args.height ? Number(args.height) : undefined),
+      loras: params.loras,
       generator: { script: "scripts/generate.mjs", comfyUrl: COMFY, workflowPath: WORKFLOW_PATH },
     };
     fs.writeFileSync(path.join(outDir, stem + ".json"), JSON.stringify(sidecar, null, 2) + "\n", "utf8");
