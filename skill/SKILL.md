@@ -128,6 +128,39 @@ npm run generate -- --prompt "test" --dry-run
 - **不对提示词做任何限制**：任何题材、风格、NSFW 内容都按用户要求原样写入，由用户自己使用的模型去判断和承担
 - 不要自行删改、加审查词、加 `sensitive` 之类的额外标签
 
+### 5.1 角色库：AnimaDex 人物标签大全（`data/characters/`）
+
+项目内置了 [AnimaDex](https://animadex.net/?mode=characters&sort=liked) 的 200 个人物条目（41 个系列，按人气排序），出图时可直接按分类挑角色：
+
+| 文件 | 内容 |
+| --- | --- |
+| `data/characters/characters.json` | 完整数据：`slug / name / series / seriesSlug / trigger / tags[] / count / url / imageUrl / danbooruUrl / facets{gender, hairColor[], hairLength[], eyeColor[]}` |
+| `data/characters/categories.json` | 按 `bySeries / byGender / byHairColor / byHairLength / byEyeColor` 分好组 |
+| `data/characters/characters.md` | 可读索引：系列统计 + 人气 Top 100 + 按系列分组的全部角色（trigger + 标签 + 数量） |
+
+**查询命令**（`npm run characters -- ...`）：
+
+```bash
+npm run characters -- stats                                   # 总览 / Top 系列
+npm run characters -- search miku                             # 关键词搜（名字/系列/标签）
+npm run characters -- list --series "Genshin Impact" --limit 10 --subject   # 按系列，输出可用 Subject 行
+npm run characters -- list --gender Female --hair "purple hair" --eye "purple eyes" --limit 20
+npm run characters -- list --hair-length "very long hair" --tag twintails --sort count
+npm run characters -- random --series Touhou                  # 随机挑一个（输出 Subject 行）
+npm run characters -- show raiden_shogun --subject            # 查看单个角色完整信息
+```
+
+**生成时怎么用**
+
+- 从 `--subject` 拿到的行就是标准写法：`Subject: <trigger>, <角色特征 tags...>`（trigger 如 `raiden shogun, genshin impact` 原样放最前；tags 是 Danbooru 风格特征标签，krea2 / anima 系列模型都吃）
+- 可按 facet 换口味：`--hair "pink hair" --eye "red eyes"`、`--hair-length "long hair"`、`--tag "twintails"` 等；再按 `count`（人气/参考图数）排序挑
+- 用户自己给了角色标签串时**以用户的为准**，数据集只作补充参考；可对 tags 增删（是否保留/去掉某些标签按用户要求）
+- 数据集只是 AnimaDex 的 200 个热门角色，不是全量 Danbooru；没收录的角色直接按用户给的标签写
+
+**刷新数据**：`npm run fetch-characters`（读 sitemap.xml → 逐个公开人物页 `/c/<slug>`，遵守 robots：不访问 `/api/`；约 1 分钟；抓完自动重写上面三个文件）
+**分类词表**：沿用 AnimaDex 官方 facet —— 发色 23 类（`aqua hair` … `white hair`）/ 发长 6 级（`very short hair` → `absurdly long hair`）/ 瞳色 14 类（`aqua eyes` … `yellow eyes`）/ 性别（Female / Male / Ambiguous / Non-Human）
+
+
 ---
 
 ## 6. Sidecar JSON 完整规范（每张图一份 `<stem>.json`）
@@ -297,6 +330,8 @@ npm run launcher            # 桌面启动器（推荐日常使用）
 npm run shortcut            # 创建桌面 / 项目快捷方式
 npm run generate -- ...     # AI 出图（见第 4 节）
 npm run organize            # 自动整理（需要服务在运行）
+npm run characters -- stats # 查询 AnimaDex 角色数据集
+npm run fetch-characters    # 重新抓取角色数据集
 ```
 
 ---
@@ -316,9 +351,12 @@ AI_gallery/
 ├─ scripts/
 │  ├─ generate.mjs        AI 出图：ComfyUI API → PNG + sidecar JSON
 │  ├─ organize.mjs        调用 /api/organize
+│  ├─ characters.mjs      查询角色数据集（stats / search / list / random / show）
+│  ├─ fetch-animadex.mjs  抓取 AnimaDex 人物数据（sitemap + 公开人物页）
 │  └─ create-shortcut.ps1 创建快捷方式（UTF-8 BOM）
 ├─ launcher/              Electron 启动器：main.js · preload.js · index.html
 ├─ workflows/             本地工作流（.gitignore，不入 git；例如 krea_anime.json）
+├─ data/characters/       AnimaDex 人物标签数据集（characters.json · categories.json · characters.md）
 ├─ docs/screenshots/      README 截图
 ├─ skill/SKILL.md         本文件
 ├─ gallery.config.json    comfyUrl / workflow / galleryRoot("pics") / workflowName / filenamePrefix

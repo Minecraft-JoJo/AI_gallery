@@ -128,6 +128,7 @@ npm run organize
 - **背景**：tsParticles 星空粒子（星点细线相连；鼠标连线可在顶栏开关，背景星星保留）
 - **性能**：`sharp` 按需 WebP 缩略图缓存、`chokidar` 目录监听 + SSE 实时刷新、文件 mtime 缓存
 - **通用元数据**：ComfyUI（PNG tEXt prompt）、A1111 / Forge（parameters）、NovelAI（Comment JSON）、JPEG EXIF、sidecar JSON
+- **角色库**：内置 AnimaDex 200 个人物标签（按系列 / 性别 / 发色 / 发长 / 瞳色分类），AI 可按分类挑选角色出图
 - **首次打开自动弹出说明面板**：讲清这是「AI 生成图片」的管理系统，第一步就是让 AI 读 README 和 SKILL 再出图
 - **桌面启动器**：Electron 无边框小窗、状态球、统计、日志、一键整理、单实例、生命周期绑定
 
@@ -140,6 +141,7 @@ AI_gallery/
 ├─ app/ components/ lib/ scripts/ launcher/
 ├─ workflows/                  ← 本地工作流（.gitignore，不入 git，自备）
 ├─ pics/                       ← 图库：图片 + 同名 sidecar JSON（.gitignore，不入 git）
+├─ data/characters/            ← AnimaDex 人物标签数据集（200 角色 · 41 系列，分类/标签/trigger）
 ├─ docs/screenshots/           ← README 截图
 ├─ skill/SKILL.md              ← 给 AI 使用的操作手册（同 Skills 目录 ai-gallery）
 ├─ gallery.config.json         ← ComfyUI 地址 / 默认工作流 / 图库根目录（"pics"）

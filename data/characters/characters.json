@@ -1,0 +1,7094 @@
+{
+  "source": "https://animadex.net/?mode=characters&sort=liked",
+  "fetchedAt": "2026-12-27T02:13:02.015Z",
+  "total": 200,
+  "characters": [
+    {
+      "slug": "hatsune_miku",
+      "name": "Hatsune Miku",
+      "series": "Vocaloid",
+      "seriesSlug": "vocaloid",
+      "trigger": "hatsune miku, vocaloid",
+      "tags": [
+        "1girl",
+        "aqua eyes",
+        "blue eyes",
+        "very long hair",
+        "aqua hair",
+        "long hair",
+        "twintails",
+        "detached sleeves"
+      ],
+      "count": 103500,
+      "url": "https://animadex.net/c/hatsune_miku",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hatsune%20miku%2C%20vocaloid.png?v=1779412784",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hatsune_miku",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "aqua hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "aqua eyes",
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hakurei_reimu",
+      "name": "Hakurei Reimu",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "hakurei reimu, touhou",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "red eyes",
+        "brown hair",
+        "long hair",
+        "black hair",
+        "hair bow",
+        "hair tubes",
+        "red bow",
+        "detached sleeves"
+      ],
+      "count": 78109,
+      "url": "https://animadex.net/c/hakurei_reimu",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hakurei%20reimu%2C%20touhou.png?v=1779412790",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hakurei_reimu",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes",
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kirisame_marisa",
+      "name": "Kirisame Marisa",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kirisame marisa, touhou",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "blonde hair",
+        "long hair",
+        "single braid",
+        "witch hat"
+      ],
+      "count": 70313,
+      "url": "https://animadex.net/c/kirisame_marisa",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kirisame%20marisa%2C%20touhou.png?v=1779412796",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kirisame_marisa",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "remilia_scarlet",
+      "name": "Remilia Scarlet",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "remilia scarlet, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "short hair",
+        "blue hair",
+        "mob cap",
+        "bat wings",
+        "bat wings"
+      ],
+      "count": 52085,
+      "url": "https://animadex.net/c/remilia_scarlet",
+      "imageUrl": "https://blobs.animadex.net/Outputs/remilia%20scarlet%2C%20touhou.png?v=1779412802",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=remilia_scarlet",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "flandre_scarlet",
+      "name": "Flandre Scarlet",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "flandre scarlet, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "blonde hair",
+        "short hair",
+        "side ponytail",
+        "mob cap",
+        "wings",
+        "wings",
+        "one side up",
+        "crystal"
+      ],
+      "count": 51774,
+      "url": "https://animadex.net/c/flandre_scarlet",
+      "imageUrl": "https://blobs.animadex.net/Outputs/flandre%20scarlet%2C%20touhou.png?v=1779412808",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=flandre_scarlet",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "izayoi_sakuya",
+      "name": "Izayoi Sakuya",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "izayoi sakuya, touhou",
+      "tags": [
+        "1girl",
+        "maid",
+        "maid headdress",
+        "maid",
+        "blue eyes",
+        "grey hair",
+        "short hair",
+        "twin braids"
+      ],
+      "count": 45846,
+      "url": "https://animadex.net/c/izayoi_sakuya",
+      "imageUrl": "https://blobs.animadex.net/Outputs/izayoi%20sakuya%2C%20touhou.png?v=1779412814",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=izayoi_sakuya",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "admiral_(kancolle)",
+      "name": "Admiral (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "admiral (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "long hair",
+        "naval uniform"
+      ],
+      "count": 37769,
+      "url": "https://animadex.net/c/admiral_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/admiral%20(kancolle)%2C%20kantai%20collection.png?v=1779412820",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=admiral_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "artoria_pendragon_(fate)",
+      "name": "Artoria Pendragon (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "artoria pendragon (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "hair between eyes",
+        "blonde hair",
+        "long hair",
+        "ahoge",
+        "sidelocks"
+      ],
+      "count": 37549,
+      "url": "https://animadex.net/c/artoria_pendragon_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/artoria%20pendragon%20(fate)%2C%20fate%20(series).png?v=1779412827",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=artoria_pendragon_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kochiya_sanae",
+      "name": "Kochiya Sanae",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kochiya sanae, touhou",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "green hair",
+        "long hair",
+        "frog hair ornament",
+        "snake hair ornament",
+        "hair tubes",
+        "large breasts",
+        "detached sleeves",
+        "snake"
+      ],
+      "count": 35270,
+      "url": "https://animadex.net/c/kochiya_sanae",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kochiya%20sanae%2C%20touhou.png?v=1779412833",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kochiya_sanae",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "konpaku_youmu",
+      "name": "Konpaku Youmu",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "konpaku youmu, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "short hair",
+        "white hair",
+        "grey hair",
+        "black hairband",
+        "hair ribbon",
+        "katana"
+      ],
+      "count": 34762,
+      "url": "https://animadex.net/c/konpaku_youmu",
+      "imageUrl": "https://blobs.animadex.net/Outputs/konpaku%20youmu%2C%20touhou.png?v=1779412839",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=konpaku_youmu",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "alice_margatroid",
+      "name": "Alice Margatroid",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "alice margatroid, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blonde hair",
+        "short hair",
+        "hairband"
+      ],
+      "count": 34711,
+      "url": "https://animadex.net/c/alice_margatroid",
+      "imageUrl": "https://blobs.animadex.net/Outputs/alice%20margatroid%2C%20touhou.png?v=1779412845",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=alice_margatroid",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "komeiji_koishi",
+      "name": "Komeiji Koishi",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "komeiji koishi, touhou",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "third eye",
+        "green hair",
+        "short hair",
+        "yellow shirt",
+        "hat ribbon",
+        "green skirt",
+        "long sleeves",
+        "wide sleeves",
+        "eyeball",
+        "heart of string"
+      ],
+      "count": 34606,
+      "url": "https://animadex.net/c/komeiji_koishi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/komeiji%20koishi%2C%20touhou.png?v=1779412851",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=komeiji_koishi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "cirno",
+      "name": "Cirno",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "cirno, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blue hair",
+        "short hair",
+        "hair bow",
+        "blue dress",
+        "blue bow",
+        "ice wings",
+        "wings",
+        "ice wings"
+      ],
+      "count": 34522,
+      "url": "https://animadex.net/c/cirno",
+      "imageUrl": "https://blobs.animadex.net/Outputs/cirno%2C%20touhou.png?v=1779412857",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=cirno",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "patchouli_knowledge",
+      "name": "Patchouli Knowledge",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "patchouli knowledge, touhou",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "purple hair",
+        "long hair",
+        "crescent hat ornament",
+        "hat"
+      ],
+      "count": 34400,
+      "url": "https://animadex.net/c/patchouli_knowledge",
+      "imageUrl": "https://blobs.animadex.net/Outputs/patchouli%20knowledge%2C%20touhou.png?v=1779412863",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=patchouli_knowledge",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yakumo_yukari",
+      "name": "Yakumo Yukari",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "yakumo yukari, touhou",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "blonde hair",
+        "long hair",
+        "large breasts",
+        "hat ribbon",
+        "mob cap"
+      ],
+      "count": 32439,
+      "url": "https://animadex.net/c/yakumo_yukari",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yakumo%20yukari%2C%20touhou.png?v=1779412869",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yakumo_yukari",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shameimaru_aya",
+      "name": "Shameimaru Aya",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "shameimaru aya, touhou",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "red eyes",
+        "short hair",
+        "black hair",
+        "tokin hat",
+        "black wings",
+        "black wings"
+      ],
+      "count": 28778,
+      "url": "https://animadex.net/c/shameimaru_aya",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shameimaru%20aya%2C%20touhou.png?v=1779412875",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shameimaru_aya",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "reisen_udongein_inaba",
+      "name": "Reisen Udongein Inaba",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "reisen udongein inaba, touhou",
+      "tags": [
+        "1girl",
+        "rabbit ears",
+        "red eyes",
+        "purple hair",
+        "long hair",
+        "very long hair"
+      ],
+      "count": 26936,
+      "url": "https://animadex.net/c/reisen_udongein_inaba",
+      "imageUrl": "https://blobs.animadex.net/Outputs/reisen%20udongein%20inaba%2C%20touhou.png?v=1779412881",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=reisen_udongein_inaba",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "fujiwara_no_mokou",
+      "name": "Fujiwara No Mokou",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "fujiwara no mokou, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "white hair",
+        "very long hair",
+        "long hair",
+        "grey hair",
+        "hair bow",
+        "suspenders"
+      ],
+      "count": 26555,
+      "url": "https://animadex.net/c/fujiwara_no_mokou",
+      "imageUrl": "https://blobs.animadex.net/Outputs/fujiwara%20no%20mokou%2C%20touhou.png?v=1779412887",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=fujiwara_no_mokou",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "akemi_homura",
+      "name": "Akemi Homura",
+      "series": "Mahou Shoujo Madoka Magica",
+      "seriesSlug": "mahou_shoujo_madoka_magica",
+      "trigger": "akemi homura, mahou shoujo madoka magica",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "long hair",
+        "black hair",
+        "hairband",
+        "magical girl",
+        "magical girl"
+      ],
+      "count": 25854,
+      "url": "https://animadex.net/c/akemi_homura",
+      "imageUrl": "https://blobs.animadex.net/Outputs/akemi%20homura%2C%20mahou%20shoujo%20madoka%20magica.png?v=1779412893",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=akemi_homura",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "komeiji_satori",
+      "name": "Komeiji Satori",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "komeiji satori, touhou",
+      "tags": [
+        "1girl",
+        "pink eyes",
+        "purple eyes",
+        "third eye",
+        "short hair",
+        "pink hair",
+        "purple hair",
+        "hairband",
+        "long sleeves",
+        "eyeball",
+        "heart"
+      ],
+      "count": 25658,
+      "url": "https://animadex.net/c/komeiji_satori",
+      "imageUrl": "https://blobs.animadex.net/Outputs/komeiji%20satori%2C%20touhou.png?v=1779412899",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=komeiji_satori",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair",
+          "purple hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "pink eyes",
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kaname_madoka",
+      "name": "Kaname Madoka",
+      "series": "Mahou Shoujo Madoka Magica",
+      "seriesSlug": "mahou_shoujo_madoka_magica",
+      "trigger": "kaname madoka, mahou shoujo madoka magica",
+      "tags": [
+        "1girl",
+        "pink eyes",
+        "pink hair",
+        "short hair",
+        "short twintails",
+        "hair ribbon",
+        "hair bow",
+        "white gloves",
+        "magical girl",
+        "magical girl"
+      ],
+      "count": 25106,
+      "url": "https://animadex.net/c/kaname_madoka",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kaname%20madoka%2C%20mahou%20shoujo%20madoka%20magica.png?v=1779412905",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kaname_madoka",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "pink eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hong_meiling",
+      "name": "Hong Meiling",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "hong meiling, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "red hair",
+        "long hair",
+        "twin braids",
+        "large breasts",
+        "hat"
+      ],
+      "count": 24910,
+      "url": "https://animadex.net/c/hong_meiling",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hong%20meiling%2C%20touhou.png?v=1779412911",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hong_meiling",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "saigyouji_yuyuko",
+      "name": "Saigyouji Yuyuko",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "saigyouji yuyuko, touhou",
+      "tags": [
+        "1girl",
+        "pink eyes",
+        "pink hair",
+        "short hair",
+        "large breasts",
+        "blue kimono",
+        "hat",
+        "mob cap",
+        "triangular headpiece"
+      ],
+      "count": 24033,
+      "url": "https://animadex.net/c/saigyouji_yuyuko",
+      "imageUrl": "https://blobs.animadex.net/Outputs/saigyouji%20yuyuko%2C%20touhou.png?v=1779412917",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=saigyouji_yuyuko",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "pink eyes"
+        ]
+      }
+    },
+    {
+      "slug": "inubashiri_momiji",
+      "name": "Inubashiri Momiji",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "inubashiri momiji, touhou",
+      "tags": [
+        "1girl",
+        "wolf ears",
+        "wolf tail",
+        "red eyes",
+        "short hair",
+        "white hair",
+        "tokin hat",
+        "pom pom (clothes)",
+        "detached sleeves"
+      ],
+      "count": 22580,
+      "url": "https://animadex.net/c/inubashiri_momiji",
+      "imageUrl": "https://blobs.animadex.net/Outputs/inubashiri%20momiji%2C%20touhou.png?v=1779412923",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=inubashiri_momiji",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kaga_(kancolle)",
+      "name": "Kaga (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "kaga (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "long hair",
+        "side ponytail",
+        "large breasts"
+      ],
+      "count": 21439,
+      "url": "https://animadex.net/c/kaga_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kaga%20(kancolle)%2C%20kantai%20collection.png?v=1779412929",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kaga_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kagamine_rin",
+      "name": "Kagamine Rin",
+      "series": "Vocaloid",
+      "seriesSlug": "vocaloid",
+      "trigger": "kagamine rin, vocaloid",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blonde hair",
+        "short hair",
+        "hair bow",
+        "hairclip"
+      ],
+      "count": 20804,
+      "url": "https://animadex.net/c/kagamine_rin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kagamine%20rin%2C%20vocaloid.png?v=1779412935",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kagamine_rin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yakumo_ran",
+      "name": "Yakumo Ran",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "yakumo ran, touhou",
+      "tags": [
+        "1girl",
+        "fox tail",
+        "multiple tails",
+        "fox ears",
+        "yellow eyes",
+        "blonde hair",
+        "short hair",
+        "large breasts",
+        "mob cap"
+      ],
+      "count": 20095,
+      "url": "https://animadex.net/c/yakumo_ran",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yakumo%20ran%2C%20touhou.png?v=1779412941",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yakumo_ran",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kaenbyou_rin",
+      "name": "Kaenbyou Rin",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kaenbyou rin, touhou",
+      "tags": [
+        "1girl",
+        "cat ears",
+        "cat tail",
+        "extra ears",
+        "two tails",
+        "pointy ears",
+        "red eyes",
+        "red hair",
+        "long hair",
+        "twin braids",
+        "hair bow",
+        "nekomata"
+      ],
+      "count": 19199,
+      "url": "https://animadex.net/c/kaenbyou_rin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kaenbyou%20rin%2C%20touhou.png?v=1779412947",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kaenbyou_rin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "konpaku_youmu_(ghost)",
+      "name": "Konpaku Youmu (Ghost)",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "konpaku youmu (ghost), touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "short hair",
+        "white hair",
+        "grey hair",
+        "black hairband",
+        "hair ribbon",
+        "katana",
+        "ghost"
+      ],
+      "count": 19188,
+      "url": "https://animadex.net/c/konpaku_youmu_(ghost)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/konpaku%20youmu%20(ghost)%2C%20touhou.png?v=1779412953",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=konpaku_youmu_(ghost)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "rumia",
+      "name": "Rumia",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "rumia, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "blonde hair",
+        "short hair",
+        "hair ribbon"
+      ],
+      "count": 18934,
+      "url": "https://animadex.net/c/rumia",
+      "imageUrl": "https://blobs.animadex.net/Outputs/rumia%2C%20touhou.png?v=1779412959",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=rumia",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "moriya_suwako",
+      "name": "Moriya Suwako",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "moriya suwako, touhou",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "blonde hair",
+        "short hair",
+        "hair ribbon",
+        "hat",
+        "wide sleeves",
+        "long sleeves"
+      ],
+      "count": 18811,
+      "url": "https://animadex.net/c/moriya_suwako",
+      "imageUrl": "https://blobs.animadex.net/Outputs/moriya%20suwako%2C%20touhou.png?v=1779412965",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=moriya_suwako",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shimakaze_(kancolle)",
+      "name": "Shimakaze (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "shimakaze (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "long hair",
+        "blonde hair",
+        "hairband",
+        "navel",
+        "serafuku",
+        "elbow gloves",
+        "striped clothes",
+        "striped thighhighs",
+        "white gloves",
+        "black panties",
+        "highleg panties",
+        "pleated skirt",
+        "crop top"
+      ],
+      "count": 18583,
+      "url": "https://animadex.net/c/shimakaze_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shimakaze%20(kancolle)%2C%20kantai%20collection.png?v=1779412971",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shimakaze_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "miki_sayaka",
+      "name": "Miki Sayaka",
+      "series": "Mahou Shoujo Madoka Magica",
+      "seriesSlug": "mahou_shoujo_madoka_magica",
+      "trigger": "miki sayaka, mahou shoujo madoka magica",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blue hair",
+        "short hair",
+        "cape",
+        "magical girl",
+        "magical girl"
+      ],
+      "count": 18150,
+      "url": "https://animadex.net/c/miki_sayaka",
+      "imageUrl": "https://blobs.animadex.net/Outputs/miki%20sayaka%2C%20mahou%20shoujo%20madoka%20magica.png?v=1779412977",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=miki_sayaka",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "chen",
+      "name": "Chen",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "chen, touhou",
+      "tags": [
+        "1girl",
+        "cat ears",
+        "cat tail",
+        "two tails",
+        "multiple tails",
+        "animal ear piercing",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "mob cap",
+        "nekomata"
+      ],
+      "count": 18000,
+      "url": "https://animadex.net/c/chen",
+      "imageUrl": "https://blobs.animadex.net/Outputs/chen%2C%20touhou.png?v=1779412984",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=chen",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ganyu_(genshin_impact)",
+      "name": "Ganyu (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "ganyu (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "goat horns",
+        "horns",
+        "purple eyes",
+        "hair between eyes",
+        "blue hair",
+        "long hair",
+        "ahoge",
+        "sidelocks",
+        "medium breasts",
+        "large breasts",
+        "thighs",
+        "black gloves",
+        "bare shoulders",
+        "detached sleeves",
+        "neck bell",
+        "bodystocking"
+      ],
+      "count": 17983,
+      "url": "https://animadex.net/c/ganyu_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ganyu%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779412990",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ganyu_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kazami_yuuka",
+      "name": "Kazami Yuuka",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kazami yuuka, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "green hair",
+        "short hair",
+        "large breasts",
+        "plaid vest",
+        "plaid skirt",
+        "ascot"
+      ],
+      "count": 17885,
+      "url": "https://animadex.net/c/kazami_yuuka",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kazami%20yuuka%2C%20touhou.png?v=1779412996",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kazami_yuuka",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "reiuji_utsuho",
+      "name": "Reiuji Utsuho",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "reiuji utsuho, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "third eye",
+        "long hair",
+        "black hair",
+        "brown hair",
+        "hair bow",
+        "large breasts",
+        "green skirt",
+        "green bow",
+        "black wings",
+        "wings",
+        "black wings",
+        "arm cannon"
+      ],
+      "count": 17874,
+      "url": "https://animadex.net/c/reiuji_utsuho",
+      "imageUrl": "https://blobs.animadex.net/Outputs/reiuji%20utsuho%2C%20touhou.png?v=1779413002",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=reiuji_utsuho",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "saber_(fate)",
+      "name": "Saber (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "saber (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "blonde hair",
+        "ahoge",
+        "hair ribbon"
+      ],
+      "count": 17175,
+      "url": "https://animadex.net/c/saber_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/saber%20(fate)%2C%20fate%20(series).png?v=1779413008",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=saber_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "sensei_(blue_archive)",
+      "name": "Sensei (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "sensei (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "long hair",
+        "very long hair",
+        "black hair",
+        "large breasts",
+        "halo",
+        "long sleeves"
+      ],
+      "count": 17119,
+      "url": "https://animadex.net/c/sensei_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/sensei%20(blue%20archive)%2C%20blue%20archive.png?v=1779413014",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=sensei_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "mash_kyrielight",
+      "name": "Mash Kyrielight",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "mash kyrielight, fate (series)",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "hair over one eye",
+        "short hair",
+        "pink hair",
+        "purple hair",
+        "large breasts",
+        "navel",
+        "bare shoulders"
+      ],
+      "count": 16894,
+      "url": "https://animadex.net/c/mash_kyrielight",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mash%20kyrielight%2C%20fate%20(series).png?v=1779413020",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mash_kyrielight",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair",
+          "purple hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hibiki_(kancolle)",
+      "name": "Hibiki (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "hibiki (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "long hair",
+        "grey hair",
+        "white hair",
+        "serafuku",
+        "serafuku",
+        "flat cap",
+        "pleated skirt",
+        "long sleeves"
+      ],
+      "count": 16827,
+      "url": "https://animadex.net/c/hibiki_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hibiki%20(kancolle)%2C%20kantai%20collection.png?v=1779413026",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hibiki_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair",
+          "white hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tatara_kogasa",
+      "name": "Tatara Kogasa",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "tatara kogasa, touhou",
+      "tags": [
+        "1girl",
+        "heterochromia",
+        "red eyes",
+        "blue eyes",
+        "blue hair",
+        "short hair",
+        "purple umbrella",
+        "karakasa obake"
+      ],
+      "count": 16499,
+      "url": "https://animadex.net/c/tatara_kogasa",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tatara%20kogasa%2C%20touhou.png?v=1779413032",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tatara_kogasa",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes",
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kawashiro_nitori",
+      "name": "Kawashiro Nitori",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kawashiro nitori, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blue hair",
+        "short hair",
+        "two side up",
+        "hair bobbles",
+        "hat",
+        "backpack",
+        "key"
+      ],
+      "count": 16434,
+      "url": "https://animadex.net/c/kawashiro_nitori",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kawashiro%20nitori%2C%20touhou.png?v=1779413038",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kawashiro_nitori",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shigure_(kancolle)",
+      "name": "Shigure (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "shigure (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "long hair",
+        "brown hair",
+        "black hair",
+        "single braid",
+        "ahoge",
+        "hair flaps",
+        "hair over shoulder",
+        "hair ornament"
+      ],
+      "count": 16343,
+      "url": "https://animadex.net/c/shigure_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shigure%20(kancolle)%2C%20kantai%20collection.png?v=1779413044",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shigure_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kamishirasawa_keine",
+      "name": "Kamishirasawa Keine",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kamishirasawa keine, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "long hair",
+        "blue hair",
+        "large breasts",
+        "hat"
+      ],
+      "count": 16201,
+      "url": "https://animadex.net/c/kamishirasawa_keine",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kamishirasawa%20keine%2C%20touhou.png?v=1779413050",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kamishirasawa_keine",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hinanawi_tenshi",
+      "name": "Hinanawi Tenshi",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "hinanawi tenshi, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "blue hair",
+        "long hair",
+        "very long hair",
+        "hat"
+      ],
+      "count": 15907,
+      "url": "https://animadex.net/c/hinanawi_tenshi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hinanawi%20tenshi%2C%20touhou.png?v=1779413056",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hinanawi_tenshi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "sakura_kyoko",
+      "name": "Sakura Kyoko",
+      "series": "Mahou Shoujo Madoka Magica",
+      "seriesSlug": "mahou_shoujo_madoka_magica",
+      "trigger": "sakura kyoko, mahou shoujo madoka magica",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "red hair",
+        "long hair",
+        "ponytail",
+        "hair bow",
+        "magical girl"
+      ],
+      "count": 15497,
+      "url": "https://animadex.net/c/sakura_kyoko",
+      "imageUrl": "https://blobs.animadex.net/Outputs/sakura%20kyoko%2C%20mahou%20shoujo%20madoka%20magica.png?v=1779413062",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=sakura_kyoko",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tomoe_mami",
+      "name": "Tomoe Mami",
+      "series": "Mahou Shoujo Madoka Magica",
+      "seriesSlug": "mahou_shoujo_madoka_magica",
+      "trigger": "tomoe mami, mahou shoujo madoka magica",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "blonde hair",
+        "long hair",
+        "drill hair",
+        "twintails",
+        "large breasts",
+        "fingerless gloves",
+        "twin drills",
+        "magical girl",
+        "magical girl",
+        "beret"
+      ],
+      "count": 15303,
+      "url": "https://animadex.net/c/tomoe_mami",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tomoe%20mami%2C%20mahou%20shoujo%20madoka%20magica.png?v=1779413068",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tomoe_mami",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "warrior_of_light_(ff14)",
+      "name": "Warrior Of Light (Ff14)",
+      "series": "Final Fantasy",
+      "seriesSlug": "final_fantasy",
+      "trigger": "warrior of light (ff14), final fantasy",
+      "tags": [
+        "1girl",
+        "cat ears",
+        "cat tail",
+        "blue eyes",
+        "long hair",
+        "short hair",
+        "large breasts",
+        "medium breasts",
+        "miqo'te",
+        "au ra"
+      ],
+      "count": 15083,
+      "url": "https://animadex.net/c/warrior_of_light_(ff14)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/warrior%20of%20light%20(ff14)%2C%20final%20fantasy.png?v=1779413074",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=warrior_of_light_(ff14)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [],
+        "hairLength": [
+          "long hair",
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "houraisan_kaguya",
+      "name": "Houraisan Kaguya",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "houraisan kaguya, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "black hair",
+        "long hair",
+        "very long hair",
+        "long sleeves",
+        "hime cut"
+      ],
+      "count": 14952,
+      "url": "https://animadex.net/c/houraisan_kaguya",
+      "imageUrl": "https://blobs.animadex.net/Outputs/houraisan%20kaguya%2C%20touhou.png?v=1779413080",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=houraisan_kaguya",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "mystia_lorelei",
+      "name": "Mystia Lorelei",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "mystia lorelei, touhou",
+      "tags": [
+        "1girl",
+        "animal ears",
+        "bird ears",
+        "short hair",
+        "pink hair",
+        "hat",
+        "bird wings",
+        "wings",
+        "white wings",
+        "bird wings",
+        "wings"
+      ],
+      "count": 14759,
+      "url": "https://animadex.net/c/mystia_lorelei",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mystia%20lorelei%2C%20touhou.png?v=1779413086",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mystia_lorelei",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "raiden_shogun",
+      "name": "Raiden Shogun",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "raiden shogun, genshin impact",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "mole under eye",
+        "purple hair",
+        "long hair",
+        "very long hair",
+        "braided ponytail",
+        "hair ornament",
+        "large breasts",
+        "cleavage",
+        "thighs",
+        "purple kimono",
+        "purple nails",
+        "obi",
+        "bridal gauntlets"
+      ],
+      "count": 14690,
+      "url": "https://animadex.net/c/raiden_shogun",
+      "imageUrl": "https://blobs.animadex.net/Outputs/raiden%20shogun%2C%20genshin%20impact.png?v=1779413092",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=raiden_shogun",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "lumine_(genshin_impact)",
+      "name": "Lumine (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "lumine (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "hair between eyes",
+        "blonde hair",
+        "short hair with long locks",
+        "sidelocks",
+        "hair flower",
+        "medium breasts",
+        "large breasts",
+        "cleavage",
+        "white dress",
+        "bare shoulders"
+      ],
+      "count": 14661,
+      "url": "https://animadex.net/c/lumine_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/lumine%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413098",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=lumine_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "koakuma",
+      "name": "Koakuma",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "koakuma, touhou",
+      "tags": [
+        "1girl",
+        "demon wings",
+        "red eyes",
+        "red hair",
+        "long hair",
+        "large breasts",
+        "head wings",
+        "bat wings",
+        "bat wings"
+      ],
+      "count": 14604,
+      "url": "https://animadex.net/c/koakuma",
+      "imageUrl": "https://blobs.animadex.net/Outputs/koakuma%2C%20touhou.png?v=1779413104",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=koakuma",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "link",
+      "name": "Link",
+      "series": "The Legend Of Zelda",
+      "seriesSlug": "the_legend_of_zelda",
+      "trigger": "link, the legend of zelda",
+      "tags": [
+        "1boy",
+        "pointy ears",
+        "blue eyes",
+        "blonde hair",
+        "earrings"
+      ],
+      "count": 14530,
+      "url": "https://animadex.net/c/link",
+      "imageUrl": "https://blobs.animadex.net/Outputs/link%2C%20the%20legend%20of%20zelda.png?v=1779413110",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=link",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "souryuu_asuka_langley",
+      "name": "Souryuu Asuka Langley",
+      "series": "Neon Genesis Evangelion",
+      "seriesSlug": "neon_genesis_evangelion",
+      "trigger": "souryuu asuka langley, neon genesis evangelion",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "long hair",
+        "orange hair",
+        "brown hair",
+        "two side up",
+        "medium breasts",
+        "plugsuit",
+        "plugsuit",
+        "pilot suit",
+        "red bodysuit",
+        "interface headset"
+      ],
+      "count": 14494,
+      "url": "https://animadex.net/c/souryuu_asuka_langley",
+      "imageUrl": "https://blobs.animadex.net/Outputs/souryuu%20asuka%20langley%2C%20neon%20genesis%20evangelion.png?v=1779413116",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=souryuu_asuka_langley",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "orange hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "inaba_tewi",
+      "name": "Inaba Tewi",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "inaba tewi, touhou",
+      "tags": [
+        "1girl",
+        "rabbit ears",
+        "rabbit tail",
+        "red eyes",
+        "short hair",
+        "black hair",
+        "brown hair",
+        "rabbit girl"
+      ],
+      "count": 13954,
+      "url": "https://animadex.net/c/inaba_tewi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/inaba%20tewi%2C%20touhou.png?v=1779413123",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=inaba_tewi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ibuki_suika",
+      "name": "Ibuki Suika",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "ibuki suika, touhou",
+      "tags": [
+        "1girl",
+        "horns",
+        "horn ribbon",
+        "orange hair",
+        "long hair",
+        "very long hair",
+        "blonde hair",
+        "hair bow",
+        "chain"
+      ],
+      "count": 13888,
+      "url": "https://animadex.net/c/ibuki_suika",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ibuki%20suika%2C%20touhou.png?v=1779413129",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ibuki_suika",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "orange hair",
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "houshou_marine",
+      "name": "Houshou Marine",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "houshou marine, hololive",
+      "tags": [
+        "1girl",
+        "heterochromia",
+        "red eyes",
+        "yellow eyes",
+        "red hair",
+        "long hair",
+        "twintails",
+        "hair ribbon",
+        "large breasts",
+        "cleavage",
+        "bare shoulders",
+        "virtual youtuber",
+        "virtual youtuber"
+      ],
+      "count": 13598,
+      "url": "https://animadex.net/c/houshou_marine",
+      "imageUrl": "https://blobs.animadex.net/Outputs/houshou%20marine%2C%20hololive.png?v=1779413135",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=houshou_marine",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes",
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kongou_(kancolle)",
+      "name": "Kongou (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "kongou (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "long hair",
+        "brown hair",
+        "ahoge",
+        "double bun",
+        "hairband",
+        "large breasts",
+        "japanese clothes",
+        "japanese clothes",
+        "detached sleeves",
+        "bare shoulders",
+        "nontraditional miko",
+        "headgear",
+        "nontraditional miko"
+      ],
+      "count": 13586,
+      "url": "https://animadex.net/c/kongou_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kongou%20(kancolle)%2C%20kantai%20collection.png?v=1779413141",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kongou_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nazrin",
+      "name": "Nazrin",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "nazrin, touhou",
+      "tags": [
+        "1girl",
+        "mouse ears",
+        "mouse tail",
+        "red eyes",
+        "grey hair",
+        "short hair",
+        "mouse (animal)",
+        "pendant"
+      ],
+      "count": 13388,
+      "url": "https://animadex.net/c/nazrin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nazrin%2C%20touhou.png?v=1779413147",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nazrin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kagamine_len",
+      "name": "Kagamine Len",
+      "series": "Vocaloid",
+      "seriesSlug": "vocaloid",
+      "trigger": "kagamine len, vocaloid",
+      "tags": [
+        "1boy",
+        "blue eyes",
+        "aqua eyes",
+        "blonde hair",
+        "short ponytail",
+        "headphones"
+      ],
+      "count": 13337,
+      "url": "https://animadex.net/c/kagamine_len",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kagamine%20len%2C%20vocaloid.png?v=1779413153",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kagamine_len",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "blue eyes",
+          "aqua eyes"
+        ]
+      }
+    },
+    {
+      "slug": "gawr_gura",
+      "name": "Gawr Gura",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "gawr gura, hololive",
+      "tags": [
+        "1girl",
+        "shark girl",
+        "shark tail",
+        "sharp teeth",
+        "blue eyes",
+        "streaked hair",
+        "blue hair",
+        "grey hair",
+        "long hair",
+        "medium hair",
+        "shark hair ornament",
+        "blunt bangs",
+        "two side up",
+        "blue hoodie",
+        "long sleeves",
+        "virtual youtuber",
+        "virtual youtuber",
+        "blue nails",
+        "fins"
+      ],
+      "count": 13210,
+      "url": "https://animadex.net/c/gawr_gura",
+      "imageUrl": "https://blobs.animadex.net/Outputs/gawr%20gura%2C%20hololive.png?v=1779413159",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=gawr_gura",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "streaked hair",
+          "blue hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "inazuma_(kancolle)",
+      "name": "Inazuma (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "inazuma (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "hair between eyes",
+        "brown hair",
+        "long hair",
+        "folded ponytail",
+        "serafuku",
+        "serafuku"
+      ],
+      "count": 13034,
+      "url": "https://animadex.net/c/inazuma_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/inazuma%20(kancolle)%2C%20kantai%20collection.png?v=1779413165",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=inazuma_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hijiri_byakuren",
+      "name": "Hijiri Byakuren",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "hijiri byakuren, touhou",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "gradient hair",
+        "long hair",
+        "purple hair",
+        "blonde hair",
+        "brown hair",
+        "large breasts"
+      ],
+      "count": 13022,
+      "url": "https://animadex.net/c/hijiri_byakuren",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hijiri%20byakuren%2C%20touhou.png?v=1779413171",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hijiri_byakuren",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "gradient hair",
+          "purple hair",
+          "blonde hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "fujimaru_ritsuka_(male)",
+      "name": "Fujimaru Ritsuka (Male)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "fujimaru ritsuka (male), fate (series)",
+      "tags": [
+        "1boy",
+        "blue eyes",
+        "black hair",
+        "short hair",
+        "chaldea uniform"
+      ],
+      "count": 12865,
+      "url": "https://animadex.net/c/fujimaru_ritsuka_(male)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/fujimaru%20ritsuka%20(male)%2C%20fate%20(series).png?v=1779413177",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=fujimaru_ritsuka_(male)",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tamamo_(fate)",
+      "name": "Tamamo (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "tamamo (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "fox girl",
+        "fox ears",
+        "fox tail",
+        "animal ear fluff",
+        "yellow eyes",
+        "hair between eyes",
+        "pink hair",
+        "long hair",
+        "large breasts",
+        "cleavage"
+      ],
+      "count": 12622,
+      "url": "https://animadex.net/c/tamamo_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tamamo%20(fate)%2C%20fate%20(series).png?v=1779413183",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tamamo_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "akagi_(kancolle)",
+      "name": "Akagi (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "akagi (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "long hair",
+        "brown hair",
+        "japanese clothes",
+        "muneate"
+      ],
+      "count": 12589,
+      "url": "https://animadex.net/c/akagi_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/akagi%20(kancolle)%2C%20kantai%20collection.png?v=1779413189",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=akagi_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "houjuu_nue",
+      "name": "Houjuu Nue",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "houjuu nue, touhou",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "red eyes",
+        "black hair",
+        "short hair",
+        "ahoge",
+        "black thighhighs",
+        "black dress",
+        "asymmetrical wings",
+        "blue wings",
+        "red wings",
+        "asymmetrical wings",
+        "snake"
+      ],
+      "count": 12429,
+      "url": "https://animadex.net/c/houjuu_nue",
+      "imageUrl": "https://blobs.animadex.net/Outputs/houjuu%20nue%2C%20touhou.png?v=1779413195",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=houjuu_nue",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "fujimaru_ritsuka_(female)",
+      "name": "Fujimaru Ritsuka (Female)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "fujimaru ritsuka (female), fate (series)",
+      "tags": [
+        "1girl",
+        "hair between eyes",
+        "orange eyes",
+        "yellow eyes",
+        "orange hair",
+        "short hair",
+        "ahoge",
+        "side ponytail",
+        "hair scrunchie",
+        "medium breasts",
+        "one side up"
+      ],
+      "count": 12324,
+      "url": "https://animadex.net/c/fujimaru_ritsuka_(female)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/fujimaru%20ritsuka%20(female)%2C%20fate%20(series).png?v=1779413201",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=fujimaru_ritsuka_(female)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "orange hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "orange eyes",
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "inkling_player_character",
+      "name": "Inkling Player Character",
+      "series": "Splatoon (Series)",
+      "seriesSlug": "splatoon_(series)",
+      "trigger": "inkling player character, splatoon (series)",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "tentacle hair",
+        "long hair",
+        "blunt bangs"
+      ],
+      "count": 12163,
+      "url": "https://animadex.net/c/inkling_player_character",
+      "imageUrl": "https://blobs.animadex.net/Outputs/inkling%20player%20character%2C%20splatoon%20(series).png?v=1779413207",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=inkling_player_character",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "jeanne_d'arc_alter_(fate)",
+      "name": "Jeanne D'arc Alter (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "jeanne d'arc alter (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "hair between eyes",
+        "white hair",
+        "short hair",
+        "grey hair",
+        "very long hair",
+        "ahoge",
+        "large breasts",
+        "cleavage"
+      ],
+      "count": 11755,
+      "url": "https://animadex.net/c/jeanne_d'arc_alter_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/jeanne%20d%27arc%20alter%20(fate)%2C%20fate%20(series).png?v=1779413219",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=jeanne_d'arc_alter_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "pikachu",
+      "name": "Pikachu",
+      "series": "Pokemon",
+      "seriesSlug": "pokemon",
+      "trigger": "pikachu, pokemon",
+      "tags": [
+        "no humans",
+        "pokemon (creature)"
+      ],
+      "count": 11755,
+      "url": "https://animadex.net/c/pikachu",
+      "imageUrl": "https://blobs.animadex.net/Outputs/pikachu%2C%20pokemon.png?v=1779413213",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=pikachu",
+      "facets": {
+        "gender": "Non-Human",
+        "hairColor": [],
+        "hairLength": [],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "megurine_luka",
+      "name": "Megurine Luka",
+      "series": "Vocaloid",
+      "seriesSlug": "vocaloid",
+      "trigger": "megurine luka, vocaloid",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "pink hair",
+        "long hair",
+        "very long hair"
+      ],
+      "count": 11715,
+      "url": "https://animadex.net/c/megurine_luka",
+      "imageUrl": "https://blobs.animadex.net/Outputs/megurine%20luka%2C%20vocaloid.png?v=1779413225",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=megurine_luka",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yasaka_kanako",
+      "name": "Yasaka Kanako",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "yasaka kanako, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "short hair",
+        "purple hair",
+        "leaf hair ornament",
+        "large breasts",
+        "shimenawa",
+        "mirror"
+      ],
+      "count": 11680,
+      "url": "https://animadex.net/c/yasaka_kanako",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yasaka%20kanako%2C%20touhou.png?v=1779413231",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yasaka_kanako",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yagokoro_eirin",
+      "name": "Yagokoro Eirin",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "yagokoro eirin, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "grey hair",
+        "long hair",
+        "very long hair",
+        "white hair",
+        "braid",
+        "single braid",
+        "large breasts",
+        "nurse cap"
+      ],
+      "count": 11630,
+      "url": "https://animadex.net/c/yagokoro_eirin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yagokoro%20eirin%2C%20touhou.png?v=1779413237",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yagokoro_eirin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair",
+          "white hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tenryuu_(kancolle)",
+      "name": "Tenryuu (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "tenryuu (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "eyepatch",
+        "short hair",
+        "purple hair",
+        "large breasts",
+        "headgear"
+      ],
+      "count": 11628,
+      "url": "https://animadex.net/c/tenryuu_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tenryuu%20(kancolle)%2C%20kantai%20collection.png?v=1779413243",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tenryuu_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yuudachi_(kancolle)",
+      "name": "Yuudachi (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "yuudachi (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "long hair",
+        "blonde hair",
+        "hair flaps",
+        "hair ribbon",
+        "hairclip",
+        "black ribbon"
+      ],
+      "count": 11622,
+      "url": "https://animadex.net/c/yuudachi_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yuudachi%20(kancolle)%2C%20kantai%20collection.png?v=1779413249",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yuudachi_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "gotoh_hitori",
+      "name": "Gotoh Hitori",
+      "series": "Bocchi The Rock!",
+      "seriesSlug": "bocchi_the_rock!",
+      "trigger": "gotoh hitori, bocchi the rock!",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "pink hair",
+        "long hair",
+        "cube hair ornament",
+        "large breasts",
+        "pink jacket",
+        "track jacket",
+        "long sleeves",
+        "one side up"
+      ],
+      "count": 11615,
+      "url": "https://animadex.net/c/gotoh_hitori",
+      "imageUrl": "https://blobs.animadex.net/Outputs/gotoh%20hitori%2C%20bocchi%20the%20rock%21.png?v=1779413255",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=gotoh_hitori",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hu_tao_(genshin_impact)",
+      "name": "Hu Tao (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "hu tao (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "hair between eyes",
+        "flower-shaped pupils",
+        "brown hair",
+        "very long hair",
+        "long hair",
+        "twintails",
+        "thighs",
+        "hat flower",
+        "black headwear",
+        "long sleeves",
+        "black nails",
+        "nail polish",
+        "ghost"
+      ],
+      "count": 11514,
+      "url": "https://animadex.net/c/hu_tao_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hu%20tao%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413262",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hu_tao_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "mizuhashi_parsee",
+      "name": "Mizuhashi Parsee",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "mizuhashi parsee, touhou",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "green eyes",
+        "blonde hair",
+        "short hair",
+        "arm warmers"
+      ],
+      "count": 11350,
+      "url": "https://animadex.net/c/mizuhashi_parsee",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mizuhashi%20parsee%2C%20touhou.png?v=1779413268",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mizuhashi_parsee",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "princess_zelda",
+      "name": "Princess Zelda",
+      "series": "The Legend Of Zelda",
+      "seriesSlug": "the_legend_of_zelda",
+      "trigger": "princess zelda, the legend of zelda",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "blue eyes",
+        "green eyes",
+        "blonde hair",
+        "long hair",
+        "short hair",
+        "crown braid",
+        "parted bangs"
+      ],
+      "count": 11344,
+      "url": "https://animadex.net/c/princess_zelda",
+      "imageUrl": "https://blobs.animadex.net/Outputs/princess%20zelda%2C%20the%20legend%20of%20zelda.png?v=1779413274",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=princess_zelda",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes",
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "fubuki_(kancolle)",
+      "name": "Fubuki (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "fubuki (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "black hair",
+        "short hair",
+        "brown hair",
+        "ponytail",
+        "short ponytail",
+        "sidelocks",
+        "low ponytail",
+        "serafuku",
+        "serafuku",
+        "pleated skirt"
+      ],
+      "count": 11339,
+      "url": "https://animadex.net/c/fubuki_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/fubuki%20(kancolle)%2C%20kantai%20collection.png?v=1779413286",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=fubuki_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tifa_lockhart",
+      "name": "Tifa Lockhart",
+      "series": "Final Fantasy",
+      "seriesSlug": "final_fantasy",
+      "trigger": "tifa lockhart, final fantasy",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "brown eyes",
+        "black hair",
+        "long hair",
+        "low-tied long hair",
+        "brown hair",
+        "large breasts",
+        "navel",
+        "fingerless gloves",
+        "elbow gloves",
+        "black skirt",
+        "suspender skirt",
+        "bare shoulders",
+        "earrings",
+        "crop top",
+        "midriff"
+      ],
+      "count": 11339,
+      "url": "https://animadex.net/c/tifa_lockhart",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tifa%20lockhart%2C%20final%20fantasy.png?v=1779413280",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tifa_lockhart",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes",
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yuuka_(blue_archive)",
+      "name": "Yuuka (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "yuuka (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "blue eyes",
+        "purple hair",
+        "long hair",
+        "two side up",
+        "parted bangs",
+        "large breasts",
+        "medium breasts",
+        "thighs",
+        "mechanical halo",
+        "halo",
+        "long sleeves"
+      ],
+      "count": 11170,
+      "url": "https://animadex.net/c/yuuka_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yuuka%20(blue%20archive)%2C%20blue%20archive.png?v=1779413292",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yuuka_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes",
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "abigail_williams_(fate)",
+      "name": "Abigail Williams (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "abigail williams (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blonde hair",
+        "very long hair",
+        "long hair",
+        "parted bangs",
+        "hair bow",
+        "small breasts",
+        "orange bow",
+        "black bow",
+        "polka dot bow",
+        "long sleeves",
+        "forehead"
+      ],
+      "count": 11123,
+      "url": "https://animadex.net/c/abigail_williams_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/abigail%20williams%20(fate)%2C%20fate%20(series).png?v=1779413298",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=abigail_williams_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "asuna_(blue_archive)",
+      "name": "Asuna (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "asuna (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "rabbit ears",
+        "fake animal ears",
+        "blue eyes",
+        "hair over one eye",
+        "light brown hair",
+        "very long hair",
+        "long hair",
+        "asymmetrical bangs",
+        "hair ribbon",
+        "large breasts",
+        "mole on breast",
+        "cleavage",
+        "thighs",
+        "white gloves",
+        "strapless leotard",
+        "blue leotard",
+        "halo",
+        "blue halo",
+        "detached collar",
+        "bare shoulders",
+        "blue bowtie",
+        "blue ribbon",
+        "playboy bunny",
+        "playboy bunny"
+      ],
+      "count": 11039,
+      "url": "https://animadex.net/c/asuna_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/asuna%20(blue%20archive)%2C%20blue%20archive.png?v=1779413304",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=asuna_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "light brown hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ikazuchi_(kancolle)",
+      "name": "Ikazuchi (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "ikazuchi (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "fang",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "hairclip",
+        "serafuku",
+        "serafuku"
+      ],
+      "count": 10985,
+      "url": "https://animadex.net/c/ikazuchi_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ikazuchi%20(kancolle)%2C%20kantai%20collection.png?v=1779413310",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ikazuchi_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shirakami_fubuki",
+      "name": "Shirakami Fubuki",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "shirakami fubuki, hololive",
+      "tags": [
+        "1girl",
+        "fox girl",
+        "fox ears",
+        "animal ear fluff",
+        "fox tail",
+        "hair between eyes",
+        "green eyes",
+        "aqua eyes",
+        "white hair",
+        "long hair",
+        "ahoge",
+        "single braid",
+        "sidelocks",
+        "side braid",
+        "medium breasts",
+        "virtual youtuber",
+        "virtual youtuber"
+      ],
+      "count": 10443,
+      "url": "https://animadex.net/c/shirakami_fubuki",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shirakami%20fubuki%2C%20hololive.png?v=1779413316",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shirakami_fubuki",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes",
+          "aqua eyes"
+        ]
+      }
+    },
+    {
+      "slug": "akatsuki_(kancolle)",
+      "name": "Akatsuki (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "akatsuki (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "hair between eyes",
+        "long hair",
+        "purple hair",
+        "black hair",
+        "serafuku",
+        "serafuku",
+        "flat cap",
+        "anchor symbol",
+        "red neckerchief"
+      ],
+      "count": 10294,
+      "url": "https://animadex.net/c/akatsuki_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/akatsuki%20(kancolle)%2C%20kantai%20collection.png?v=1779413322",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=akatsuki_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "zuikaku_(kancolle)",
+      "name": "Zuikaku (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "zuikaku (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "long hair",
+        "green hair",
+        "twintails",
+        "hair ribbon"
+      ],
+      "count": 10280,
+      "url": "https://animadex.net/c/zuikaku_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/zuikaku%20(kancolle)%2C%20kantai%20collection.png?v=1779413328",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=zuikaku_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "akiyama_mio",
+      "name": "Akiyama Mio",
+      "series": "K-on!",
+      "seriesSlug": "k-on!",
+      "trigger": "akiyama mio, k-on!",
+      "tags": [
+        "1girl",
+        "black eyes",
+        "long hair",
+        "black hair",
+        "sakuragaoka high school uniform",
+        "hime cut"
+      ],
+      "count": 10182,
+      "url": "https://animadex.net/c/akiyama_mio",
+      "imageUrl": "https://blobs.animadex.net/Outputs/akiyama%20mio%2C%20k-on%21.png?v=1779413334",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=akiyama_mio",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "black eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kagiyama_hina",
+      "name": "Kagiyama Hina",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kagiyama hina, touhou",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "green hair",
+        "long hair",
+        "front ponytail",
+        "hair ribbon",
+        "hair bow"
+      ],
+      "count": 10149,
+      "url": "https://animadex.net/c/kagiyama_hina",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kagiyama%20hina%2C%20touhou.png?v=1779413340",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kagiyama_hina",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "inkling_girl",
+      "name": "Inkling Girl",
+      "series": "Splatoon (Series)",
+      "seriesSlug": "splatoon_(series)",
+      "trigger": "inkling girl, splatoon (series)",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "tentacle hair",
+        "long hair",
+        "orange hair",
+        "blunt bangs"
+      ],
+      "count": 10113,
+      "url": "https://animadex.net/c/inkling_girl",
+      "imageUrl": "https://blobs.animadex.net/Outputs/inkling%20girl%2C%20splatoon%20(series).png?v=1779413346",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=inkling_girl",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "orange hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "toyosatomimi_no_miko",
+      "name": "Toyosatomimi No Miko",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "toyosatomimi no miko, touhou",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "yellow eyes",
+        "short hair",
+        "pointy hair",
+        "brown hair",
+        "blonde hair",
+        "bracelet",
+        "earmuffs"
+      ],
+      "count": 10085,
+      "url": "https://animadex.net/c/toyosatomimi_no_miko",
+      "imageUrl": "https://blobs.animadex.net/Outputs/toyosatomimi%20no%20miko%2C%20touhou.png?v=1779413352",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=toyosatomimi_no_miko",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes",
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "suzumiya_haruhi",
+      "name": "Suzumiya Haruhi",
+      "series": "Suzumiya Haruhi No Yuuutsu",
+      "seriesSlug": "suzumiya_haruhi_no_yuuutsu",
+      "trigger": "suzumiya haruhi, suzumiya haruhi no yuuutsu",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "medium hair",
+        "hair ribbon",
+        "kita high school uniform",
+        "serafuku",
+        "winter uniform",
+        "kita high school uniform",
+        "serafuku",
+        "winter uniform",
+        "blue sailor collar"
+      ],
+      "count": 10023,
+      "url": "https://animadex.net/c/suzumiya_haruhi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/suzumiya%20haruhi%2C%20suzumiya%20haruhi%20no%20yuuutsu.png?v=1779413358",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=suzumiya_haruhi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hamakaze_(kancolle)",
+      "name": "Hamakaze (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "hamakaze (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair over one eye",
+        "short hair",
+        "grey hair",
+        "hairclip",
+        "large breasts",
+        "serafuku",
+        "serafuku",
+        "short sleeves"
+      ],
+      "count": 10000,
+      "url": "https://animadex.net/c/hamakaze_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hamakaze%20(kancolle)%2C%20kantai%20collection.png?v=1779413364",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hamakaze_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nero_claudius_(fate)",
+      "name": "Nero Claudius (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "nero claudius (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "hair between eyes",
+        "blonde hair",
+        "long hair",
+        "single hair bun",
+        "ahoge",
+        "hair intakes",
+        "large breasts",
+        "cleavage"
+      ],
+      "count": 9918,
+      "url": "https://animadex.net/c/nero_claudius_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nero%20claudius%20(fate)%2C%20fate%20(series).png?v=1779413370",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nero_claudius_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "doodle_sensei_(blue_archive)",
+      "name": "Doodle Sensei (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "doodle sensei (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "long hair",
+        "very long hair",
+        "black hair",
+        "large breasts",
+        "halo",
+        "long sleeves"
+      ],
+      "count": 9810,
+      "url": "https://animadex.net/c/doodle_sensei_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/doodle%20sensei%20(blue%20archive)%2C%20blue%20archive.png?v=1779413376",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=doodle_sensei_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "haruna_(kancolle)",
+      "name": "Haruna (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "haruna (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "hair between eyes",
+        "long hair",
+        "black hair",
+        "hairclip",
+        "hairband",
+        "large breasts",
+        "japanese clothes",
+        "detached sleeves",
+        "bare shoulders",
+        "nontraditional miko",
+        "headgear",
+        "nontraditional miko"
+      ],
+      "count": 9787,
+      "url": "https://animadex.net/c/haruna_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/haruna%20(kancolle)%2C%20kantai%20collection.png?v=1779413383",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=haruna_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "2b_(nier:automata)",
+      "name": "2B (Nier:automata)",
+      "series": "Nier (Series)",
+      "seriesSlug": "nier_(series)",
+      "trigger": "2b (nier:automata), nier (series)",
+      "tags": [
+        "1girl",
+        "mole under mouth",
+        "short hair",
+        "white hair",
+        "black hairband",
+        "medium breasts",
+        "large breasts",
+        "cleavage cutout",
+        "cleavage",
+        "ass",
+        "thighs",
+        "thigh boots",
+        "highleg leotard",
+        "black thighhighs",
+        "black dress",
+        "black gloves",
+        "juliet sleeves",
+        "black blindfold"
+      ],
+      "count": 9696,
+      "url": "https://animadex.net/c/2b_(nier%3Aautomata)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/2b%20(nier_automata)%2C%20nier%20(series).png?v=1779413389",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=2b_(nier:automata)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "gardevoir",
+      "name": "Gardevoir",
+      "series": "Pokemon",
+      "seriesSlug": "pokemon",
+      "trigger": "gardevoir, pokemon",
+      "tags": [
+        "1girl",
+        "white skin",
+        "two-tone skin",
+        "green skin",
+        "red eyes",
+        "hair over one eye",
+        "one eye covered",
+        "short hair",
+        "green hair",
+        "bob cut",
+        "flat chest",
+        "pokemon (creature)"
+      ],
+      "count": 9657,
+      "url": "https://animadex.net/c/gardevoir",
+      "imageUrl": "https://blobs.animadex.net/Outputs/gardevoir%2C%20pokemon.png?v=1779413395",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=gardevoir",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hoshimachi_suisei",
+      "name": "Hoshimachi Suisei",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "hoshimachi suisei, hololive",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "star in eye",
+        "blue hair",
+        "long hair",
+        "medium hair",
+        "official alternate hairstyle",
+        "side ponytail",
+        "hair ribbon",
+        "small breasts",
+        "virtual youtuber",
+        "virtual youtuber"
+      ],
+      "count": 9608,
+      "url": "https://animadex.net/c/hoshimachi_suisei",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hoshimachi%20suisei%2C%20hololive.png?v=1779413401",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hoshimachi_suisei",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nagato_(kancolle)",
+      "name": "Nagato (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "nagato (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "hair between eyes",
+        "long hair",
+        "black hair",
+        "large breasts",
+        "navel",
+        "elbow gloves",
+        "headgear"
+      ],
+      "count": 9584,
+      "url": "https://animadex.net/c/nagato_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nagato%20(kancolle)%2C%20kantai%20collection.png?v=1779413407",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nagato_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "morichika_rinnosuke",
+      "name": "Morichika Rinnosuke",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "morichika rinnosuke, touhou",
+      "tags": [
+        "1boy",
+        "yellow eyes",
+        "glasses",
+        "grey hair",
+        "white hair",
+        "ahoge"
+      ],
+      "count": 9577,
+      "url": "https://animadex.net/c/morichika_rinnosuke",
+      "imageUrl": "https://blobs.animadex.net/Outputs/morichika%20rinnosuke%2C%20touhou.png?v=1779413413",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=morichika_rinnosuke",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "grey hair",
+          "white hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yae_miko",
+      "name": "Yae Miko",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "yae miko, genshin impact",
+      "tags": [
+        "1girl",
+        "fox ears",
+        "floppy ears",
+        "purple eyes",
+        "hair between eyes",
+        "pink hair",
+        "very long hair",
+        "long hair",
+        "hair ornament",
+        "large breasts",
+        "thighs",
+        "japanese clothes",
+        "japanese clothes",
+        "bare shoulders",
+        "detached sleeves",
+        "wide sleeves",
+        "earrings",
+        "nontraditional miko"
+      ],
+      "count": 9576,
+      "url": "https://animadex.net/c/yae_miko",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yae%20miko%2C%20genshin%20impact.png?v=1779413419",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yae_miko",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nanami_chiaki",
+      "name": "Nanami Chiaki",
+      "series": "Danganronpa (Series)",
+      "seriesSlug": "danganronpa_(series)",
+      "trigger": "nanami chiaki, danganronpa (series)",
+      "tags": [
+        "1girl",
+        "pink eyes",
+        "medium hair",
+        "flipped hair",
+        "brown hair",
+        "pink hair",
+        "hair ornament",
+        "large breasts",
+        "white shirt",
+        "collared shirt",
+        "open jacket",
+        "black jacket",
+        "dress shirt",
+        "pleated skirt",
+        "hooded jacket",
+        "black shirt",
+        "neck ribbon",
+        "long sleeves",
+        "pink ribbon",
+        "backpack"
+      ],
+      "count": 9544,
+      "url": "https://animadex.net/c/nanami_chiaki",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nanami%20chiaki%2C%20danganronpa%20(series).png?v=1779413425",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nanami_chiaki",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "pink hair"
+        ],
+        "hairLength": [
+          "medium hair"
+        ],
+        "eyeColor": [
+          "pink eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hoshiguma_yuugi",
+      "name": "Hoshiguma Yuugi",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "hoshiguma yuugi, touhou",
+      "tags": [
+        "1girl",
+        "single horn",
+        "pointy ears",
+        "red eyes",
+        "blonde hair",
+        "long hair",
+        "large breasts"
+      ],
+      "count": 9498,
+      "url": "https://animadex.net/c/hoshiguma_yuugi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hoshiguma%20yuugi%2C%20touhou.png?v=1779413431",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hoshiguma_yuugi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shiroko_(blue_archive)",
+      "name": "Shiroko (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "shiroko (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "wolf ears",
+        "animal ear fluff",
+        "extra ears",
+        "blue eyes",
+        "hair between eyes",
+        "mismatched pupils",
+        "grey hair",
+        "medium hair",
+        "cross hair ornament",
+        "medium breasts",
+        "large breasts",
+        "thighs",
+        "competition swimsuit",
+        "halo"
+      ],
+      "count": 9491,
+      "url": "https://animadex.net/c/shiroko_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shiroko%20(blue%20archive)%2C%20blue%20archive.png?v=1779413437",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shiroko_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "medium hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kashima_(kancolle)",
+      "name": "Kashima (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "kashima (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "grey hair",
+        "wavy hair",
+        "long hair",
+        "twintails",
+        "sidelocks",
+        "large breasts",
+        "military uniform",
+        "beret",
+        "epaulettes"
+      ],
+      "count": 9378,
+      "url": "https://animadex.net/c/kashima_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kashima%20(kancolle)%2C%20kantai%20collection.png?v=1779413443",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kashima_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "fate_testarossa",
+      "name": "Fate Testarossa",
+      "series": "Lyrical Nanoha",
+      "seriesSlug": "lyrical_nanoha",
+      "trigger": "fate testarossa, lyrical nanoha",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "blonde hair",
+        "long hair",
+        "very long hair",
+        "twintails"
+      ],
+      "count": 9377,
+      "url": "https://animadex.net/c/fate_testarossa",
+      "imageUrl": "https://blobs.animadex.net/Outputs/fate%20testarossa%2C%20lyrical%20nanoha.png?v=1779413449",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=fate_testarossa",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shigure_kai_ni_(kancolle)",
+      "name": "Shigure Kai Ni (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "shigure kai ni (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "long hair",
+        "brown hair",
+        "black hair",
+        "hair flaps",
+        "single braid",
+        "ahoge",
+        "hair over shoulder",
+        "hair ornament"
+      ],
+      "count": 9348,
+      "url": "https://animadex.net/c/shigure_kai_ni_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shigure%20kai%20ni%20(kancolle)%2C%20kantai%20collection.png?v=1779413455",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shigure_kai_ni_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nishizumi_miho",
+      "name": "Nishizumi Miho",
+      "series": "Girls Und Panzer",
+      "seriesSlug": "girls_und_panzer",
+      "trigger": "nishizumi miho, girls und panzer",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "short hair",
+        "brown hair",
+        "ooarai school uniform",
+        "serafuku",
+        "long sleeves"
+      ],
+      "count": 9328,
+      "url": "https://animadex.net/c/nishizumi_miho",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nishizumi%20miho%2C%20girls%20und%20panzer.png?v=1779413461",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nishizumi_miho",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "aether_(genshin_impact)",
+      "name": "Aether (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "aether (genshin impact), genshin impact",
+      "tags": [
+        "1boy",
+        "hair between eyes",
+        "yellow eyes",
+        "blonde hair",
+        "long hair",
+        "ahoge",
+        "single braid",
+        "single earring"
+      ],
+      "count": 9296,
+      "url": "https://animadex.net/c/aether_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/aether%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413467",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=aether_(genshin_impact)",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "daiyousei",
+      "name": "Daiyousei",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "daiyousei, touhou",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "blue eyes",
+        "green hair",
+        "short hair",
+        "side ponytail",
+        "hair bow",
+        "fairy wings",
+        "fairy wings"
+      ],
+      "count": 9212,
+      "url": "https://animadex.net/c/daiyousei",
+      "imageUrl": "https://blobs.animadex.net/Outputs/daiyousei%2C%20touhou.png?v=1779413473",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=daiyousei",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes",
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "mononobe_no_futo",
+      "name": "Mononobe No Futo",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "mononobe no futo, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "grey eyes",
+        "grey hair",
+        "long hair",
+        "ponytail",
+        "wide sleeves",
+        "long sleeves",
+        "kariginu",
+        "tate eboshi",
+        "kariginu"
+      ],
+      "count": 9151,
+      "url": "https://animadex.net/c/mononobe_no_futo",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mononobe%20no%20futo%2C%20touhou.png?v=1779413479",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mononobe_no_futo",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes",
+          "grey eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tohsaka_rin",
+      "name": "Tohsaka Rin",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "tohsaka rin, fate (series)",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "long hair",
+        "black hair",
+        "brown hair",
+        "two side up",
+        "hair ribbon",
+        "medium breasts",
+        "black thighhighs"
+      ],
+      "count": 9144,
+      "url": "https://animadex.net/c/tohsaka_rin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tohsaka%20rin%2C%20fate%20(series).png?v=1779413485",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tohsaka_rin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "usami_renko",
+      "name": "Usami Renko",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "usami renko, touhou",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "hat bow",
+        "white shirt",
+        "white bow"
+      ],
+      "count": 9109,
+      "url": "https://animadex.net/c/usami_renko",
+      "imageUrl": "https://blobs.animadex.net/Outputs/usami%20renko%2C%20touhou.png?v=1779413491",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=usami_renko",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "wriggle_nightbug",
+      "name": "Wriggle Nightbug",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "wriggle nightbug, touhou",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "green hair",
+        "short hair",
+        "cape",
+        "antennae"
+      ],
+      "count": 9092,
+      "url": "https://animadex.net/c/wriggle_nightbug",
+      "imageUrl": "https://blobs.animadex.net/Outputs/wriggle%20nightbug%2C%20touhou.png?v=1779413497",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=wriggle_nightbug",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shanghai_doll",
+      "name": "Shanghai Doll",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "shanghai doll, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blonde hair",
+        "short hair",
+        "long hair",
+        "hair bow",
+        "hairband",
+        "capelet",
+        "doll"
+      ],
+      "count": 9019,
+      "url": "https://animadex.net/c/shanghai_doll",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shanghai%20doll%2C%20touhou.png?v=1779413504",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shanghai_doll",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shiki_eiki",
+      "name": "Shiki Eiki",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "shiki eiki, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "green eyes",
+        "green hair",
+        "short hair",
+        "hat",
+        "rod of remorse"
+      ],
+      "count": 8993,
+      "url": "https://animadex.net/c/shiki_eiki",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shiki%20eiki%2C%20touhou.png?v=1779413510",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shiki_eiki",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "green hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes",
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "misaka_mikoto",
+      "name": "Misaka Mikoto",
+      "series": "Toaru Majutsu No Index",
+      "seriesSlug": "toaru_majutsu_no_index",
+      "trigger": "misaka mikoto, toaru majutsu no index",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "medium hair",
+        "small breasts",
+        "tokiwadai school uniform",
+        "tokiwadai school uniform"
+      ],
+      "count": 8985,
+      "url": "https://animadex.net/c/misaka_mikoto",
+      "imageUrl": "https://blobs.animadex.net/Outputs/misaka%20mikoto%2C%20toaru%20majutsu%20no%20index.png?v=1779413516",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=misaka_mikoto",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "rem_(re:zero)",
+      "name": "Rem (Re:zero)",
+      "series": "Re:zero Kara Hajimeru Isekai Seikatsu",
+      "seriesSlug": "re:zero_kara_hajimeru_isekai_seikatsu",
+      "trigger": "rem (re:zero), re:zero kara hajimeru isekai seikatsu",
+      "tags": [
+        "1girl",
+        "maid",
+        "maid",
+        "maid headdress",
+        "blue eyes",
+        "hair over one eye",
+        "blue hair",
+        "short hair",
+        "x hair ornament",
+        "hair ribbon",
+        "medium breasts",
+        "large breasts",
+        "cleavage",
+        "roswaal mansion maid uniform",
+        "roswaal mansion maid uniform",
+        "detached sleeves"
+      ],
+      "count": 8960,
+      "url": "https://animadex.net/c/rem_(re%3Azero)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/rem%20(re_zero)%2C%20re_zero%20kara%20hajimeru%20isekai%20seikatsu.png?v=1779413522",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=rem_(re:zero)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "cloud_strife",
+      "name": "Cloud Strife",
+      "series": "Final Fantasy",
+      "seriesSlug": "final_fantasy",
+      "trigger": "cloud strife, final fantasy",
+      "tags": [
+        "1boy",
+        "blue eyes",
+        "hair between eyes",
+        "blonde hair",
+        "spiked hair",
+        "short hair",
+        "shoulder armor",
+        "sleeveless turtleneck"
+      ],
+      "count": 8935,
+      "url": "https://animadex.net/c/cloud_strife",
+      "imageUrl": "https://blobs.animadex.net/Outputs/cloud%20strife%2C%20final%20fantasy.png?v=1779413528",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=cloud_strife",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hina_(blue_archive)",
+      "name": "Hina (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "hina (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "demon horns",
+        "demon wings",
+        "demon girl",
+        "demon wings",
+        "multiple horns",
+        "black horns",
+        "purple eyes",
+        "white hair",
+        "long hair",
+        "very long hair",
+        "parted bangs",
+        "ahoge",
+        "sidelocks",
+        "hairclip",
+        "small breasts",
+        "halo",
+        "forehead"
+      ],
+      "count": 8905,
+      "url": "https://animadex.net/c/hina_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hina%20(blue%20archive)%2C%20blue%20archive.png?v=1779413534",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hina_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "scaramouche_(genshin_impact)",
+      "name": "Scaramouche (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "scaramouche (genshin impact), genshin impact",
+      "tags": [
+        "1boy",
+        "purple eyes",
+        "hair between eyes",
+        "blue eyes",
+        "red eyeshadow",
+        "short hair",
+        "purple hair",
+        "black hair",
+        "japanese clothes",
+        "japanese clothes",
+        "black shirt",
+        "short sleeves",
+        "blunt ends"
+      ],
+      "count": 8897,
+      "url": "https://animadex.net/c/scaramouche_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/scaramouche%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413540",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=scaramouche_(genshin_impact)",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "purple hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "purple eyes",
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "zhongli_(genshin_impact)",
+      "name": "Zhongli (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "zhongli (genshin impact), genshin impact",
+      "tags": [
+        "1boy",
+        "hair between eyes",
+        "yellow eyes",
+        "brown hair",
+        "long hair",
+        "gradient hair",
+        "black hair",
+        "orange hair",
+        "ponytail",
+        "suit",
+        "black gloves",
+        "jacket",
+        "collared shirt",
+        "tassel earrings",
+        "long sleeves",
+        "formal",
+        "eyeliner",
+        "single earring",
+        "formal"
+      ],
+      "count": 8874,
+      "url": "https://animadex.net/c/zhongli_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/zhongli%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413546",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=zhongli_(genshin_impact)",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "brown hair",
+          "gradient hair",
+          "black hair",
+          "orange hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nagato_yuki",
+      "name": "Nagato Yuki",
+      "series": "Suzumiya Haruhi No Yuuutsu",
+      "seriesSlug": "suzumiya_haruhi_no_yuuutsu",
+      "trigger": "nagato yuki, suzumiya haruhi no yuuutsu",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "short hair",
+        "purple hair",
+        "kita high school uniform",
+        "serafuku",
+        "winter uniform",
+        "kita high school uniform",
+        "serafuku",
+        "winter uniform",
+        "blue skirt",
+        "blue sailor collar"
+      ],
+      "count": 8868,
+      "url": "https://animadex.net/c/nagato_yuki",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nagato%20yuki%2C%20suzumiya%20haruhi%20no%20yuuutsu.png?v=1779413552",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nagato_yuki",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nakano_azusa",
+      "name": "Nakano Azusa",
+      "series": "K-on!",
+      "seriesSlug": "k-on!",
+      "trigger": "nakano azusa, k-on!",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "long hair",
+        "black hair",
+        "twintails",
+        "sakuragaoka high school uniform",
+        "sakuragaoka high school uniform"
+      ],
+      "count": 8856,
+      "url": "https://animadex.net/c/nakano_azusa",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nakano%20azusa%2C%20k-on%21.png?v=1779413558",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nakano_azusa",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "usada_pekora",
+      "name": "Usada Pekora",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "usada pekora, hololive",
+      "tags": [
+        "1girl",
+        "rabbit ears",
+        "animal ear fluff",
+        "red eyes",
+        "orange eyes",
+        "hair between eyes",
+        "thick eyebrows",
+        "short eyebrows",
+        "rabbit-shaped pupils",
+        "blue hair",
+        "long hair",
+        "white hair",
+        "two-tone hair",
+        "carrot hair ornament",
+        "twin braids",
+        "twintails",
+        "small breasts",
+        "medium breasts",
+        "black gloves",
+        "virtual youtuber",
+        "virtual youtuber",
+        "rabbit girl"
+      ],
+      "count": 8854,
+      "url": "https://animadex.net/c/usada_pekora",
+      "imageUrl": "https://blobs.animadex.net/Outputs/usada%20pekora%2C%20hololive.png?v=1779413564",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=usada_pekora",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair",
+          "white hair",
+          "two-tone hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes",
+          "orange eyes"
+        ]
+      }
+    },
+    {
+      "slug": "onozuka_komachi",
+      "name": "Onozuka Komachi",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "onozuka komachi, touhou",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "red hair",
+        "short hair",
+        "two side up",
+        "hair bobbles",
+        "large breasts",
+        "cleavage",
+        "scythe"
+      ],
+      "count": 8841,
+      "url": "https://animadex.net/c/onozuka_komachi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/onozuka%20komachi%2C%20touhou.png?v=1779413570",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=onozuka_komachi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "maribel_hearn",
+      "name": "Maribel Hearn",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "maribel hearn, touhou",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "blonde hair",
+        "short hair",
+        "long hair",
+        "mob cap",
+        "purple dress"
+      ],
+      "count": 8788,
+      "url": "https://animadex.net/c/maribel_hearn",
+      "imageUrl": "https://blobs.animadex.net/Outputs/maribel%20hearn%2C%20touhou.png?v=1779413576",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=maribel_hearn",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "producer_(idolmaster)",
+      "name": "Producer (Idolmaster)",
+      "series": "Idolmaster",
+      "seriesSlug": "idolmaster",
+      "trigger": "producer (idolmaster), idolmaster",
+      "tags": [
+        "1girl",
+        "short hair",
+        "black hair",
+        "brown hair"
+      ],
+      "count": 8741,
+      "url": "https://animadex.net/c/producer_(idolmaster)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/producer%20(idolmaster)%2C%20idolmaster.png?v=1779413582",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=producer_(idolmaster)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "illyasviel_von_einzbern",
+      "name": "Illyasviel Von Einzbern",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "illyasviel von einzbern, fate (series)",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "hair between eyes",
+        "long hair",
+        "white hair",
+        "blonde hair",
+        "small breasts"
+      ],
+      "count": 8711,
+      "url": "https://animadex.net/c/illyasviel_von_einzbern",
+      "imageUrl": "https://blobs.animadex.net/Outputs/illyasviel%20von%20einzbern%2C%20fate%20(series).png?v=1779500983",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=illyasviel_von_einzbern",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "manjuu_(azur_lane)",
+      "name": "Manjuu (Azur Lane)",
+      "series": "Azur Lane",
+      "seriesSlug": "azur_lane",
+      "trigger": "manjuu (azur lane), azur lane",
+      "tags": [
+        "1girl",
+        "hair between eyes",
+        "red eyes",
+        "very long hair",
+        "long hair",
+        "white hair",
+        "large breasts",
+        "cleavage",
+        "thighs",
+        "bare shoulders",
+        "chick"
+      ],
+      "count": 8708,
+      "url": "https://animadex.net/c/manjuu_(azur_lane)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/manjuu%20(azur%20lane)%2C%20azur%20lane.png?v=1779413594",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=manjuu_(azur_lane)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "suzuya_(kancolle)",
+      "name": "Suzuya (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "suzuya (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "aqua eyes",
+        "green eyes",
+        "hair between eyes",
+        "long hair",
+        "aqua hair",
+        "green hair",
+        "hairclip",
+        "large breasts",
+        "school uniform"
+      ],
+      "count": 8698,
+      "url": "https://animadex.net/c/suzuya_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/suzuya%20(kancolle)%2C%20kantai%20collection.png?v=1779413600",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=suzuya_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "aqua hair",
+          "green hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "aqua eyes",
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "furina_(genshin_impact)",
+      "name": "Furina (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "furina (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "heterochromia",
+        "blue eyes",
+        "hair between eyes",
+        "drop-shaped pupils",
+        "white hair",
+        "streaked hair",
+        "light blue hair",
+        "long hair",
+        "blue hair",
+        "ahoge",
+        "top hat",
+        "blue jacket",
+        "blue headwear",
+        "white gloves",
+        "long sleeves"
+      ],
+      "count": 8656,
+      "url": "https://animadex.net/c/furina_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/furina%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413606",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=furina_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "streaked hair",
+          "light blue hair",
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ayanami_rei",
+      "name": "Ayanami Rei",
+      "series": "Neon Genesis Evangelion",
+      "seriesSlug": "neon_genesis_evangelion",
+      "trigger": "ayanami rei, neon genesis evangelion",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "hair between eyes",
+        "blue hair",
+        "short hair",
+        "medium breasts",
+        "plugsuit",
+        "plugsuit",
+        "white bodysuit"
+      ],
+      "count": 8587,
+      "url": "https://animadex.net/c/ayanami_rei",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ayanami%20rei%2C%20neon%20genesis%20evangelion.png?v=1779413612",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ayanami_rei",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kyubey",
+      "name": "Kyubey",
+      "series": "Mahou Shoujo Madoka Magica",
+      "seriesSlug": "mahou_shoujo_madoka_magica",
+      "trigger": "kyubey, mahou shoujo madoka magica",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "pink hair",
+        "long hair"
+      ],
+      "count": 8563,
+      "url": "https://animadex.net/c/kyubey",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kyubey%2C%20mahou%20shoujo%20madoka%20magica.png?v=1779413618",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kyubey",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ryuujou_(kancolle)",
+      "name": "Ryuujou (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "ryuujou (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "long hair",
+        "twintails",
+        "visor cap",
+        "kariginu",
+        "magatama"
+      ],
+      "count": 8549,
+      "url": "https://animadex.net/c/ryuujou_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ryuujou%20(kancolle)%2C%20kantai%20collection.png?v=1779413624",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ryuujou_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "scathach_(fate)",
+      "name": "Scathach (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "scathach (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "hair between eyes",
+        "purple hair",
+        "long hair",
+        "very long hair",
+        "hair intakes",
+        "large breasts",
+        "cleavage",
+        "thighs"
+      ],
+      "count": 8502,
+      "url": "https://animadex.net/c/scathach_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/scathach%20(fate)%2C%20fate%20(series).png?v=1779413631",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=scathach_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "imaizumi_kagerou",
+      "name": "Imaizumi Kagerou",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "imaizumi kagerou, touhou",
+      "tags": [
+        "1girl",
+        "wolf ears",
+        "wolf tail",
+        "red eyes",
+        "brown hair",
+        "long hair",
+        "large breasts",
+        "long sleeves",
+        "brooch"
+      ],
+      "count": 8488,
+      "url": "https://animadex.net/c/imaizumi_kagerou",
+      "imageUrl": "https://blobs.animadex.net/Outputs/imaizumi%20kagerou%2C%20touhou.png?v=1779413637",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=imaizumi_kagerou",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "hirasawa_yui",
+      "name": "Hirasawa Yui",
+      "series": "K-on!",
+      "seriesSlug": "k-on!",
+      "trigger": "hirasawa yui, k-on!",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "hairclip",
+        "sakuragaoka high school uniform",
+        "sakuragaoka high school uniform"
+      ],
+      "count": 8413,
+      "url": "https://animadex.net/c/hirasawa_yui",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hirasawa%20yui%2C%20k-on%21.png?v=1779413643",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hirasawa_yui",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ninomae_ina'nis",
+      "name": "Ninomae Ina'nis",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "ninomae ina'nis, hololive",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "blue eyes",
+        "purple eyes",
+        "mole under eye",
+        "tentacle hair",
+        "purple hair",
+        "gradient hair",
+        "orange hair",
+        "very long hair",
+        "black hair",
+        "blunt bangs",
+        "sidelocks",
+        "small breasts",
+        "halo",
+        "virtual youtuber",
+        "virtual youtuber",
+        "tentacles"
+      ],
+      "count": 8367,
+      "url": "https://animadex.net/c/ninomae_ina'nis",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ninomae%20ina%27nis%2C%20hololive.png?v=1779413649",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ninomae_ina'nis",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair",
+          "gradient hair",
+          "orange hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "very long hair"
+        ],
+        "eyeColor": [
+          "blue eyes",
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yuudachi_kai_ni_(kancolle)",
+      "name": "Yuudachi Kai Ni (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "yuudachi kai ni (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "long hair",
+        "blonde hair",
+        "hair flaps",
+        "hair ribbon",
+        "hairclip",
+        "white scarf",
+        "black ribbon"
+      ],
+      "count": 8341,
+      "url": "https://animadex.net/c/yuudachi_kai_ni_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yuudachi%20kai%20ni%20(kancolle)%2C%20kantai%20collection.png?v=1779413655",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yuudachi_kai_ni_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "mori_calliope",
+      "name": "Mori Calliope",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "mori calliope, hololive",
+      "tags": [
+        "1girl",
+        "pink eyes",
+        "red eyes",
+        "pink hair",
+        "long hair",
+        "blunt bangs",
+        "large breasts",
+        "cleavage",
+        "virtual youtuber",
+        "virtual youtuber",
+        "nail polish"
+      ],
+      "count": 8271,
+      "url": "https://animadex.net/c/mori_calliope",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mori%20calliope%2C%20hololive.png?v=1779413661",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mori_calliope",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "pink eyes",
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "trailblazer_(honkai:_star_rail)",
+      "name": "Trailblazer (Honkai: Star Rail)",
+      "series": "Honkai (Series)",
+      "seriesSlug": "honkai_(series)",
+      "trigger": "trailblazer (honkai: star rail), honkai (series)",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "hair between eyes",
+        "grey hair",
+        "long hair",
+        "medium hair",
+        "white shirt",
+        "black jacket",
+        "black gloves",
+        "long sleeves"
+      ],
+      "count": 8241,
+      "url": "https://animadex.net/c/trailblazer_(honkai%3A_star_rail)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/trailblazer%20(honkai_%20star%20rail)%2C%20honkai%20(series).png?v=1779413667",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=trailblazer_(honkai:_star_rail)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "minato_aqua",
+      "name": "Minato Aqua",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "minato aqua, hololive",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "pink eyes",
+        "two-tone hair",
+        "blue hair",
+        "colored inner hair",
+        "streaked hair",
+        "long hair",
+        "purple hair",
+        "pink hair",
+        "ahoge",
+        "twintails",
+        "blunt bangs",
+        "braid",
+        "hair ribbon",
+        "large breasts",
+        "medium breasts",
+        "cleavage",
+        "blue ribbon",
+        "virtual youtuber",
+        "virtual youtuber",
+        "blue nails",
+        "nail polish",
+        "anchor symbol"
+      ],
+      "count": 8151,
+      "url": "https://animadex.net/c/minato_aqua",
+      "imageUrl": "https://blobs.animadex.net/Outputs/minato%20aqua%2C%20hololive.png?v=1779413673",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=minato_aqua",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "two-tone hair",
+          "blue hair",
+          "streaked hair",
+          "purple hair",
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes",
+          "pink eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yor_briar",
+      "name": "Yor Briar",
+      "series": "Spy X Family",
+      "seriesSlug": "spy_x_family",
+      "trigger": "yor briar, spy x family",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "black hair",
+        "long hair",
+        "short hair with long locks",
+        "gold hairband",
+        "sidelocks",
+        "hair flower",
+        "large breasts",
+        "cleavage",
+        "thighs",
+        "black dress",
+        "black gloves",
+        "bare shoulders"
+      ],
+      "count": 8112,
+      "url": "https://animadex.net/c/yor_briar",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yor%20briar%2C%20spy%20x%20family.png?v=1779413679",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yor_briar",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "megumin",
+      "name": "Megumin",
+      "series": "Kono Subarashii Sekai Ni Shukufuku Wo!",
+      "seriesSlug": "kono_subarashii_sekai_ni_shukufuku_wo!",
+      "trigger": "megumin, kono subarashii sekai ni shukufuku wo!",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "short hair",
+        "brown hair",
+        "short hair with long locks",
+        "black hair",
+        "sidelocks",
+        "small breasts",
+        "bandaged leg",
+        "collarbone",
+        "witch hat",
+        "red dress",
+        "black thighhighs",
+        "fingerless gloves",
+        "black gloves"
+      ],
+      "count": 8086,
+      "url": "https://animadex.net/c/megumin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/megumin%2C%20kono%20subarashii%20sekai%20ni%20shukufuku%20wo%21.png?v=1779413685",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=megumin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "houshou_(kancolle)",
+      "name": "Houshou (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "houshou (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "long hair",
+        "black hair",
+        "ponytail"
+      ],
+      "count": 7869,
+      "url": "https://animadex.net/c/houshou_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/houshou%20(kancolle)%2C%20kantai%20collection.png?v=1779413691",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=houshou_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "doctor_(arknights)",
+      "name": "Doctor (Arknights)",
+      "series": "Arknights",
+      "seriesSlug": "arknights",
+      "trigger": "doctor (arknights), arknights",
+      "tags": [
+        "1girl",
+        "hair between eyes",
+        "long hair",
+        "long sleeves"
+      ],
+      "count": 7868,
+      "url": "https://animadex.net/c/doctor_(arknights)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/doctor%20(arknights)%2C%20arknights.png?v=1779413697",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=doctor_(arknights)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "takamachi_nanoha",
+      "name": "Takamachi Nanoha",
+      "series": "Lyrical Nanoha",
+      "seriesSlug": "lyrical_nanoha",
+      "trigger": "takamachi nanoha, lyrical nanoha",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "blue eyes",
+        "brown hair",
+        "long hair",
+        "twintails",
+        "magical girl",
+        "magical girl"
+      ],
+      "count": 7822,
+      "url": "https://animadex.net/c/takamachi_nanoha",
+      "imageUrl": "https://blobs.animadex.net/Outputs/takamachi%20nanoha%2C%20lyrical%20nanoha.png?v=1779413703",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=takamachi_nanoha",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes",
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "toramaru_shou",
+      "name": "Toramaru Shou",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "toramaru shou, touhou",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "blonde hair",
+        "short hair",
+        "two-tone hair",
+        "black hair",
+        "hair ornament"
+      ],
+      "count": 7819,
+      "url": "https://animadex.net/c/toramaru_shou",
+      "imageUrl": "https://blobs.animadex.net/Outputs/toramaru%20shou%2C%20touhou.png?v=1779413709",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=toramaru_shou",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair",
+          "two-tone hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "matoi_ryuuko",
+      "name": "Matoi Ryuuko",
+      "series": "Kill La Kill",
+      "seriesSlug": "kill_la_kill",
+      "trigger": "matoi ryuuko, kill la kill",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "black hair",
+        "short hair",
+        "red hair",
+        "two-tone hair",
+        "streaked hair",
+        "medium breasts",
+        "navel",
+        "suspenders",
+        "scissor blade (kill la kill)"
+      ],
+      "count": 7805,
+      "url": "https://animadex.net/c/matoi_ryuuko",
+      "imageUrl": "https://blobs.animadex.net/Outputs/matoi%20ryuuko%2C%20kill%20la%20kill.png?v=1779413715",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=matoi_ryuuko",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "red hair",
+          "two-tone hair",
+          "streaked hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "jeanne_d'arc_(fate)",
+      "name": "Jeanne D'arc (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "jeanne d'arc (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blonde hair",
+        "very long hair",
+        "long hair",
+        "single braid",
+        "large breasts",
+        "headpiece"
+      ],
+      "count": 7739,
+      "url": "https://animadex.net/c/jeanne_d'arc_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/jeanne%20d%27arc%20(fate)%2C%20fate%20(series).png?v=1779413721",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=jeanne_d'arc_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "serval_(kemono_friends)",
+      "name": "Serval (Kemono Friends)",
+      "series": "Kemono Friends",
+      "seriesSlug": "kemono_friends",
+      "trigger": "serval (kemono friends), kemono friends",
+      "tags": [
+        "1girl",
+        "animal ears",
+        "extra ears",
+        "tail",
+        "yellow eyes",
+        "hair between eyes",
+        "short hair",
+        "blonde hair",
+        "elbow gloves",
+        "sleeveless shirt",
+        "white shirt",
+        "thighhighs",
+        "high-waist skirt",
+        "print bowtie",
+        "bare shoulders"
+      ],
+      "count": 7739,
+      "url": "https://animadex.net/c/serval_(kemono_friends)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/serval%20(kemono%20friends)%2C%20kemono%20friends.png?v=1779413727",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=serval_(kemono_friends)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "frieren",
+      "name": "Frieren",
+      "series": "Sousou No Frieren",
+      "seriesSlug": "sousou_no_frieren",
+      "trigger": "frieren, sousou no frieren",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "long hair",
+        "white hair",
+        "grey hair",
+        "twintails",
+        "parted bangs",
+        "white capelet",
+        "long sleeves",
+        "earrings",
+        "elf"
+      ],
+      "count": 7730,
+      "url": "https://animadex.net/c/frieren",
+      "imageUrl": "https://blobs.animadex.net/Outputs/frieren%2C%20sousou%20no%20frieren.png?v=1779413733",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=frieren",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "mona_(genshin_impact)",
+      "name": "Mona (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "mona (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "black hair",
+        "long hair",
+        "purple hair",
+        "twintails",
+        "medium breasts",
+        "ass",
+        "thighs",
+        "witch hat",
+        "black gloves",
+        "black pantyhose",
+        "blue leotard"
+      ],
+      "count": 7690,
+      "url": "https://animadex.net/c/mona_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mona%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413739",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mona_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair",
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "joseph_joestar",
+      "name": "Joseph Joestar",
+      "series": "Jojo No Kimyou Na Bouken",
+      "seriesSlug": "jojo_no_kimyou_na_bouken",
+      "trigger": "joseph joestar, jojo no kimyou na bouken",
+      "tags": [
+        "1boy",
+        "blue eyes",
+        "green eyes",
+        "brown hair",
+        "fingerless gloves",
+        "crop top",
+        "midriff"
+      ],
+      "count": 7631,
+      "url": "https://animadex.net/c/joseph_joestar",
+      "imageUrl": "https://blobs.animadex.net/Outputs/joseph%20joestar%2C%20jojo%20no%20kimyou%20na%20bouken.png?v=1779413745",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=joseph_joestar",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "blue eyes",
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "trainer_(umamusume)",
+      "name": "Trainer (Umamusume)",
+      "series": "Umamusume",
+      "seriesSlug": "umamusume",
+      "trigger": "trainer (umamusume), umamusume",
+      "tags": [
+        "1girl",
+        "horse girl",
+        "horse ears",
+        "horse tail",
+        "hair between eyes",
+        "brown hair"
+      ],
+      "count": 7621,
+      "url": "https://animadex.net/c/trainer_(umamusume)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/trainer%20(umamusume)%2C%20umamusume.png?v=1779413751",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=trainer_(umamusume)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "hoshino_(blue_archive)",
+      "name": "Hoshino (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "hoshino (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "heterochromia",
+        "fang",
+        "blue eyes",
+        "hair between eyes",
+        "yellow eyes",
+        "pink hair",
+        "very long hair",
+        "long hair",
+        "ahoge",
+        "low twintails",
+        "small breasts",
+        "white shirt",
+        "halo",
+        "pink halo",
+        "long sleeves"
+      ],
+      "count": 7578,
+      "url": "https://animadex.net/c/hoshino_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/hoshino%20(blue%20archive)%2C%20blue%20archive.png?v=1779413757",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=hoshino_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes",
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "mika_(blue_archive)",
+      "name": "Mika (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "mika (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "angel wings",
+        "angel wings",
+        "yellow eyes",
+        "pink hair",
+        "long hair",
+        "very long hair",
+        "single side bun",
+        "hair flower",
+        "large breasts",
+        "white capelet",
+        "white dress",
+        "halo",
+        "pink halo",
+        "white wings",
+        "feathered wings",
+        "low wings",
+        "white wings",
+        "feathered wings",
+        "low wings"
+      ],
+      "count": 7575,
+      "url": "https://animadex.net/c/mika_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/mika%20(blue%20archive)%2C%20blue%20archive.png?v=1779413763",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=mika_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "pink hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "toki_(blue_archive)",
+      "name": "Toki (Blue Archive)",
+      "series": "Blue Archive",
+      "seriesSlug": "blue_archive",
+      "trigger": "toki (blue archive), blue archive",
+      "tags": [
+        "1girl",
+        "rabbit ears",
+        "rabbit tail",
+        "fake animal ears",
+        "blue eyes",
+        "blonde hair",
+        "very long hair",
+        "long hair",
+        "streaked hair",
+        "braid",
+        "medium breasts",
+        "thighs",
+        "highleg leotard",
+        "blue leotard",
+        "strapless leotard",
+        "white thighhighs",
+        "highleg leotard",
+        "halo",
+        "blue halo",
+        "detached collar",
+        "bare shoulders",
+        "playboy bunny",
+        "playboy bunny",
+        "wrist cuffs"
+      ],
+      "count": 7575,
+      "url": "https://animadex.net/c/toki_(blue_archive)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/toki%20(blue%20archive)%2C%20blue%20archive.png?v=1779413769",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=toki_(blue_archive)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair",
+          "streaked hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "dawn_(pokemon)",
+      "name": "Dawn (Pokemon)",
+      "series": "Pokemon",
+      "seriesSlug": "pokemon",
+      "trigger": "dawn (pokemon), pokemon",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "eyelashes",
+        "long hair",
+        "blue hair",
+        "black hair",
+        "hairclip",
+        "white headwear",
+        "beanie"
+      ],
+      "count": 7572,
+      "url": "https://animadex.net/c/dawn_(pokemon)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/dawn%20(pokemon)%2C%20pokemon.png?v=1779413775",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=dawn_(pokemon)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "keqing_(genshin_impact)",
+      "name": "Keqing (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "keqing (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "purple hair",
+        "cone hair bun",
+        "long hair",
+        "twintails",
+        "double bun",
+        "braid",
+        "hair ornament",
+        "medium breasts",
+        "large breasts",
+        "black pantyhose",
+        "bare shoulders"
+      ],
+      "count": 7377,
+      "url": "https://animadex.net/c/keqing_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/keqing%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413781",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=keqing_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "himekaidou_hatate",
+      "name": "Himekaidou Hatate",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "himekaidou hatate, touhou",
+      "tags": [
+        "1girl",
+        "pointy ears",
+        "brown eyes",
+        "purple eyes",
+        "brown hair",
+        "long hair",
+        "twintails",
+        "tokin hat",
+        "checkered clothes",
+        "checkered skirt",
+        "cellphone"
+      ],
+      "count": 7362,
+      "url": "https://animadex.net/c/himekaidou_hatate",
+      "imageUrl": "https://blobs.animadex.net/Outputs/himekaidou%20hatate%2C%20touhou.png?v=1779413788",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=himekaidou_hatate",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes",
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nekomata_okayu",
+      "name": "Nekomata Okayu",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "nekomata okayu, hololive",
+      "tags": [
+        "1girl",
+        "cat girl",
+        "cat ears",
+        "animal ear fluff",
+        "cat tail",
+        "purple eyes",
+        "hair between eyes",
+        "purple hair",
+        "short hair",
+        "medium hair",
+        "ahoge",
+        "large breasts",
+        "cleavage",
+        "navel",
+        "long sleeves",
+        "virtual youtuber",
+        "virtual youtuber"
+      ],
+      "count": 7341,
+      "url": "https://animadex.net/c/nekomata_okayu",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nekomata%20okayu%2C%20hololive.png?v=1779413794",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nekomata_okayu",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nishikino_maki",
+      "name": "Nishikino Maki",
+      "series": "Love Live!",
+      "seriesSlug": "love_live!",
+      "trigger": "nishikino maki, love live!",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "red hair",
+        "short hair",
+        "medium hair",
+        "medium breasts"
+      ],
+      "count": 7339,
+      "url": "https://animadex.net/c/nishikino_maki",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nishikino%20maki%2C%20love%20live%21.png?v=1779413800",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nishikino_maki",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "amatsukaze_(kancolle)",
+      "name": "Amatsukaze (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "amatsukaze (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "long hair",
+        "grey hair",
+        "white hair",
+        "two side up",
+        "hair tubes",
+        "sailor dress",
+        "striped clothes",
+        "short dress",
+        "striped thighhighs",
+        "garter straps"
+      ],
+      "count": 7287,
+      "url": "https://animadex.net/c/amatsukaze_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/amatsukaze%20(kancolle)%2C%20kantai%20collection.png?v=1779413806",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=amatsukaze_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair",
+          "white hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yuzuki_yukari",
+      "name": "Yuzuki Yukari",
+      "series": "Voiceroid",
+      "seriesSlug": "voiceroid",
+      "trigger": "yuzuki yukari, voiceroid",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "purple hair",
+        "short hair with long locks",
+        "long hair",
+        "sidelocks",
+        "hair ornament",
+        "small breasts"
+      ],
+      "count": 7281,
+      "url": "https://animadex.net/c/yuzuki_yukari",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yuzuki%20yukari%2C%20voiceroid.png?v=1779413812",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yuzuki_yukari",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "murakumo_(kancolle)",
+      "name": "Murakumo (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "murakumo (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "orange eyes",
+        "long hair",
+        "grey hair",
+        "sidelocks",
+        "blunt bangs",
+        "black pantyhose",
+        "sailor dress",
+        "tress ribbon",
+        "headgear"
+      ],
+      "count": 7259,
+      "url": "https://animadex.net/c/murakumo_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/murakumo%20(kancolle)%2C%20kantai%20collection.png?v=1779413818",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=murakumo_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "orange eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nanashi_mumei",
+      "name": "Nanashi Mumei",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "nanashi mumei, hololive",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "hair between eyes",
+        "brown hair",
+        "streaked hair",
+        "very long hair",
+        "long hair",
+        "feather hair ornament",
+        "ahoge",
+        "ponytail",
+        "crossed bangs",
+        "hairclip",
+        "white shirt",
+        "virtual youtuber",
+        "virtual youtuber"
+      ],
+      "count": 7228,
+      "url": "https://animadex.net/c/nanashi_mumei",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nanashi%20mumei%2C%20hololive.png?v=1779413824",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nanashi_mumei",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair",
+          "streaked hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "jeanne_d'arc_alter_(avenger)_(fate)",
+      "name": "Jeanne D'arc Alter (Avenger) (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "jeanne d'arc alter (avenger) (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "short hair",
+        "white hair",
+        "grey hair",
+        "very long hair",
+        "blonde hair",
+        "ahoge",
+        "large breasts",
+        "cleavage",
+        "headpiece"
+      ],
+      "count": 7225,
+      "url": "https://animadex.net/c/jeanne_d'arc_alter_(avenger)_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/jeanne%20d%27arc%20alter%20(avenger)%20(fate)%2C%20fate%20(series).png?v=1779413830",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=jeanne_d'arc_alter_(avenger)_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "grey hair",
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tainaka_ritsu",
+      "name": "Tainaka Ritsu",
+      "series": "K-on!",
+      "seriesSlug": "k-on!",
+      "trigger": "tainaka ritsu, k-on!",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "hairband",
+        "sakuragaoka high school uniform",
+        "sakuragaoka high school uniform"
+      ],
+      "count": 7204,
+      "url": "https://animadex.net/c/tainaka_ritsu",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tainaka%20ritsu%2C%20k-on%21.png?v=1779413836",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tainaka_ritsu",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "lillie_(pokemon)",
+      "name": "Lillie (Pokemon)",
+      "series": "Pokemon",
+      "seriesSlug": "pokemon",
+      "trigger": "lillie (pokemon), pokemon",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "eyelashes",
+        "blonde hair",
+        "long hair",
+        "twin braids",
+        "blunt bangs",
+        "ponytail"
+      ],
+      "count": 7196,
+      "url": "https://animadex.net/c/lillie_(pokemon)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/lillie%20(pokemon)%2C%20pokemon.png?v=1779413842",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=lillie_(pokemon)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "firefly_(honkai:_star_rail)",
+      "name": "Firefly (Honkai: Star Rail)",
+      "series": "Honkai (Series)",
+      "seriesSlug": "honkai_(series)",
+      "trigger": "firefly (honkai: star rail), honkai (series)",
+      "tags": [
+        "1girl",
+        "hair between eyes",
+        "purple eyes",
+        "grey hair",
+        "long hair",
+        "black hairband",
+        "hair intakes",
+        "white shirt",
+        "black jacket",
+        "long sleeves"
+      ],
+      "count": 7188,
+      "url": "https://animadex.net/c/firefly_(honkai%3A_star_rail)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/firefly%20(honkai_%20star%20rail)%2C%20honkai%20(series).png?v=1779413848",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=firefly_(honkai:_star_rail)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kaku_seiga",
+      "name": "Kaku Seiga",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "kaku seiga, touhou",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blue hair",
+        "short hair",
+        "hair rings",
+        "hair stick",
+        "large breasts",
+        "blue dress",
+        "shawl"
+      ],
+      "count": 7154,
+      "url": "https://animadex.net/c/kaku_seiga",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kaku%20seiga%2C%20touhou.png?v=1779413854",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kaku_seiga",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "amiya_(arknights)",
+      "name": "Amiya (Arknights)",
+      "series": "Arknights",
+      "seriesSlug": "arknights",
+      "trigger": "amiya (arknights), arknights",
+      "tags": [
+        "1girl",
+        "rabbit ears",
+        "blue eyes",
+        "hair between eyes",
+        "brown hair",
+        "long hair",
+        "very long hair",
+        "ponytail",
+        "sidelocks",
+        "black jacket",
+        "open jacket",
+        "white shirt",
+        "long sleeves",
+        "rabbit girl"
+      ],
+      "count": 7150,
+      "url": "https://animadex.net/c/amiya_(arknights)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/amiya%20(arknights)%2C%20arknights.png?v=1779413860",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=amiya_(arknights)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kafuu_chino",
+      "name": "Kafuu Chino",
+      "series": "Gochuumon Wa Usagi Desu Ka?",
+      "seriesSlug": "gochuumon_wa_usagi_desu_ka?",
+      "trigger": "kafuu chino, gochuumon wa usagi desu ka?",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "blue hair",
+        "long hair",
+        "very long hair",
+        "x hair ornament"
+      ],
+      "count": 7084,
+      "url": "https://animadex.net/c/kafuu_chino",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kafuu%20chino%2C%20gochuumon%20wa%20usagi%20desu%20ka_.png?v=1779413866",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kafuu_chino",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "very long hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "sonoda_umi",
+      "name": "Sonoda Umi",
+      "series": "Love Live!",
+      "seriesSlug": "love_live!",
+      "trigger": "sonoda umi, love live!",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "hair between eyes",
+        "long hair",
+        "blue hair"
+      ],
+      "count": 7073,
+      "url": "https://animadex.net/c/sonoda_umi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/sonoda%20umi%2C%20love%20live%21.png?v=1779413872",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=sonoda_umi",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "makima_(chainsaw_man)",
+      "name": "Makima (Chainsaw Man)",
+      "series": "Chainsaw Man",
+      "seriesSlug": "chainsaw_man",
+      "trigger": "makima (chainsaw man), chainsaw man",
+      "tags": [
+        "1girl",
+        "ringed eyes",
+        "yellow eyes",
+        "red hair",
+        "long hair",
+        "medium hair",
+        "braided ponytail",
+        "sidelocks",
+        "medium breasts",
+        "white shirt",
+        "collared shirt",
+        "black necktie",
+        "long sleeves",
+        "formal"
+      ],
+      "count": 7069,
+      "url": "https://animadex.net/c/makima_(chainsaw_man)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/makima%20(chainsaw%20man)%2C%20chainsaw%20man.png?v=1779413884",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=makima_(chainsaw_man)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "okita_souji_(fate)",
+      "name": "Okita Souji (Fate)",
+      "series": "Fate (Series)",
+      "seriesSlug": "fate_(series)",
+      "trigger": "okita souji (fate), fate (series)",
+      "tags": [
+        "1girl",
+        "yellow eyes",
+        "hair between eyes",
+        "short hair",
+        "blonde hair",
+        "ahoge",
+        "hair bow",
+        "large breasts",
+        "medium breasts",
+        "short kimono",
+        "white kimono",
+        "black scarf",
+        "black thighhighs",
+        "black bow",
+        "haori"
+      ],
+      "count": 7069,
+      "url": "https://animadex.net/c/okita_souji_(fate)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/okita%20souji%20(fate)%2C%20fate%20(series).png?v=1779413878",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=okita_souji_(fate)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blonde hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "yellow eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ushio_(kancolle)",
+      "name": "Ushio (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "ushio (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "long hair",
+        "black hair",
+        "ahoge",
+        "large breasts",
+        "serafuku",
+        "serafuku"
+      ],
+      "count": 7068,
+      "url": "https://animadex.net/c/ushio_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ushio%20(kancolle)%2C%20kantai%20collection.png?v=1779413890",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ushio_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "pyra_(xenoblade)",
+      "name": "Pyra (Xenoblade)",
+      "series": "Xenoblade Chronicles (Series)",
+      "seriesSlug": "xenoblade_chronicles_(series)",
+      "trigger": "pyra (xenoblade), xenoblade chronicles (series)",
+      "tags": [
+        "1girl",
+        "red eyes",
+        "red hair",
+        "short hair",
+        "swept bangs",
+        "bob cut",
+        "large breasts",
+        "chest jewel",
+        "fingerless gloves",
+        "earrings",
+        "tiara",
+        "headpiece"
+      ],
+      "count": 7033,
+      "url": "https://animadex.net/c/pyra_(xenoblade)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/pyra%20(xenoblade)%2C%20xenoblade%20chronicles%20(series).png?v=1779413896",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=pyra_(xenoblade)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "red hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "red eyes"
+        ]
+      }
+    },
+    {
+      "slug": "shibuya_rin",
+      "name": "Shibuya Rin",
+      "series": "Idolmaster",
+      "seriesSlug": "idolmaster",
+      "trigger": "shibuya rin, idolmaster",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "long hair",
+        "brown hair",
+        "medium breasts",
+        "school uniform",
+        "school uniform"
+      ],
+      "count": 7020,
+      "url": "https://animadex.net/c/shibuya_rin",
+      "imageUrl": "https://blobs.animadex.net/Outputs/shibuya%20rin%2C%20idolmaster.png?v=1779413903",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=shibuya_rin",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "tokoyami_towa",
+      "name": "Tokoyami Towa",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "tokoyami towa, hololive",
+      "tags": [
+        "1girl",
+        "demon tail",
+        "demon girl",
+        "ear piercing",
+        "tail piercing",
+        "pointy ears",
+        "green eyes",
+        "purple hair",
+        "pink hair",
+        "streaked hair",
+        "long hair",
+        "colored inner hair",
+        "twintails",
+        "hairclip",
+        "medium breasts",
+        "navel",
+        "horned headwear",
+        "virtual youtuber",
+        "virtual youtuber",
+        "nail polish"
+      ],
+      "count": 7012,
+      "url": "https://animadex.net/c/tokoyami_towa",
+      "imageUrl": "https://blobs.animadex.net/Outputs/tokoyami%20towa%2C%20hololive.png?v=1779413909",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=tokoyami_towa",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "purple hair",
+          "pink hair",
+          "streaked hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kaito_(vocaloid)",
+      "name": "Kaito (Vocaloid)",
+      "series": "Vocaloid",
+      "seriesSlug": "vocaloid",
+      "trigger": "kaito (vocaloid), vocaloid",
+      "tags": [
+        "1boy",
+        "blue eyes",
+        "blue hair",
+        "short hair"
+      ],
+      "count": 7011,
+      "url": "https://animadex.net/c/kaito_(vocaloid)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kaito%20(vocaloid)%2C%20vocaloid.png?v=1779413915",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kaito_(vocaloid)",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "murasa_minamitsu",
+      "name": "Murasa Minamitsu",
+      "series": "Touhou",
+      "seriesSlug": "touhou",
+      "trigger": "murasa minamitsu, touhou",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "short hair",
+        "black hair",
+        "sailor hat",
+        "sailor",
+        "sailor",
+        "anchor"
+      ],
+      "count": 6998,
+      "url": "https://animadex.net/c/murasa_minamitsu",
+      "imageUrl": "https://blobs.animadex.net/Outputs/murasa%20minamitsu%2C%20touhou.png?v=1779413921",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=murasa_minamitsu",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "takanashi_kiara",
+      "name": "Takanashi Kiara",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "takanashi kiara, hololive",
+      "tags": [
+        "1girl",
+        "purple eyes",
+        "orange hair",
+        "long hair",
+        "green hair",
+        "gradient hair",
+        "large breasts",
+        "medium breasts",
+        "cleavage",
+        "virtual youtuber",
+        "virtual youtuber",
+        "feather earrings"
+      ],
+      "count": 6972,
+      "url": "https://animadex.net/c/takanashi_kiara",
+      "imageUrl": "https://blobs.animadex.net/Outputs/takanashi%20kiara%2C%20hololive.png?v=1779413927",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=takanashi_kiara",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "orange hair",
+          "green hair",
+          "gradient hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "purple eyes"
+        ]
+      }
+    },
+    {
+      "slug": "aerith_gainsborough",
+      "name": "Aerith Gainsborough",
+      "series": "Final Fantasy",
+      "seriesSlug": "final_fantasy",
+      "trigger": "aerith gainsborough, final fantasy",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "brown hair",
+        "long hair",
+        "wavy hair",
+        "sidelocks",
+        "parted bangs",
+        "braided ponytail",
+        "hair ribbon",
+        "medium breasts",
+        "pink dress",
+        "cropped jacket",
+        "red jacket"
+      ],
+      "count": 6931,
+      "url": "https://animadex.net/c/aerith_gainsborough",
+      "imageUrl": "https://blobs.animadex.net/Outputs/aerith%20gainsborough%2C%20final%20fantasy.png?v=1779413933",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=aerith_gainsborough",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "yukikaze_(kancolle)",
+      "name": "Yukikaze (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "yukikaze (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "sailor dress",
+        "headgear"
+      ],
+      "count": 6931,
+      "url": "https://animadex.net/c/yukikaze_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yukikaze%20(kancolle)%2C%20kantai%20collection.png?v=1779413939",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yukikaze_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kinomoto_sakura",
+      "name": "Kinomoto Sakura",
+      "series": "Cardcaptor Sakura",
+      "seriesSlug": "cardcaptor_sakura",
+      "trigger": "kinomoto sakura, cardcaptor sakura",
+      "tags": [
+        "1girl",
+        "green eyes",
+        "brown hair",
+        "short hair",
+        "antenna hair",
+        "magical girl",
+        "magical girl"
+      ],
+      "count": 6917,
+      "url": "https://animadex.net/c/kinomoto_sakura",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kinomoto%20sakura%2C%20cardcaptor%20sakura.png?v=1779413945",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kinomoto_sakura",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "byleth_(fire_emblem)",
+      "name": "Byleth (Fire Emblem)",
+      "series": "Fire Emblem",
+      "seriesSlug": "fire_emblem",
+      "trigger": "byleth (fire emblem), fire emblem",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "hair between eyes",
+        "blue hair",
+        "long hair",
+        "medium hair",
+        "large breasts",
+        "cleavage",
+        "navel"
+      ],
+      "count": 6915,
+      "url": "https://animadex.net/c/byleth_(fire_emblem)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/byleth%20(fire%20emblem)%2C%20fire%20emblem.png?v=1779413951",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=byleth_(fire_emblem)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair"
+        ],
+        "hairLength": [
+          "long hair",
+          "medium hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "toujou_nozomi",
+      "name": "Toujou Nozomi",
+      "series": "Love Live!",
+      "seriesSlug": "love_live!",
+      "trigger": "toujou nozomi, love live!",
+      "tags": [],
+      "count": 6913,
+      "url": "https://animadex.net/c/toujou_nozomi",
+      "imageUrl": "https://blobs.animadex.net/Outputs/toujou%20nozomi%2C%20love%20live%21.png?v=1779413957",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=toujou_nozomi",
+      "facets": {
+        "gender": "Unknown",
+        "hairColor": [],
+        "hairLength": [],
+        "eyeColor": []
+      }
+    },
+    {
+      "slug": "yamato_(kancolle)",
+      "name": "Yamato (Kancolle)",
+      "series": "Kantai Collection",
+      "seriesSlug": "kantai_collection",
+      "trigger": "yamato (kancolle), kantai collection",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "hair between eyes",
+        "brown hair",
+        "very long hair",
+        "long hair",
+        "ponytail",
+        "hair flower",
+        "large breasts",
+        "headgear"
+      ],
+      "count": 6892,
+      "url": "https://animadex.net/c/yamato_(kancolle)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/yamato%20(kancolle)%2C%20kantai%20collection.png?v=1779413963",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=yamato_(kancolle)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "very long hair",
+          "long hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "chun-li",
+      "name": "Chun-li",
+      "series": "Street Fighter",
+      "seriesSlug": "street_fighter",
+      "trigger": "chun-li, street fighter",
+      "tags": [
+        "1girl",
+        "brown eyes",
+        "brown hair",
+        "short hair",
+        "double bun",
+        "bun cover",
+        "large breasts",
+        "thick thighs",
+        "china dress",
+        "china dress",
+        "pelvic curtain",
+        "spiked bracelet",
+        "earrings"
+      ],
+      "count": 6891,
+      "url": "https://animadex.net/c/chun-li",
+      "imageUrl": "https://blobs.animadex.net/Outputs/chun-li%2C%20street%20fighter.png?v=1779413969",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=chun-li",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "brown hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "brown eyes"
+        ]
+      }
+    },
+    {
+      "slug": "nahida_(genshin_impact)",
+      "name": "Nahida (Genshin Impact)",
+      "series": "Genshin Impact",
+      "seriesSlug": "genshin_impact",
+      "trigger": "nahida (genshin impact), genshin impact",
+      "tags": [
+        "1girl",
+        "loli",
+        "pointy ears",
+        "green eyes",
+        "hair between eyes",
+        "cross-shaped pupils",
+        "symbol-shaped pupils",
+        "long hair",
+        "white hair",
+        "green hair",
+        "gradient hair",
+        "grey hair",
+        "leaf hair ornament",
+        "side ponytail",
+        "sidelocks",
+        "hair ornament",
+        "white dress",
+        "detached sleeves",
+        "toes"
+      ],
+      "count": 6828,
+      "url": "https://animadex.net/c/nahida_(genshin_impact)",
+      "imageUrl": "https://blobs.animadex.net/Outputs/nahida%20(genshin%20impact)%2C%20genshin%20impact.png?v=1779413975",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=nahida_(genshin_impact)",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "white hair",
+          "green hair",
+          "gradient hair",
+          "grey hair"
+        ],
+        "hairLength": [
+          "long hair"
+        ],
+        "eyeColor": [
+          "green eyes"
+        ]
+      }
+    },
+    {
+      "slug": "ouro_kronii",
+      "name": "Ouro Kronii",
+      "series": "Hololive",
+      "seriesSlug": "hololive",
+      "trigger": "ouro kronii, hololive",
+      "tags": [
+        "1girl",
+        "blue eyes",
+        "blue hair",
+        "short hair",
+        "black hair",
+        "hair intakes",
+        "large breasts",
+        "virtual youtuber",
+        "virtual youtuber"
+      ],
+      "count": 6818,
+      "url": "https://animadex.net/c/ouro_kronii",
+      "imageUrl": "https://blobs.animadex.net/Outputs/ouro%20kronii%2C%20hololive.png?v=1779413981",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=ouro_kronii",
+      "facets": {
+        "gender": "Female",
+        "hairColor": [
+          "blue hair",
+          "black hair"
+        ],
+        "hairLength": [
+          "short hair"
+        ],
+        "eyeColor": [
+          "blue eyes"
+        ]
+      }
+    },
+    {
+      "slug": "kujo_jotaro",
+      "name": "Kujo Jotaro",
+      "series": "Jojo No Kimyou Na Bouken",
+      "seriesSlug": "jojo_no_kimyou_na_bouken",
+      "trigger": "kujo jotaro, jojo no kimyou na bouken",
+      "tags": [
+        "1boy",
+        "green eyes",
+        "blue eyes",
+        "black hair",
+        "hat",
+        "long coat",
+        "gakuran",
+        "chain",
+        "gakuran"
+      ],
+      "count": 6804,
+      "url": "https://animadex.net/c/kujo_jotaro",
+      "imageUrl": "https://blobs.animadex.net/Outputs/kujo%20jotaro%2C%20jojo%20no%20kimyou%20na%20bouken.png?v=1779413987",
+      "danbooruUrl": "https://danbooru.donmai.us/posts?tags=kujo_jotaro",
+      "facets": {
+        "gender": "Male",
+        "hairColor": [
+          "black hair"
+        ],
+        "hairLength": [],
+        "eyeColor": [
+          "green eyes",
+          "blue eyes"
+        ]
+      }
+    }
+  ]
+}

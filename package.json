@@ -9,6 +9,8 @@
     "typecheck": "tsc --noEmit",
     "generate": "node scripts/generate.mjs",
     "organize": "node scripts/organize.mjs",
+    "characters": "node scripts/characters.mjs",
+    "fetch-characters": "node scripts/fetch-animadex.mjs",
     "launcher": "electron launcher/main.js",
     "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1"
   },
