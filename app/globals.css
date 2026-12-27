@@ -107,7 +107,6 @@ img { -webkit-user-drag: none; }
 .live-dot {
   width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); display: inline-block;
   box-shadow: 0 0 8px rgba(141, 220, 203, .7);
-  animation: live-pulse 2.4s ease-in-out infinite;
 }
 @keyframes live-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
 
@@ -229,10 +228,9 @@ img { -webkit-user-drag: none; }
 @media (max-width: 960px) { .hero-visual { display: none; } }
 .hv-ring {
   position: absolute; left: 50%; top: 50%; width: 94%; aspect-ratio: 1; border-radius: 50%;
-  border: 1px dashed rgba(233, 201, 140, .3); transform: translate(-50%, -50%);
-  animation: spin 60s linear infinite; pointer-events: none;
+  border: 1px dashed rgba(233, 201, 140, .3); transform: translate(-50%, -50%); pointer-events: none;
 }
-.hv-ring-2 { width: 68%; border-color: rgba(141, 220, 203, .26); animation-duration: 40s; animation-direction: reverse; }
+.hv-ring-2 { width: 68%; border-color: rgba(141, 220, 203, .26); }
 @keyframes spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
 .hv-card {
   will-change: transform; transform: translateZ(0);
@@ -243,7 +241,7 @@ img { -webkit-user-drag: none; }
 }
 .hv-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hv-0 { left: 3%; top: 15%; transform: rotate(-8deg) scale(.9); z-index: 1; }
-.hv-1 { left: 31.5%; top: 2%; z-index: 3; animation: hv-float 6.5s ease-in-out infinite; }
+.hv-1 { left: 31.5%; top: 2%; z-index: 3; }
 .hv-2 { right: 3%; top: 21%; transform: rotate(7deg) scale(.88); z-index: 2; }
 @keyframes hv-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .hv-card.on, .hv-card:hover { opacity: 1; filter: none; z-index: 4; box-shadow: 0 30px 90px rgba(0, 0, 0, .6), 0 0 0 1px rgba(233, 201, 140, .4); }
@@ -719,6 +717,8 @@ kbd {
 
 /* 滚出视口的动画容器：暂停内部所有 CSS 动画 */
 .anim-paused, .anim-paused * { animation-play-state: paused !important; }
+/* 空闲（15s 无操作）时暂停所有 CSS 动画，有操作立即恢复 */
+html.is-idle *, html.is-idle *::before, html.is-idle *::after { animation-play-state: paused !important; }
 
 body.modal-open { overflow: hidden; }
 

@@ -209,7 +209,7 @@ function HeroVisual({ items, onOpen }: { items: GalleryItem[]; onOpen: (it: Gall
 
   useEffect(() => {
     if (picks.length < 2) return;
-    const t = setInterval(() => setActive((a) => (a + 1) % picks.length), 4200);
+    const t = setInterval(() => setActive((a) => (a + 1) % picks.length), 6500);
     return () => clearInterval(t);
   }, [picks.length]);
 
