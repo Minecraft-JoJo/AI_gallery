@@ -11,7 +11,8 @@ const IMG_RE = /\.(png|jpe?g|webp|avif|gif|bmp)$/i;
 const TEXT_PROMPT_RE = /\.txt$/i;
 const META_JSON_RE = /\.json$/i;
 const SECTION_KEYS = ["subject", "outfit", "action", "composition", "background", "color palette", "lighting", "art style"];
-const SKIP_DIRS = new Set(["gallery", "node_modules", ".next", ".cache"]);
+// tmp = 用户投递待整理图片的收件箱（由 AI 整理后再移入日期文件夹），不参与图库展示
+const SKIP_DIRS = new Set(["gallery", "node_modules", ".next", ".cache", "tmp"]);
 
 /* ============================================================
  *  Sidecar JSON 结构（每张图一份 <stem>.json，AI 生成时写入）

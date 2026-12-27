@@ -29,6 +29,9 @@ interface Entry {
  */
 export function organizeLibrary(): OrganizeResult {
   const root = galleryRoot();
+  try {
+    fs.mkdirSync(path.join(root, "tmp"), { recursive: true });
+  } catch { /* ignore */ }
   const entries: Entry[] = [];
   let created = 0, updated = 0, scanned = 0;
 

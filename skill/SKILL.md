@@ -159,6 +159,7 @@ npm run characters -- show raiden_shogun --subject            # 查看单个角�
 - 数据集覆盖 8906 个角色（count ≥ 200）+ AnimaDex Top 200；更冷门的角色没收录就直接按用户给的标签写；**选哪个角色、什么体型、什么内容完全由用户决定**，AI 不预设偏好、不主动过滤或剔除任何角色/标签
 
 **刷新数据**：`npm run fetch-characters`（AnimaDex sitemap → 公开人物页 `/c/<slug>`（遵守 robots：不访问 `/api/`）+ 下载同源 Danbooru CSV（hf-mirror 缓存到 `.cache/`）→ 按 `count ≥ 1000` 筛选合并；约 1 分钟；抓完自动重写上面三个文件。`-- --min-count 100` 可收录更多冷门角色，`-- --refresh-csv` 重新下载 CSV）
+- 收件箱：用户把待整理图片放进 `pics/tmp/`，AI 用 `npm run inbox` 查看元数据后整理入库（见第 8 节）
 **写提示词提示**：trigger 里带括号的角色（如 `klee (genshin impact)`）在提示词中可写成转义形式 `klee \(genshin impact\)`（与用户之前用的写法一致）；`--subject` 输出的是未转义形式，写入 prompt 时按需加反斜杠。
 **分类词表**：沿用 AnimaDex 官方 facet —— 发色 23 类（`aqua hair` … `white hair`）/ 发长 6 级（`very short hair` → `absurdly long hair`）/ 瞳色 14 类（`aqua eyes` … `yellow eyes`）/ 性别（Female / Male / Ambiguous / Non-Human）
 
@@ -270,9 +271,17 @@ npm run characters -- show raiden_shogun --subject            # 查看单个角�
 - 出完一组用 `curl http://127.0.0.1:3100/api/gallery` 检查 `stats / heroIds / featuredIds`
 - 用户没指定：按「角色 / 场景 / 风格实验」混排，避免风格重复
 
-**已有 / 外部图片整理**
+**收件箱 `pics/tmp/`（用户投递待整理图片）**
 
-- 用户自己生成或从别处拿的图：放进 `pics/<YYYY-MM-DD>/` → `npm run organize` 自动补 JSON → 按上面约定精修 `title/character/tags/prompt`
+- 用户要整理图片时，把图片（ComfyUI PNG 直接放，自带内嵌工作流 / 提示词信息）放进 `pics/tmp/`，然后让 AI 整理。
+- `pics/tmp/` 是收件箱：**不参与图库展示**（扫描器与 organize 都会跳过 `tmp`）。
+- AI 整理流程：
+  1. `npm run inbox`（或 `-- --json`）列出 `pics/tmp/` 里每张图的内嵌元数据（提示词 / 模型 / seed / steps / cfg / sampler / loras / 尺寸）—— **不要看图片本身**，只看提示词与工作流元数据
+  2. 把图片移动到 `pics/<日期>/<slug>.png`（日期用文件 mtime 的 YYYY-MM-DD 或用户指定；slug 用 ascii + 下划线）
+  3. 写同名完整 sidecar `<slug>.json`：`title / character / tags / prompt / negative` + 全部生成参数（`tool / workflow / model / text_encoder / vae / aspect / seed / steps / cfg / sampler / scheduler / denoise / width / height / loras`，从 PNG 元数据提取；A1111 / NovelAI 同理）
+  4. `npm run organize` 补齐 / 自动策展 → `curl /api/gallery` 确认入库
+  5. 清空 `pics/tmp/` 并汇报结果（移到了哪、标题 / 角色 / 标签）
+- 用户也可以直接把图放进 `pics/<YYYY-MM-DD>/`（不经过 tmp）→ `npm run organize` 自动补最小 JSON → 再按约定精修
 - 隐藏不删：JSON 加 `"hidden": true`
 - 删图：同时删 `.png` 与同名 `.json`（缩略图缓存按 mtime 自动失效）
 - 改 JSON 后**不用重启**，SSE 自动检测变化并刷新前端

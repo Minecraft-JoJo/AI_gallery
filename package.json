@@ -12,7 +12,8 @@
     "characters": "node scripts/characters.mjs",
     "fetch-characters": "node scripts/fetch-animadex.mjs",
     "launcher": "electron launcher/main.js",
-    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1"
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1",
+    "inbox": "node scripts/inbox.mjs"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.3.7",

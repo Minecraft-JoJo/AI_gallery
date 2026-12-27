@@ -141,6 +141,7 @@ AI_gallery/
 ├─ app/ components/ lib/ scripts/ launcher/
 ├─ workflows/                  ← 本地工作流（.gitignore，不入 git，自备）
 ├─ pics/                       ← 图库：图片 + 同名 sidecar JSON（.gitignore，不入 git）
+│  └─ tmp/                     ← 收件箱：把待整理图片放这里，告诉 AI 整理即可
 ├─ data/characters/            ← 人物标签数据集（8906 角色 · 927 系列，分类/标签/trigger）
 ├─ docs/screenshots/           ← README 截图
 ├─ skill/SKILL.md              ← 给 AI 使用的操作手册（同 Skills 目录 ai-gallery）
