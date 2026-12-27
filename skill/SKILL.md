@@ -163,6 +163,13 @@ npm run characters -- show raiden_shogun --subject            # 查看单个角�
 **分类词表**：沿用 AnimaDex 官方 facet —— 发色 23 类（`aqua hair` … `white hair`）/ 发长 6 级（`very short hair` → `absurdly long hair`）/ 瞳色 14 类（`aqua eyes` … `yellow eyes`）/ 性别（Female / Male / Ambiguous / Non-Human）
 
 
+### 生成偏好（用户长期要求，默认遵守）
+
+- **不要老让角色看镜头 / 正脸**：除非场景确实需要对视，否则让角色看自己正在做的事（书、杯子、火花、锅…）、侧脸、背影、低头、抬头看天、闭眼等 —— 直视镜头会像「面前站着另一个人」。
+- **背景要实景**：真实的街道 / 店铺 / 室内 / 自然场景，不要海报式排版、不要纯特效或抽象背景、不要文字版式。
+- 可以特写、可以极端机位（俯拍 / 仰拍 / 过肩 / 背影），但要贴合现实、有生活感。
+- 角色、内容、尺度仍完全由用户决定（见上文「内容自由」）。
+
 ---
 
 ## 6. Sidecar JSON 完整规范（每张图一份 `<stem>.json`）
