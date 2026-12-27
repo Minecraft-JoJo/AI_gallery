@@ -46,7 +46,10 @@ function summarize(file) {
         for (const n of Object.values(j)) {
           const ct = n.class_type || ""; const inp = n.inputs || {};
           if (params.steps == null && typeof inp.steps === "number") {
-            params = { steps: inp.steps, cfg: inp.cfg, sampler: inp.sampler_name, scheduler: inp.scheduler, denoise: inp.denoise, seed: inp.seed ?? inp.noise_seed };
+            params.steps = inp.steps; params.cfg = inp.cfg; params.sampler = inp.sampler_name; params.scheduler = inp.scheduler; params.denoise = inp.denoise;
+            let sd = inp.seed ?? inp.noise_seed;
+            if (Array.isArray(sd)) { const src = j[String(sd[0])]; sd = src && src.inputs ? (src.inputs.seed ?? src.inputs.noise_seed) : undefined; }
+            params.seed = sd;
           }
           if (/UNETLoader|CheckpointLoader/i.test(ct)) params.model = String(inp.unet_name || inp.ckpt_name || "").replace(/\.[^.]+$/, "");
           if (/LoraLoader|Power Lora/i.test(ct)) {
